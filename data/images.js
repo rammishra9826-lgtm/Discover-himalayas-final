@@ -33,9 +33,10 @@ const tour = (stageCount, o = {}) => ({
   stages: o.stages ?? Array(stageCount).fill(null),
 });
 
+
 // ---- LADAKH: To the Highest Road on Earth  (JOURNEY PAGE) ----------------------------------
-const LADAKH_PHOTO = "/images/journeys/ladakh-hero.JPG"; // card + main picture
-const LADAKH_VIDEO_THUMB = "/images/journeys/ladakh-hero.JPG"; // VIDEO thumbnail
+const LADAKH_PHOTO = "/images/journeys/ladakh-heroo.png"; // card + main picture
+const LADAKH_VIDEO_THUMB = "/images/journeys/ladakh-heroo.png"; // VIDEO thumbnail
 const LADAKH_ROAD = "/images/journeys/ladakh-road.JPG"; // road thumbnail
 const LADAKH_CAMP = "/images/journeys/ladakh-camp.JPG"; // camp / stay thumbnail        // camp / stay thumbnail
 const LADAKH_VIDEO = "https://youtu.be/4GNGrHnER7g"; // YouTube link, opens in a popup
@@ -113,6 +114,19 @@ const zanskar_STAGES = [
   `${zanskar_DIR}/stage4.png`,
   `${zanskar_DIR}/stage5.png`,
   `${zanskar_DIR}/stage6.png`,
+];
+
+
+
+//----- wildlife and spice trail stages (konkan to kanyakumari) ----------------
+const K2K_DIR = "/images/journeys/A%20Wildlife%20&%20Spice%20Trail"; // 6 photos
+const K2K_STAGES = [
+  `${K2K_DIR}/stage1.png`,
+  `${K2K_DIR}/stage2.png`,
+  `${K2K_DIR}/stage3.png`,
+  `${K2K_DIR}/stage4.png`,
+  `${K2K_DIR}/stage5.png`,
+  `${K2K_DIR}/stage6.png`,
 ];
 
 // ---- PAST JOURNEYS: To the Highest Road on Earth (6 photos) ----------------
@@ -193,7 +207,7 @@ export const IMAGES = {
       "/images/home/Shyok-road-water-crossing.png", // portrait
       "/images/home/group-tso-moriri-camp.png", // portrait
     ], // 5 pictures: 1 wide + 4 portrait
-    people: "/images/home/vinod-briefing-dawn.png", // Vinod briefing the group (4:5)
+    people: "/images/home/people-on-ride.png", // Vinod briefing the group (4:5)
     fleetWide: "/images/home/the-fleet.png", // wide photo of the fleet (21:9)
     fleetSlides: [
       // fleet slider on the home page (left/right buttons)
@@ -231,7 +245,7 @@ export const IMAGES = {
       [], // 5 Jan 2026 Rajasthan
       GHATS_AND_GOA_PHOTOS, // 6 Jan 2026 Goa
       HIGHEST_ROAD_PHOTOS_2025, // 7 Aug 2025 Ladakh
-      [], // 8 Nov 2023 K to K for Saving Lives
+      WILDLIFE_AND_SPICE_TRAIL_PHOTOS, // 8 Nov 2023 K to K for Saving Lives
     ],
   },
   custom: {
@@ -314,6 +328,7 @@ export const IMAGES = {
       heroVideo: "/videos/journeys/Ladakh-hero-video.mp4",
       video: K2K_VIDEO,
       thumbs: [K2K_VIDEO_THUMB, K2K_ROAD, K2K_CAMP], // video, road, stay
+      stages: K2K_STAGES,
     }),
   },
 };
