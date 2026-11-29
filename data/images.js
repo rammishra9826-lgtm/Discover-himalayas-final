@@ -221,8 +221,8 @@ export const IMAGES = {
     gallery: [
       "/images/home/pangong-shoreline-bikes.png", // 1 wide
       "/images/home/Summit-Celebration-at-Umling-La.png", // portrait
-      "/images/home/rider-portrait-home.JPEG", // portrait
-      "/images/home/crossing-home.JPEG", // portrait
+      "/images/home/rider-portrait-home.jpeg", // portrait
+      "/images/home/crossing-home.jpeg", // portrait
       "/images/home/group-tso-moriri-camp.png", // portrait
     ], // 5 pictures: 1 wide + 4 portrait
     people: "/images/home/meet-crew-home.png", // Vinod briefing the group (4:5)
@@ -281,7 +281,7 @@ custom: {
     bikes: [
       "/images/fleet/RE450.png", // Himalayan 450
       "/images/fleet/RE411.png", // Himalayan 411
-      "/images/fleet/RE500.png", // Bullet 500
+      "/images/fleet/BULLET500.png", // Bullet 500
     ],
     support: "/images/fleet/support-vehicle.png", // support vehicle
   },
@@ -310,7 +310,18 @@ custom: {
 
 
   //  JOURNEYS KA PART YAHA HAI 
-  tours: {
+  tours:
+   {
+     tibet: tour(5, {
+      card: TIBET_PHOTO,
+      heroVideo: "/videos/journeys/Ladakh-hero-video.mp4",
+      video: TIBET_VIDEO,
+      thumbs: [TIBET_VIDEO_THUMB, TIBET_ROAD, TIBET_CAMP], // video, road, stay
+      stages: little_tibet_STAGES,
+    }),
+
+
+    
     ladakh: tour(7, {
       card: LADAKH_PHOTO,
       heroVideo: "/videos/journeys/Ladakh-hero-video.mp4",
@@ -333,13 +344,7 @@ custom: {
       stages: zanskar_STAGES,
     }),
 
-    tibet: tour(5, {
-      card: TIBET_PHOTO,
-      heroVideo: "/videos/journeys/Ladakh-hero-video.mp4",
-      video: TIBET_VIDEO,
-      thumbs: [TIBET_VIDEO_THUMB, TIBET_ROAD, TIBET_CAMP], // video, road, stay
-      stages: little_tibet_STAGES,
-    }),
+   
 
     bhutan: tour(5),
     rajasthan: tour(6),

@@ -726,15 +726,16 @@ export const TOURS = {
 };
 
 // Order the journeys appear in on /journeys and in the enquiry form
+// Order the journeys appear in on /journeys and in the enquiry form
 export const ORDER = [
-  "ladakh",
-  "mustang",
-  "heaven",
-  "tibet",
-  "bhutan",
-  "rajasthan",
-  "goa",
-  "k2k"
+  "tibet",      // 1 Little Tibet
+  "heaven",     // 2 Highway through Heaven
+  "ladakh",     // 3 To the Highest Road on Earth
+  "rajasthan",  // 4 Royal Rajasthan Ride
+  "goa",        // 5 Goa & Authentic South India
+  "k2k",        // 6 Goa to Kanyakumari
+  "mustang",    // 7 Manang & Upper Mustang
+  "bhutan"      // 8 Bhutan
 ];
 
 // Regions that get the "lowland" chip instead of the "Himalaya" chip
