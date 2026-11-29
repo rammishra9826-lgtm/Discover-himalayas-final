@@ -175,6 +175,24 @@ const WILDLIFE_AND_SPICE_TRAIL_PHOTOS = [
   `${WST_DIR}/view2.png`,
 ];
 
+
+
+
+
+// ---- CUSTOM TOURS: photos for each card (tap opens the gallery) ------
+
+
+// ---- ISRAELI FATHER AND 7 SONS (CUSTOM TOUR) --------------------------------
+const IF_DIR = "/images/custom-tour/isareil-father-7sons"; // spelled exactly like your folder
+const ISRAELI_FATHER_PHOTOS = [
+  `${IF_DIR}/photo1.jpeg`,
+  `${IF_DIR}/photo2.jpeg`,
+  `${IF_DIR}/photo3.jpeg`,
+  `${IF_DIR}/photo4.jpeg`,  
+  `${IF_DIR}/photo5.jpeg`,
+  `${IF_DIR}/photo6.jpeg`,
+];
+
 /* Example: how to fill another journey later (copy this, change the names).
    Put its files in  public/images/journeys/mustang/  and use it below as  mustang: MUSTANG
 
@@ -203,11 +221,11 @@ export const IMAGES = {
     gallery: [
       "/images/home/pangong-shoreline-bikes.png", // 1 wide
       "/images/home/Summit-Celebration-at-Umling-La.png", // portrait
-      "/images/home/rider-portrait-chang-la.png", // portrait
-      "/images/home/Shyok-road-water-crossing.png", // portrait
+      "/images/home/rider-portrait-home.JPEG", // portrait
+      "/images/home/crossing-home.JPEG", // portrait
       "/images/home/group-tso-moriri-camp.png", // portrait
     ], // 5 pictures: 1 wide + 4 portrait
-    people: "/images/home/people-on-ride.png", // Vinod briefing the group (4:5)
+    people: "/images/home/meet-crew-home.png", // Vinod briefing the group (4:5)
     fleetWide: "/images/home/the-fleet.png", // wide photo of the fleet (21:9)
     fleetSlides: [
       // fleet slider on the home page (left/right buttons)
@@ -248,10 +266,14 @@ export const IMAGES = {
       WILDLIFE_AND_SPICE_TRAIL_PHOTOS, // 8 Nov 2023 K to K for Saving Lives
     ],
   },
-  custom: {
-    hero: "/images/custom-tour/private-group-remote-road.png",
-    cases: [null, null, null],
-  },
+custom: {
+  hero: "/images/custom-tour/private-group-remote-road.png",
+  cases: [
+    ISRAELI_FATHER_PHOTOS,            // Israeli father and his 7 sons
+    [],  // K to K Saving Lives 2023 (swap for its own folder later)
+    [],                               // K to K WSMBA 2026 (add photos later)
+  ],
+},
 
   fleet: {
     hero: "/images/fleet/fleet.png", // top of the /fleet page

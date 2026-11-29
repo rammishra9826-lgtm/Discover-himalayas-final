@@ -1,8 +1,9 @@
 import Link from "next/link";
 import PageHero from "@/components/PageHero/PageHero";
-import MediaFrame from "@/components/MediaFrame/MediaFrame";
 import Steps from "@/components/Steps/Steps";
 import Accordion from "@/components/Accordion/Accordion";
+import FadeIn from "@/components/FadeIn/FadeIn";
+import CustomCases from "@/components/CustomCases/CustomCases";
 import { CUSTOM_FAQ } from "@/data/faq";
 import { IMAGES } from "@/data/images";
 import styles from "./custom.module.css";
@@ -20,12 +21,17 @@ const STEPS = [
 
 // PLACEHOLDER examples from the client prototype: replace with three real custom tours
 const CASES = [
-  { title: "Israeli father and his 7 sons", line: "[One line: what they asked for and what made the ride theirs.]", tone: "default" },
-  { title: "K to K Saving Lives 2023 ", line: "[One line.]", tone: "warm" },
-  { title: "K to K WSMBA 2026", line: "[One line.]", tone: "green" },
+  { title: "Israeli father and his 7 sons", line: "Spring ride in the Himalayas", tone: "default" },
+  { title: "Kullu To Kanyakumari for Saving Lives, 2023", line: "[One line.]", tone: "warm" },
+  { title: "Goa To Kanaziranga for WSMBA, 2026", line: "[One line.]", tone: "green" },
 ];
 
+// always give each card a clean array of photo paths (strings only)
+const toPhotos = (v) => (Array.isArray(v) ? v.filter((s) => typeof s === "string" && s) : []);
+
 export default function CustomToursPage() {
+  const cases = CASES.map((c, i) => ({ ...c, photos: toPhotos(IMAGES.custom.cases?.[i]) }));
+
   return (
     <>
       <PageHero
@@ -50,15 +56,10 @@ export default function CustomToursPage() {
           <div className="note">
             Placeholder examples — replace with three real custom tours from recent years, with the group's permission and a photo from the trip.
           </div>
-          <div className={styles.cases}>
-            {CASES.map((c, i) => (
-              <Link className={styles.case} href="/contact?tour=custom" key={c.title}>
-                <MediaFrame aspect="4 / 3" tone={c.tone} src={IMAGES.custom.cases[i]} label="Photo: the group" className={styles.pic} sizes="(max-width: 860px) 100vw, 33vw" />
-                <h3>{c.title}</h3>
-                <p>{c.line}</p>
-              </Link>
-            ))}
-          </div>
+
+          <FadeIn>
+            <CustomCases cases={cases} />
+          </FadeIn>
 
           <h2 style={{ marginTop: 64 }}>Good to know</h2>
           <div style={{ marginTop: 16, maxWidth: 860 }}>

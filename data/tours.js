@@ -99,8 +99,9 @@ export const TOURS = {
     ],
     "itin": []
   },
+
   "mustang": {
-    "name": "Upper Mustang & Manang",
+    "name": " Manang & Upper Mustang ",
     "region": "Upper Mustang",
     "country": "Nepal",
     "days": 15,
@@ -185,7 +186,7 @@ export const TOURS = {
     "itin": []
   },
   "bhutan": {
-    "name": "Land of Thunder ",
+    "name": " Bhutan,The Land of Thunder",
     "region": "Bhutan",
     "country": "Bhutan",
     "days": 11,
@@ -270,7 +271,7 @@ export const TOURS = {
     "itin": []
   },
   "heaven": {
-    "name": "Highway through  Heaven",
+    "name": "Highway through Heaven",
     "region": "Zanskar",
     "country": "India",
     "days": 14,
@@ -539,7 +540,7 @@ export const TOURS = {
     "itin": []
   },
   "goa": {
-    "name": "The Ghats & Goa",
+    "name": "Goa & Authentic south India",
     "region": "Western Ghats",
     "country": "India",
     "days": 14,
@@ -629,7 +630,7 @@ export const TOURS = {
     "itin": []
   },
   "k2k": {
-    "name": "A Wildlife & Spice Trail",
+    "name": "goa to kanyakumari",
     "region": "Konkan to Kanyakumari",
     "country": "India",
     "days": 15,

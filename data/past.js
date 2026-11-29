@@ -24,7 +24,7 @@ export const PAST = [
   {
     "when": "Apr 2026",
     "tour": "k2k",
-    "title": "K to K for WSMBA",
+    "title": "Goa To Kannziranga for WSMBA",
     "riders": "18 riders from India and Germany",
     "note": "A charity ride down the west coast for WSMBA. Sunny mornings, a warm welcome at every stop.",
     "video": ""
@@ -60,7 +60,7 @@ export const PAST = [
   {
     "when": "Nov 2023",
     "tour": "k2k",
-    "title": "K to K for Saving Lives",
+    "title": "kullu to Kanyakumari for Saving Lives",
     "riders": "12 riders from India",
     "note": "Konkan to Kanyakumari, ridden to raise funds for Saving Lives. Long days, big hearts.",
     "video": ""

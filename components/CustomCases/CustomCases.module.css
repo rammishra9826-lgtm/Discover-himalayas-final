@@ -1,0 +1,119 @@
+/* ================= cards ================= */
+.cases { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 8px; }
+
+.case {
+  background: none; border: 0; padding: 0; font: inherit; text-align: left;
+  color: inherit; width: 100%; cursor: pointer;
+}
+.case:disabled { cursor: default; }
+.case:focus-visible { outline: 2px solid #c46a2b; outline-offset: 4px; }
+
+.picWrap { position: relative; margin-bottom: 12px; border-radius: 4px; overflow: hidden; }
+.pic { margin-bottom: 0; }
+.pic img { transition: transform .6s cubic-bezier(.2, .7, .2, 1); }
+.case:not(.noPhotos):hover .pic img { transform: scale(1.05); }
+
+.case h3 { margin-bottom: 4px; }
+.case p { font-size: 16px; color: var(--text-2); margin: 0; }
+
+.badge {
+  position: absolute; top: 12px; right: 12px; z-index: 2;
+  background: rgba(31, 41, 51, .85); color: #fff; font-size: 12px; letter-spacing: .08em;
+  text-transform: uppercase; padding: 6px 10px; border-radius: 3px; transition: background .25s;
+}
+.case:not(.noPhotos):hover .badge { background: #c46a2b; }
+
+@media (max-width: 860px) { .cases { grid-template-columns: 1fr; } }
+
+/* ================= lightbox: "drag to explore" carousel ================= */
+.overlay {
+  position: fixed; inset: 0; z-index: 1000;
+  display: flex; flex-direction: column;
+  background: #131017; color: #fff;
+  animation: overlayIn .5s ease both;
+}
+.closing { animation: overlayOut .22s ease forwards; }
+@keyframes overlayIn  { from { opacity: 0; } to { opacity: 1; } }
+@keyframes overlayOut { from { opacity: 1; } to { opacity: 0; } }
+
+.top {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 18px 28px; font-family: var(--display); font-size: 14px;
+  letter-spacing: .16em; text-transform: uppercase;
+}
+.close {
+  display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, .25); background: none; color: #fff; cursor: pointer;
+  transition: background .25s, transform .35s cubic-bezier(.2, .7, .2, 1);
+}
+.close:hover { background: rgba(255, 255, 255, .12); transform: rotate(90deg); }
+
+/* the stage: slides are positioned and animated by JS */
+.stage {
+  position: relative; flex: 1 1 0; min-height: 0; width: 100%;
+  overflow: hidden; cursor: grab; user-select: none; -webkit-user-select: none;
+  touch-action: pan-y;
+}
+.stage:active { cursor: grabbing; }
+
+.slide {
+  position: absolute; opacity: 0;
+  transform-origin: 50% 100%;      /* slides grow and shrink from their bottom edge */
+  will-change: transform, opacity;
+}
+.frame {
+  position: absolute; inset: 0; overflow: hidden;
+  border-radius: 2px; background: #1c1822;
+}
+.parallax { position: absolute; inset: 0; will-change: transform; }
+.photo { object-fit: cover; pointer-events: none; user-select: none; }
+
+/* big title hanging off the left edge of the photo */
+.label {
+  position: absolute; left: -7%; top: 20%;
+  pointer-events: none; will-change: transform, opacity;
+}
+.labelText {
+  display: block; max-width: 8.5ch;
+  font-family: var(--display); font-weight: 700; text-transform: uppercase;
+  font-size: clamp(28px, 4.4vw, 68px); line-height: .98; letter-spacing: .01em;
+  color: #fff; text-shadow: 0 2px 28px rgba(0, 0, 0, .35);
+}
+
+/* thin wavy line across the photos */
+.wave {
+  position: absolute; left: 0; width: 100%; height: 36px; z-index: 500;
+  pointer-events: none; fill: none; stroke: rgba(255, 255, 255, .28); stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+.wave path { vector-effect: non-scaling-stroke; }
+
+.bottom {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 10px 28px 22px; min-height: 64px;
+}
+.hint {
+  font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 16px;
+  opacity: .55; transition: opacity .6s ease;
+}
+.hintOff { opacity: 0; }
+.arrows { display: flex; gap: 10px; }
+.arrows button {
+  display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, .25); background: none; color: #fff; cursor: pointer;
+  transition: background .25s, opacity .25s;
+}
+.arrows button:hover:not(:disabled) { background: rgba(255, 255, 255, .14); }
+.arrows button:disabled { opacity: .25; cursor: default; }
+
+@media (max-width: 760px) {
+  .top { padding: 14px 18px; }
+  .bottom { padding: 8px 18px 18px; }
+  .label { left: 7%; top: auto; bottom: 7%; }
+  .labelText { font-size: clamp(24px, 8vw, 40px); text-shadow: 0 2px 22px rgba(0, 0, 0, .6); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .overlay, .closing { animation: none; }
+  .close, .hint, .arrows button { transition: none; }
+}

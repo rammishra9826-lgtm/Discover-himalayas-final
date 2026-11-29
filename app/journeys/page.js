@@ -22,8 +22,7 @@ export default function JourneysPage() {
       <section>
         <div className="wrap">
           <p className={`lead mute ${styles.lead}`}>
-            Each departure needs seven riders to run and takes fourteen at most. Prices are per person in euros; pillions ride at a
-            lower rate. with every journey price as the supplement is everywhere different. Book with a deposit of EUR 500; the balance is due three months before the start.
+            The landscape changes a little every day: pine forest, then the Sutlej gorge, then no trees at all. Kunzum Pass and Chandratal close the loop back into Lahaul and down to Naggar.
           </p>
           <div className={styles.upcoming}>
             {ORDER.map((id, i) => (
