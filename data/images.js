@@ -251,7 +251,7 @@ export const IMAGES = {
 
   past: {
     heroVideo: "/videos/Past-journeys/pastjourney-hero.mp4", // 16:9 drone video (.mp4)
-    passport: null,
+    passport:"/images/past%20journeys/Rider-Passport.png", // passport image for past journeys
     // one entry per departure in data/past.js, same order (8 now)
     groups: [null, null, null, null, null, null, null, null],
     // photos of each departure (open in the lightbox), same order as data/past.js

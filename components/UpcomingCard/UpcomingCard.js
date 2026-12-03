@@ -57,6 +57,12 @@ export default function UpcomingCard({ id, index = 0 }) {
               </Link>
             </div>
           ))}
+          {t.single ? (
+            <div className={styles.extra}>
+              <span>Single room supplement</span>
+              <span className={styles.p}>{eur(t.single)}<small> per person</small></span>
+            </div>
+          ) : null}
         </div>
         <Link className="more" href={`/journeys/${id}`} style={{ marginTop: 14 }}>Full itinerary →</Link>
       </div>

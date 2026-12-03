@@ -2,10 +2,11 @@
 // dates: [label, status]  status = open | filling | last | full | request
 // terrain / riderlvl: 1-5 (see data/site.js for the scale names)
 // rider / pillion: price in EUR (null = "On request"); km / ride / rest: null = "TBC"
+// single: single room supplement in EUR (optional; leave it out or null and nothing is shown)
 
 export const TOURS = {
   "ladakh": {
-    "name": "To the Highest Road on Earth",
+    "name": "To The Highest Road On Earth",
     "region": "Ladakh",
     "country": "India",
     "days": 15,
@@ -22,6 +23,7 @@ export const TOURS = {
     "riderlvl": 3,
     "rider": 3195,
     "pillion": 2695,
+    "single": 595,
     "blurb": "A 15-day journey through Ladakh's highest motorable passes, ancient valleys, Buddhist monasteries and three lakes above 4,000 metres.",
     "why": [
       "Everything on this ride happens above 3,000 metres. Leh itself sits at 3,500, and from there the road only goes up: Khardung La, Chang La, the Changthang Plateau and finally Umling La at 5,798 metres, the highest road a rider can actually ride.",
@@ -186,7 +188,7 @@ export const TOURS = {
     "itin": []
   },
   "bhutan": {
-    "name": " Bhutan,The Land of Thunder",
+    "name": " Bhutan,The Land Of Thunder",
     "region": "Bhutan",
     "country": "Bhutan",
     "days": 11,
@@ -271,7 +273,7 @@ export const TOURS = {
     "itin": []
   },
   "heaven": {
-    "name": "Highway through Heaven",
+    "name": "Highway Through Heaven",
     "region": "Zanskar",
     "country": "India",
     "days": 14,
@@ -540,7 +542,7 @@ export const TOURS = {
     "itin": []
   },
   "goa": {
-    "name": "Goa & Authentic south India",
+    "name": "Goa & Authentic South India",
     "region": "Western Ghats",
     "country": "India",
     "days": 14,
@@ -630,7 +632,7 @@ export const TOURS = {
     "itin": []
   },
   "k2k": {
-    "name": "goa to kanyakumari",
+    "name": "Goa To Kanyakumari",
     "region": "Konkan to Kanyakumari",
     "country": "India",
     "days": 15,
