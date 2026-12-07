@@ -41,6 +41,27 @@ const LADAKH_ROAD = "/images/journeys/ladakh-road.JPG"; // road thumbnail
 const LADAKH_CAMP = "/images/journeys/ladakh-camp.JPG"; // camp / stay thumbnail        // camp / stay thumbnail
 const LADAKH_VIDEO = "https://youtu.be/4GNGrHnER7g"; // YouTube link, opens in a popup
 
+
+
+
+// -------- ROYAL RAJASTHAN (JOURNEY PAGE) ----------------------------------
+const RAJASTHAN_PHOTO = "/images/journeys/rajasthan-hero-photo.png"; // card + main picture
+const RAJASTHAN_VIDEO_THUMB = "/images/journeys/rajasthan-hero-photo.png"; // VIDEO thumbnail
+const RAJASTHAN_ROAD = "/images/journeys/rajasthan-road.png"; // road thumbnail
+const RAJASTHAN_CAMP = "/images/journeys/rajasthan-camp.png"; // stay thumbnail
+const RAJASTHAN_VIDEO = "https://youtu.be/XXXXXXXXXXX"; // YouTube link, opens in a popup
+
+// goa and authentic south india (JOURNEY PAGE) ----------------------------------
+const GOA_PHOTO = "/images/journeys/goa-hero-photo.jpg"; // card + main picture
+const GOA_VIDEO_THUMB = "/images/journeys/goa-hero-photo.jpg"; // VIDEO thumbnail
+const GOA_ROAD = "/images/journeys/goa-road.png"; // road thumbnail
+const GOA_CAMP = "/images/journeys/goa-camp.png"; // stay thumbnail
+const GOA_VIDEO = "https://youtu.be/XXXXXXXXXXX"; // YouTube link, opens in a popup
+
+
+
+
+
 // ---- KONKAN TO KANYAKUMARI: A Wildlife & Spice Trail (JOURNEY PAGE)  -----------------------
 // File names are case-sensitive: note the small "k" in "kanyakumari-hero".
 const K2K_PHOTO = "/images/journeys/Konkan-kanyakumari-hero.JPG"; // card + main picture
@@ -72,6 +93,18 @@ const zanskar_VIDEO_THUMB = "/images/journeys/zanskar-hero-photo.png"; // VIDEO 
 const zanskar_ROAD = "/images/journeys/zanskar-road.png";
 const zanskar_CAMP = "/images/journeys/zanskar-camp.png"; // stay thumbnail
 const zanskar_VIDEO = "https://youtu.be/XXXXXXXXXXX"; // YouTube link, opens in a popup
+
+
+// Bhutan (JOURNEY PAGE) --------------------------------
+const bhutan_PHOTO = "/images/journeys/bhutan-hero-photo.png"; // card + main picture
+const bhutan_VIDEO_THUMB = "/images/journeys/bhutan-hero-photo.png"; // VIDEO thumbnail
+const bhutan_ROAD = "/images/journeys/bhutan-road.png";
+const bhutan_CAMP = "/images/journeys/bhutan-camp.png"; // stay thumbnail
+const bhutan_VIDEO = "https://youtu.be/XXXXXXXXXXX"; // YouTube link, opens in a popup
+
+
+
+
 
 // The folder name has spaces, so they are written as %20 (safe for Next.js).
 const LADAKH_DIR = "/images/journeys/Highest%20Road%20on%20Earth";
@@ -116,8 +149,16 @@ const zanskar_STAGES = [
   `${zanskar_DIR}/stage6.png`,
 ];
 
+// bhutan stages (the land of the thunder ) ----------------
 
-
+const bhutan_DIR = "/images/journeys/Land%20of%20the%20Thunder"; // 5 photos
+const bhutan_STAGES = [
+  `${bhutan_DIR}/stage1.png`,
+  `${bhutan_DIR}/stage2.png`,
+  `${bhutan_DIR}/stage3.png`,
+  `${bhutan_DIR}/stage4.png`,
+  `${bhutan_DIR}/stage5.png`,
+];
 //----- wildlife and spice trail stages (konkan to kanyakumari) ----------------
 const K2K_DIR = "/images/journeys/A%20Wildlife%20&%20Spice%20Trail"; // 6 photos
 const K2K_STAGES = [
@@ -177,7 +218,7 @@ const WILDLIFE_AND_SPICE_TRAIL_PHOTOS = [
 
 
 
-
+//
 
 // ---- CUSTOM TOURS: photos for each card (tap opens the gallery) ------
 
@@ -260,7 +301,7 @@ export const IMAGES = {
       [], // 2 Jul 2026 Little Tibet
       [], // 3 Apr 2026 K to K for WSMBA
       WILDLIFE_AND_SPICE_TRAIL_PHOTOS, // 4 Feb 2026 K2K
-      [], // 5 Jan 2026 Rajasthan
+      RAJASTHAN_PHOTO, // 5 Jan 2026 Rajasthan
       GHATS_AND_GOA_PHOTOS, // 6 Jan 2026 Goa
       HIGHEST_ROAD_PHOTOS_2025, // 7 Aug 2025 Ladakh
       WILDLIFE_AND_SPICE_TRAIL_PHOTOS, // 8 Nov 2023 K to K for Saving Lives
@@ -346,9 +387,37 @@ custom: {
 
    
 
-    bhutan: tour(5),
-    rajasthan: tour(6),
-    goa: tour(6),
+    bhutan: tour(5,{
+      card: bhutan_PHOTO,
+      heroVideo: "/videos/journeys/Ladakh-hero-video.mp4",
+      video: null,
+      thumbs: [null, null, null], // video, road, stay
+      stages: bhutan_STAGES,
+
+
+
+
+
+    }),
+    rajasthan: tour(6,{
+      card: RAJASTHAN_PHOTO,
+      heroVideo: "/videos/journeys/Ladakh-hero-video.mp4",
+      video: RAJASTHAN_VIDEO,
+      thumbs: [RAJASTHAN_VIDEO_THUMB, RAJASTHAN_ROAD, RAJASTHAN_CAMP],
+      //stages: RAJASTHAN_STAGES,
+    }),
+    goa: tour(6,{
+      card: GOA_PHOTO,
+      heroVideo: "/videos/journeys/Ladakh-hero-video.mp4",
+      video: GOA_VIDEO,
+      thumbs: [GOA_VIDEO_THUMB, GOA_ROAD, GOA_CAMP],
+      //stages: GOA_STAGES,
+
+
+
+
+
+    }),
 
     k2k: tour(6, {
       card: K2K_PHOTO,
