@@ -43,7 +43,6 @@ const LADAKH_VIDEO = "https://youtu.be/4GNGrHnER7g"; // YouTube link, opens in a
 
 
 
-
 // -------- ROYAL RAJASTHAN (JOURNEY PAGE) ----------------------------------
 const RAJASTHAN_PHOTO = "/images/journeys/rajasthan-hero-photo.png"; // card + main picture
 const RAJASTHAN_VIDEO_THUMB = "/images/journeys/rajasthan-hero-photo.png"; // VIDEO thumbnail
@@ -51,13 +50,14 @@ const RAJASTHAN_ROAD = "/images/journeys/rajasthan-road.png"; // road thumbnail
 const RAJASTHAN_CAMP = "/images/journeys/rajasthan-camp.png"; // stay thumbnail
 const RAJASTHAN_VIDEO = "https://youtu.be/XXXXXXXXXXX"; // YouTube link, opens in a popup
 
+
+
 // goa and authentic south india (JOURNEY PAGE) ----------------------------------
 const GOA_PHOTO = "/images/journeys/goa-hero-photo.jpg"; // card + main picture
 const GOA_VIDEO_THUMB = "/images/journeys/goa-hero-photo.jpg"; // VIDEO thumbnail
 const GOA_ROAD = "/images/journeys/goa-road.png"; // road thumbnail
 const GOA_CAMP = "/images/journeys/goa-camp.png"; // stay thumbnail
 const GOA_VIDEO = "https://youtu.be/XXXXXXXXXXX"; // YouTube link, opens in a popup
-
 
 
 
@@ -70,7 +70,7 @@ const K2K_ROAD = "/images/journeys/Konkan-Kanyakumari-road.JPG"; // road thumbna
 const K2K_CAMP = "/images/journeys/Konkan-Kanyakumari-camp.JPG"; // stay thumbnail
 const K2K_VIDEO = "https://youtu.be/biy7VCOMBD8"; // YouTube link, opens in a popup
 
-//-------------------------------------------------------------
+
 // ---- LITTLE TIBET  (JOURNEY PAGE) --------------------------------
 
 const TIBET_PHOTO = "/images/journeys/little-tibet-hero-photo.JPG"; // card + main picture
@@ -126,6 +126,18 @@ const UPPER_MUSTANG_STAGES = [
   `${UPPER_MUSTANG_DIR}/stage3.png`, // stage 3
   `${UPPER_MUSTANG_DIR}/stage4.png`, // stage 4
   `${UPPER_MUSTANG_DIR}/Stage 5 Kora La border marker.png`, // stage 5
+];
+
+
+// stages -------------------------------------------
+const RAJASTHAN_DIR = "/images/journeys/Royal%20Rajasthan"; // 6 photos
+const RAJASTHAN_STAGES = [
+  `${RAJASTHAN_DIR}/stage1.png`, // stage 1
+  `${RAJASTHAN_DIR}/stage2.png`, // stage 2
+  `${RAJASTHAN_DIR}/stage3.png`, // stage 3
+  `${RAJASTHAN_DIR}/stage4.png`, // stage 4
+  `${RAJASTHAN_DIR}/stage5.png`, // stage 5
+  `${RAJASTHAN_DIR}/stage6.png`, // stage 6
 ];
 
 //---------stages for litte tibet (spiti kinnor) ----------------
@@ -301,7 +313,7 @@ export const IMAGES = {
       [], // 2 Jul 2026 Little Tibet
       [], // 3 Apr 2026 K to K for WSMBA
       WILDLIFE_AND_SPICE_TRAIL_PHOTOS, // 4 Feb 2026 K2K
-      RAJASTHAN_PHOTO, // 5 Jan 2026 Rajasthan
+      [RAJASTHAN_PHOTO], // 5 Jan 2026 Rajasthan
       GHATS_AND_GOA_PHOTOS, // 6 Jan 2026 Goa
       HIGHEST_ROAD_PHOTOS_2025, // 7 Aug 2025 Ladakh
       WILDLIFE_AND_SPICE_TRAIL_PHOTOS, // 8 Nov 2023 K to K for Saving Lives
