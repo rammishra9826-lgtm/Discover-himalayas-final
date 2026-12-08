@@ -130,7 +130,7 @@ const UPPER_MUSTANG_STAGES = [
 
 
 // stages -------------------------------------------
-const RAJASTHAN_DIR = "/images/journeys/Royal%20Rajasthan"; // 6 photos
+const RAJASTHAN_DIR = "/images/journeys/Royal%20Rajasthan%20Ride"; // 6 photos
 const RAJASTHAN_STAGES = [
   `${RAJASTHAN_DIR}/stage1.png`, // stage 1
   `${RAJASTHAN_DIR}/stage2.png`, // stage 2
@@ -138,6 +138,17 @@ const RAJASTHAN_STAGES = [
   `${RAJASTHAN_DIR}/stage4.png`, // stage 4
   `${RAJASTHAN_DIR}/stage5.png`, // stage 5
   `${RAJASTHAN_DIR}/stage6.png`, // stage 6
+];
+
+//stages goa and authentic south india (JOURNEY PAGE) ----------------------------------
+const GOA_DIR = "/images/journeys/Goa%20and%20Authentic%20South%20India"; // 6 photos
+const GOA_STAGES = [
+  `${GOA_DIR}/stage1.png`, // stage 1
+  `${GOA_DIR}/stage2.png`, // stage 2
+  `${GOA_DIR}/stage3.png`, // stage 3
+  `${GOA_DIR}/stage4.png`, // stage 4
+  `${GOA_DIR}/stage5.png`, // stage 5
+  `${GOA_DIR}/stage6.png`, // stage 6
 ];
 
 //---------stages for litte tibet (spiti kinnor) ----------------
@@ -268,7 +279,10 @@ const ISRAELI_FATHER_PHOTOS = [
    });
 */
 
+
+
 export const IMAGES = {
+
   home: {
     heroVideo: "/videos/home/hero-promo.mp4", // 16:9 drone video (.mp4)
     gallery: [
@@ -297,6 +311,8 @@ export const IMAGES = {
       "/images/home/home-buttom5.jpg",
     ],
   },
+
+
   journeys: {
     hero: "/images/journeys/journey-hero.png",
     herovideo: "/videos/journeys/Ladakh-hero-video.mp4", // 16:9 drone video (.mp4)
@@ -313,7 +329,7 @@ export const IMAGES = {
       [], // 2 Jul 2026 Little Tibet
       [], // 3 Apr 2026 K to K for WSMBA
       WILDLIFE_AND_SPICE_TRAIL_PHOTOS, // 4 Feb 2026 K2K
-      [RAJASTHAN_PHOTO], // 5 Jan 2026 Rajasthan
+      [], // 5 Jan 2026 Rajasthan
       GHATS_AND_GOA_PHOTOS, // 6 Jan 2026 Goa
       HIGHEST_ROAD_PHOTOS_2025, // 7 Aug 2025 Ladakh
       WILDLIFE_AND_SPICE_TRAIL_PHOTOS, // 8 Nov 2023 K to K for Saving Lives
@@ -338,6 +354,10 @@ custom: {
     ],
     support: "/images/fleet/support-vehicle.png", // support vehicle
   },
+
+
+
+
   about: { hero: null },
   crew: {
     hero: "/images/crew/crew_with_vehicle.png", // top of the /crew page
@@ -416,20 +436,19 @@ custom: {
       heroVideo: "/videos/journeys/Ladakh-hero-video.mp4",
       video: RAJASTHAN_VIDEO,
       thumbs: [RAJASTHAN_VIDEO_THUMB, RAJASTHAN_ROAD, RAJASTHAN_CAMP],
-      //stages: RAJASTHAN_STAGES,
+      stages: RAJASTHAN_STAGES,
     }),
+
+
     goa: tour(6,{
       card: GOA_PHOTO,
       heroVideo: "/videos/journeys/Ladakh-hero-video.mp4",
       video: GOA_VIDEO,
       thumbs: [GOA_VIDEO_THUMB, GOA_ROAD, GOA_CAMP],
-      //stages: GOA_STAGES,
-
-
-
-
-
+      stages: GOA_STAGES,
     }),
+
+
 
     k2k: tour(6, {
       card: K2K_PHOTO,
