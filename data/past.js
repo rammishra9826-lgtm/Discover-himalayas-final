@@ -34,7 +34,7 @@ export const PAST = [
     "tour": "k2k",
     "riders": "17 Riders from Germany, UK, Switzerland and Portugal.",
     "note": "A fantastic journey through several coffee, tea and spice plantations of South India, across several wildlife sanctuaries",
-    "video": "https://youtu.be/4GNGrHnER7g"
+    "video": "https://youtu.be/iM612H8DnrE?si=WCv0vYMhCHt5LLPB"
   },
   {
     "when": "Jan 2026",
@@ -48,7 +48,7 @@ export const PAST = [
     "tour": "goa",
     "riders": "8 riders. Private tour with friends from UK.",
     "note": "Enjoying the Golden Beaches of Goa, riding over the Western Ghats with a visit to the architectural wonders of the Deccan Plateau",
-    "video": ""
+    "video": "https://youtu.be/biy7VCOMBD8?si=c81WT60jaSuFuzuv"
   },
   {
     "when": "Aug 2023",
@@ -63,6 +63,6 @@ export const PAST = [
     "title": "kullu to Kanyakumari for Saving Lives",
     "riders": "12 riders from India",
     "note": "Konkan to Kanyakumari, ridden to raise funds for Saving Lives. Long days, big hearts.",
-    "video": ""
+    "video": "https://youtu.be/y37oaKmsCR8?si=gRG-YWyBqpgG9Jmu"
   }
 ];

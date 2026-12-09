@@ -57,7 +57,7 @@ const GOA_PHOTO = "/images/journeys/goa-hero-photo.jpg"; // card + main picture
 const GOA_VIDEO_THUMB = "/images/journeys/goa-hero-photo.jpg"; // VIDEO thumbnail
 const GOA_ROAD = "/images/journeys/goa-road.png"; // road thumbnail
 const GOA_CAMP = "/images/journeys/goa-camp.png"; // stay thumbnail
-const GOA_VIDEO = "https://youtu.be/XXXXXXXXXXX"; // YouTube link, opens in a popup
+const GOA_VIDEO = "https://youtu.be/iM612H8DnrE?si=4012fKdt97RFaGB1"; // YouTube link, opens in a popup
 
 
 
@@ -68,7 +68,7 @@ const K2K_PHOTO = "/images/journeys/Konkan-kanyakumari-hero.JPG"; // card + main
 const K2K_VIDEO_THUMB = "/images/journeys/Konkan-kanyakumari-hero.JPG"; // VIDEO thumbnail
 const K2K_ROAD = "/images/journeys/Konkan-Kanyakumari-road.JPG"; // road thumbnail
 const K2K_CAMP = "/images/journeys/Konkan-Kanyakumari-camp.JPG"; // stay thumbnail
-const K2K_VIDEO = "https://youtu.be/biy7VCOMBD8"; // YouTube link, opens in a popup
+const K2K_VIDEO = "https://youtu.be/iM612H8DnrE?si=4012fKdt97RFaGB1"; // YouTube link, opens in a popup
 
 
 // ---- LITTLE TIBET  (JOURNEY PAGE) --------------------------------
@@ -77,7 +77,7 @@ const TIBET_PHOTO = "/images/journeys/little-tibet-hero-photo.JPG"; // card + ma
 const TIBET_VIDEO_THUMB = "/images/journeys/little-tibet-hero-photo.JPG"; // VIDEO thumbnail
 const TIBET_ROAD = "/images/journeys/little-tibet-road.png"; // road thumbnail
 const TIBET_CAMP = "/images/journeys/little-tibet-camp.JPG"; // stay thumbnail
-const TIBET_VIDEO = "https://youtu.be/XXXXXXXXXXX"; // YouTube link, opens in a popup
+const TIBET_VIDEO = "https://youtu.be/eSzWG6mh5k4?si=rC7JO2Hkrgbm80DW"; // YouTube link, opens in a popup
 
 //-------------UPPER MUSTANG (JOURNEY PAGE) --------------------------------
 const MUSTANG_PHOTO = "/images/journeys/Upper-Mustang-hero-photo.png"; // card + main picture
