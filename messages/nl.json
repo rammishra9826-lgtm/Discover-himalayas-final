@@ -1,0 +1,613 @@
+{
+  "Navbar": {
+    "pastJourneys": "Eerdere reizen",
+    "journeys": "Reizen",
+    "customTours": "Reizen op maat",
+    "about": "Over ons",
+    "crew": "Team",
+    "fleet": "Motoren",
+    "journal": "Reisblog",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "Footer": {
+    "description": "Begeleide reizen door India.",
+    "since": "Sinds 1994 in de Himalaya.",
+    "developer": "Websiteontwikkelaar:",
+    "newsletter": "Reisdata en nieuws, een paar keer per jaar",
+    "emailPlaceholder": "Uw e-mailadres",
+    "signUp": "Aanmelden",
+    "thankYou": "Bedankt",
+    "terms": "Voorwaarden",
+    "privacy": "Privacy"
+  },
+  "Home": {
+  "hero": {
+    "label": "Dronevideo: motorrijder bereikt de Khardung La · wordt zonder geluid herhaald",
+    "title": "Begeleide motorreizen door India",
+    "lead": "Kleine groepen, de juiste motoren voor elke route en een team dat alle wegen vooraf zelf heeft gereden.",
+    "button": "Ontdek onze reizen"
+  },
+  "intro": "Van de Himalaya tot het zuidelijkste punt van India en alles daartussenin. Een reisleider, een monteur en volgwagens op elke reis. Wij regelen de vergunningen, hotels en reserveonderdelen. U geniet van de rit.",
+  "gallery": {
+    "image1": "Oever van Pangong Tso met motorrijder en motor",
+    "image2": "Groep op de Khardung La",
+    "image3": "Portret van een motorrijder bij Chang La",
+    "image4": "Wateroversteek op de Shyok-weg",
+    "image5": "Motoren bij het kamp aan Tso Moriri"
+  },
+  "people": {
+    "imageLabel": "Foto: Vinod geeft de groep uitleg bij zonsopgang",
+    "title": "De mensen achter de reis",
+    "paragraph1": "We houden van motorrijden en rijden al jarenlang samen met onze gasten over deze wegen: Ladakh, Spiti, Goa en alles daartussenin.",
+    "paragraph2": "Het idee is hetzelfde gebleven: een kleine groep, een reisleider die elk dorp langs de route kent, een monteur met reserveonderdelen en volgwagens zodat een passagier kan uitrusten of een motorrijder een zware dag kan overslaan. Wij regelen de details, zodat u kunt genieten van de rit.",
+    "button": "Maak kennis met ons team →",
+    "quote": "Dankzij Vinods ervaring en zijn open en vriendelijke karakter kwamen we overal waar we gingen snel in contact met het land en zijn inwoners.",
+    "quoteCite": "Neil, Duitsland — Ladakh-reis"
+  },
+  "fleet": {
+    "title": "Onze motoren",
+    "description": "Motoren die zijn afgestemd op de route en worden onderhouden door onze eigen monteur, inclusief WA-verzekering, brandstof, olie en reserveonderdelen. Volgwagens vervoeren dagelijks de bagage en bieden een zitplaats aan iedereen die een deel van de route liever overslaat.",
+    "button": "Bekijk onze motoren →",
+    "slideLabel": "Onze motoren onderweg, foto {number} van {total}"
+  },
+  "testimonials": {
+    "title": "Ervaringen van motorrijders die terugkwamen"
+  },
+  "customTours": {
+    "kicker": "Reizen op maat",
+    "title": "Uw groep. Uw reisdata. Een route speciaal voor u.",
+    "description": "Motorclubs, families, vriendengroepen of een bedrijfsuitje op twee wielen. Vertel ons wie er meegaat en hoeveel tijd u heeft. Wij plannen de route, regelen de logistiek en rijden met u mee.",
+    "learnMore": "Zo werken reizen op maat",
+    "startPlanning": "Begin met plannen",
+    "slideLabel": "Groepsrit tijdens een reis op maat, foto {number}"
+  },
+  "finalButton": "Bekijk de reizen, reisdata en prijzen"
+},
+"Testimonials": {
+  "readFullReview": "Lees de volledige beoordeling",
+  "readReviewFrom": "Lees de volledige beoordeling van {name}",
+  "previousReviews": "Vorige beoordelingen",
+  "nextReviews": "Volgende beoordelingen",
+  "riderReviews": "Ervaringen van motorrijders",
+  "closeReviews": "Beoordelingen sluiten",
+  "previousReview": "Vorige beoordeling",
+  "nextReview": "Volgende beoordeling",
+      "stars": "{number} van 5 sterren"
+  },
+  "Gallery": {
+    "openPhoto": "Foto openen",
+    "openPhotoLabel": "Foto openen: {label}",
+    "title": "Fotogalerij",
+    "close": "Galerij sluiten",
+    "previous": "Vorige foto",
+    "next": "Volgende foto",
+    "showPhoto": "Foto {number} weergeven"
+  },
+  "FleetSlider": {
+  "carousel": "carrousel",
+  "title": "Foto's van onze motoren",
+  "slide": "dia",
+  "position": "{number} van {total}",
+  "choosePhoto": "Kies een foto"
+},
+"RotatingMedia": {
+  "slideshow": "Fotodiavoorstelling"
+},
+
+"About": {
+  "metadata": {
+    "title": "Over ons",
+    "description": "Vanuit Naggar, sinds 1994: de familie Kaistha en het verhaal van Discover Himalayas."
+  },
+  "hero": {
+    "label": "Archieffoto: Naggar, het pension en de vallei in de jaren negentig",
+    "kicker": "Over ons",
+    "title": "Vanuit Naggar, sinds 1994"
+  },
+  "story": {
+    "kicker": "Ons verhaal",
+    "title": "Een familie uit de vallei die elke kans benutte die de bergen boden",
+    "paragraph1": "Naggar ligt boven de rivier de Beas in de Kullu-vallei. Toen Vinod opgroeide, waren toerisme en appelteelt de enige inkomstenbronnen in de regio. Zijn vader opende het eerste pension in Naggar en de familie benutte elke kans die de bergen boden. Vinod werkt sinds 1994 in het toerisme bij Ragini Tours; Nadia sloot zich in 1999 bij hem aan.",
+    "paragraph2": "Een van die kansen was motorrijden. In 1996 maakte Vinod zijn eerste motorreizen naar Goa en Ladakh, geïnspireerd door reizigers die op hun motor door de vallei kwamen, en vanaf 2004 door Peter, een Duitse vriend die Classic Bike Adventure had opgericht. Discover Himalayas werd in 2008 opgericht voor trektochten, culturele, spirituele en wellnessreizen en organiseerde in 2011 zijn eerste motorreis.",
+    "paragraph3": "De passie is niet veranderd. Vinod rijdt nog steeds zelf en het team dat voor elke groep zorgt, is om hem heen gegroeid in plaats van hem te vervangen. Ons reisgebied blijft groeien: eerst Ladakh en Spiti, daarna Rajasthan, Goa, de met palmbomen omzoomde Konkan-kust, tropisch Zuid-India, Bhutan en Nepal, en binnenkort Noordoost-India en Madhya Pradesh."
+  },
+  "quote": {
+    "text": "Afgezien van de appelteelt was toerisme destijds de enige inkomstenbron in de regio. Mijn vader begon het eerste pension in Naggar, wat ons allerlei kansen bood. Welke richting die kansen ook op gingen, we grepen ze gewoon aan. Een van die kansen was motorrijden naar Goa en Ladakh.",
+    "cite": "Vinod, oprichter"
+  },
+  "unchanged": {
+    "kicker": "Wat niet is veranderd",
+    "personalCare": {
+      "title": "Persoonlijke aandacht",
+      "text": "Hetzelfde kleine team zorgt voor iedere gast, van de eerste aanvraag tot de laatste chai-pauze."
+    },
+    "localPeople": {
+      "title": "Dicht bij de lokale bevolking",
+      "text": "Grondige kennis van de lokale cultuur en vrienden in de dorpen langs elke route."
+    },
+    "ownRoutes": {
+      "title": "Onze eigen routes",
+      "text": "Elke reis hebben we zelf samengesteld en elke weg rijden we vooraf, voordat onze gasten er rijden."
+    }
+  }
+},
+
+"Crew": {
+  "metadata": {
+    "title": "Team",
+    "description": "Een reisleider, een monteur en een chauffeur van de volgwagen begeleiden elke groep."
+  },
+  "hero": {
+    "label": "Foto: het team met de volgwagens op een bergpas",
+    "kicker": "Team",
+    "title": "De mensen achter de reis"
+  },
+  "intro": "Motorrijders kennen onze teamleden bij naam. Een reisleider, een monteur en een chauffeur van de volgwagen begeleiden elke groep. De meesten van hen rijden al jarenlang samen met ons over deze wegen.",
+  "portrait": "Portret: {name}",
+  "team": {
+    "title": "Samen met u onderweg",
+    "count": "{count, plural, one {# persoon} other {# personen}}"
+  },
+  "cta": {
+    "title": "Op pad met ons team",
+    "description": "Kies een reis uit onze kalender of vertel ons over uw eigen groep, dan stippelen wij een passende route voor u uit.",
+    "contact": "Neem contact op"
+  }
+},
+
+"Fleet": {
+  "metadata": {
+    "title": "Motoren",
+    "description": "Royal Enfield Himalayan 450, Himalayan 411 en Bullet 500, onderhouden door onze eigen monteur, met volgwagens op elke reis."
+  },
+  "hero": {
+    "label": "Foto: onze motoren opgesteld voor het pension in Naggar",
+    "kicker": "Motoren",
+    "title": "Onze motoren"
+  },
+  "history": {
+    "imageLabel": "Archieffoto: Bullet 350 op een weg in de Himalaya in de jaren negentig",
+    "title": "Waarom deze motoren",
+    "paragraph1": "De Bullet kwam in de jaren vijftig met het leger naar India en was gebouwd voor de nieuwe grenswegen. Decennialang was het de enige motor die een dorpsmonteur in Ladakh kon repareren. Eicher nam het bedrijf in 1994 over en uit deze modellenreeks ontstonden de Himalayan 411 en de vloeistofgekoelde 450: eenvoudig te repareren, krachtig bij lage toerentallen, zelfs in de ijle berglucht, en helemaal thuis op bergwegen.",
+    "paragraph2": "Onze motorvloot verandert zodra er betere motoren beschikbaar komen. Wat niet verandert: elke motor wordt onderhouden door onze monteur en vooraf op de route gereden."
+  },
+  "support": {
+    "imageLabel": "Volgwagens en monteur bij Tanglang La",
+    "title": "Volgwagens",
+    "description": "De volgwagens rijden elke dag achter de groep aan met de monteur, reserveonderdelen, gereedschap, bagage, EHBO-uitrusting en zuurstof. Ze bieden zitplaatsen aan passagiers die liever een bergpas overslaan en aan motorrijders die voor die dag genoeg hebben gereden. Niemand wordt achtergelaten of hoeft uitgeput verder te rijden."
+  }
+},
+
+"CustomTours": {
+  "metadata": {
+    "title": "Reizen op maat",
+    "description": "Een route speciaal voor uw groep: motorclubs, families, vrienden en bedrijfsuitjes met zeven tot veertien motorrijders."
+  },
+  "hero": {
+    "label": "Dronefoto: besloten reisgroep op een afgelegen weg",
+    "kicker": "Reizen op maat",
+    "title": "Een route speciaal voor uw groep"
+  },
+  "intro": "De meeste motorrijders komen tegenwoordig als groep met een idee naar ons toe: een motorclub die twee weken zelfstandig door de bergen wil rijden, een familie die een verjaardag viert, of een bedrijf dat zijn team liever over de Khardung La laat rijden dan in een vergaderzaal laat zitten. Wij stemmen de reis volledig op u af — de route, het tempo, de motoren, de hotels en de reisdata — en rijden vervolgens met u mee.",
+  "process": {
+    "title": "Zo werkt het",
+    "step1": {
+      "title": "Vertel ons wat u voor ogen heeft",
+      "text": "Wie rijdt er mee, hoeveel ervaring hebben de deelnemers, hoeveel dagen heeft u, in welke maand wilt u reizen en wat voor soort routes zoekt u — hoge bergpassen, woestijn, kust, jungle of een combinatie? Een kort gesprek is meestal voldoende."
+    },
+    "step2": {
+      "title": "Wij stippelen de route uit",
+      "text": "Binnen een week ontvangt u een reisprogramma per dag, met afstanden, hoogtes, hotels en een prijs. Samen passen we het aan totdat alles klopt. Omdat wij deze wegen elk seizoen zelf rijden, weten we precies welke routes in welke maand toegankelijk zijn. Die kennis gebruiken we bij de planning."
+    },
+    "step3": {
+      "title": "Wij organiseren de reis",
+      "text": "Motoren, vergunningen, volgwagens, monteur, reisleider, alle hotels en maaltijden. Uw groep krijgt hetzelfde team en dezelfde persoonlijke aandacht als bij onze geplande reizen — zonder andere deelnemers buiten uw eigen groep."
+    }
+  },
+  "cases": {
+    "title": "Reizen die wij voor groepen hebben georganiseerd",
+    "note": "Voorbeeldteksten — vervangen door drie echte reizen op maat uit de afgelopen jaren, met toestemming van de groep en een foto van de reis.",
+    "case1": {
+      "title": "Een Israëlische vader en zijn 7 zonen",
+      "line": "Voorjaarsrit in de Himalaya"
+    },
+    "case2": {
+      "title": "Van Kullu naar Kanyakumari voor Saving Lives, 2023",
+      "line": "[Eén zin.]"
+    },
+    "case3": {
+      "title": "Van Goa naar Kanaziranga voor WSMBA, 2026",
+      "line": "[Eén zin.]"
+    }
+  },
+  "faq": {
+    "title": "Goed om te weten"
+  },
+  "cta": {
+    "title": "Vertel ons over uw groep",
+    "description": "Een paar regels zijn voldoende om te beginnen. Wij antwoorden binnen twee werkdagen."
+  }
+},
+
+"CustomCases": {
+  "openPhotos": "Foto's openen: {title}",
+  "groupPhoto": "Foto: de groep",
+  "photoCount": "{count, plural, one {# foto} other {# foto's}}",
+  "photoAlt": "{title}, foto {number}",
+  "dragToExplore": "Sleep om te verkennen"
+},
+"FAQ": {
+  "metadata": {
+    "title": "FAQ",
+    "description": "Veelgestelde vragen van motorrijders: rijervaring, motoren, hoogte, passagiers, inbegrepen diensten en het Rider Passport."
+  },
+  "title": "Veelgestelde vragen van motorrijders"
+},
+"Contact": {
+  "metadata": {
+    "title": "Contact",
+    "description": "Vraag informatie aan over een reis. Wij antwoorden binnen twee werkdagen met de beschikbaarheid en een boekingsformulier."
+  },
+  "title": "Informeer naar een reis",
+  "description": "Laat ons weten welke reis en welke reisdata uw voorkeur hebben. Wij antwoorden binnen twee werkdagen met de beschikbaarheid en een boekingsformulier.",
+  "customTour": "Reis op maat"
+},
+
+"EnquiryForm": {
+  "fields": {
+    "name": "Naam",
+    "email": "E-mailadres",
+    "journey": "Reis",
+    "dates": "Gewenste vertrekdatum",
+    "riders": "Motorrijders",
+    "pillions": "Passagiers",
+    "message": "Overige informatie"
+  },
+  "placeholders": {
+    "dates": "bijv. 25 juli 2027",
+    "message": "Rijervaring, vragen of een route op maat die u in gedachten heeft"
+  },
+  "dropdown": {
+    "notSure": "Nog niet zeker"
+  },
+  "buttons": {
+    "submit": "Aanvraag versturen",
+    "sending": "Bezig met versturen…"
+  },
+  "status": {
+    "idle": "Wij antwoorden binnen twee werkdagen.",
+    "sent": "Bedankt. Wij antwoorden binnen twee werkdagen.",
+    "error": "Er is iets misgegaan. Stuur rechtstreeks een e-mail naar {email}."
+  }
+},
+
+"Journeys": {
+  "metadata": {
+    "title": "Reizen",
+    "description": "Acht begeleide motorreizen voor 2027: Ladakh, Mustang, Bhutan, Zanskar, Spiti, Rajasthan, Goa en van de Konkan-kust naar Kanyakumari."
+  },
+  "hero": {
+    "label": "Dronefoto: een groep motorrijders onderweg naar een bergpas in de vroege ochtend",
+    "kicker": "Reizen · 2027",
+    "title": "reizen"
+  },
+  "intro": "Het landschap verandert elke dag een beetje: eerst dennenbossen, daarna de Sutlej-kloof en uiteindelijk helemaal geen bomen meer. Via de Kunzum-pas en Chandratal loopt de rondreis terug naar Lahaul en vervolgens naar Naggar."
+},
+
+"JourneyCommon": {
+  "labels": {
+    "terrain": "Terrein",
+    "rider": "Motorrijder",
+    "riderExperience": "Rijervaring",
+    "days": "dagen",
+    "day": "dag",
+    "km": "km",
+    "max": "max.",
+    "lowland": "Laagland",
+    "included": "Inbegrepen",
+    "tbc": "Nog te bepalen",
+    "fromTo": "{start} naar {end}",
+    "duration": "{count, plural, one {# dag} other {# dagen}}",
+    "departures": "{count, plural, one {# vertrekdatum} other {# vertrekdata}} in {year}"
+  },
+  "status": {
+    "open": "Beschikbaar",
+    "filling": "Loopt vol",
+    "last": "Laatste plaatsen",
+    "full": "Volgeboekt",
+    "request": "Op aanvraag"
+  },
+  "pricing": {
+    "onRequest": "Op aanvraag",
+    "priceOnRequest": "Prijs op aanvraag",
+    "perRider": "per motorrijder",
+    "pillion": "passagier",
+    "perPerson": "per persoon",
+    "perGroup": "per groep",
+    "singleSupplement": "Toeslag eenpersoonskamer",
+    "quoted": "Offerte op maat"
+  },
+  "buttons": {
+    "nextDeparture": "Volgende vertrekdatum",
+    "ask": "Vraag informatie",
+    "enquire": "Aanvragen",
+    "fullItinerary": "Volledig reisprogramma",
+    "bookJourney": "Boek deze reis",
+    "askJourney": "Vraag ons naar deze reis",
+    "customTours": "Reizen op maat",
+    "beforeRide": "Voor uw reis"
+  },
+  "media": {
+    "heroStill": "{region}: hoofdfoto",
+    "video": "Video",
+    "road": "Weg",
+    "stay": "Verblijf"
+  },
+  "terrainGrades": {
+    "1": "Eenvoudig",
+    "2": "Gemiddeld",
+    "3": "Uitdagend",
+    "4": "Veeleisend",
+    "5": "Expeditie"
+  },
+  "riderGrades": {
+    "1": "Elke zelfverzekerde motorrijder",
+    "2": "Enige toerervaring",
+    "3": "Ervaren",
+    "4": "Zeer ervaren",
+    "5": "Expert"
+  },
+  "terrainNotes": {
+    "1": "Goed asfalt, korte reisdagen en voldoende pauzes",
+    "2": "Voornamelijk asfalt met enkele beschadigde weggedeelten en bergwegen",
+    "3": "Lange reisdagen, ruwe wegen, gravelwegen en bergpassen",
+    "4": "Hoge bergpassen boven 5.000 m, wateroversteken en lange graveltrajecten",
+    "5": "Afgelegen gravelwegen, steile beklimmingen, smalle trajecten en reisdagen ver van hulp"
+  },
+  "riderNotes": {
+    "1": "Vertrouwd met motorrijden in het verkeer en op open wegen",
+    "2": "Ervaring met enkele meerdaagse motorreizen",
+    "3": "Vertrouwd met losse ondergrond en lange dagen op de motor",
+    "4": "Meerdere meerdaagse motorreizen, vertrouwd met gravel en grote hoogtes",
+    "5": "Zelfverzekerd offroad, gewend aan grote hoogtes en zware reisdagen"
+  },
+  "stageWords": {
+    "1": "Eén",
+    "2": "Twee",
+    "3": "Drie",
+    "4": "Vier",
+    "5": "Vijf",
+    "6": "Zes",
+    "7": "Zeven",
+    "8": "Acht"
+  }
+},
+
+"JourneyDetail": {
+  "hero": {
+    "label": "Dronefoto of korte videoclip: hoofdbeeld van {region}, motorrijder van achteren",
+    "book": "Boek deze reis",
+    "ask": "Vraag ons naar deze reis"
+  },
+  "glance": {
+    "duration": "Reisduur",
+    "ridingRest": "Rijdagen / rustdagen",
+    "startEnd": "Start / eindpunt",
+    "distance": "Afstand",
+    "highestAltitude": "Hoogste punt",
+    "motorcycle": "Motor",
+    "supportVehicle": "Volgwagen",
+    "terrain": "Terrein",
+    "riderExperience": "Rijervaring",
+    "groupSize": "Groepsgrootte",
+    "groupSizeValue": "7 tot 14 motorrijders"
+  },
+  "why": {
+    "kicker": "De reis",
+    "title": "Waarom motorrijden in {region}?"
+  },
+  "route": {
+    "kicker": "De route",
+    "mapLabel": "Routekaart: etappemarkeringen 1–{count}, routelijn in meerblauw, bergpassen met hoogteaanduidingen",
+    "mapAlt": "Routekaart, {name}",
+    "title": "Van {start} naar {end}"
+  },
+  "stages": {
+    "kicker": "Onderweg",
+    "title": "{number} etappes",
+    "stage": "Etappe {number}",
+    "imageLabel": "Etappe {number}: {description}"
+  },
+  "vinod": {
+    "kicker": "Vinods kijk op de reis",
+    "placeholder": "[Vinods persoonlijke kijk op deze reis: één of twee zinnen in zijn eigen woorden. Een spraakbericht is voldoende; wij schrijven het uit.]",
+    "author": "— Vinod, oprichter en hoofdreisleider"
+  },
+  "fit": {
+    "kicker": "Is deze reis iets voor u?",
+    "beforeRide": "Voor uw reis"
+  },
+  "departures": {
+    "kicker": "Aankomende vertrekdata",
+    "title": "Reis met ons mee",
+    "description": "Prijs per motorrijder op basis van een gedeelde kamer. Passagiers betalen een lager tarief; eenpersoonskamer +595 EUR. Inclusief motor, brandstof, volgwagens, monteur, accommodatie en vergunningen. Beschikbaarheid: Beschikbaar · Loopt vol · Laatste plaatsen · Volgeboekt. Vraag bij een volgeboekte reis naar de volgende vertrekdatum.",
+    "privateTitle": "Privéreis",
+    "privateDescription": "Uw reisdata, uw groep, 7 tot 14 motorrijders"
+  },
+  "itinerary": {
+    "title": "Dag voor dag",
+    "day": "dag"
+  },
+  "included": {
+    "title": "Wat is inbegrepen?",
+    "passport": "Uw <passport>Rider Passport</passport>, waarin de reisleider op de laatste avond de sticker van deze reis plakt en ondertekent, plus een tweede sticker voor uw motor",
+    "notIncluded": "Niet inbegrepen: internationale vluchten, visa, alcohol, fooien en maaltijden op vrije dagen. Raadpleeg de <faq>FAQ</faq> voor verzekerings- en rijbewijsvereisten."
+  },
+  "others": {
+    "title": "Andere reizen"
+  }
+},
+"VideoThumb": {
+  "label": "Video",
+  "play": "Video afspelen",
+  "title": "Reisvideo",
+  "close": "Video sluiten"
+},
+
+"PastJourneys": {
+  "metadata": {
+    "title": "Eerdere reizen",
+    "description": "Reizen sinds 2011: groepen, wegen en het Rider Passport."
+  },
+  "hero": {
+    "label": "Dronevideo: de mooiste momenten van onze reizen in 60 seconden",
+    "kicker": "Eerdere reizen",
+    "title": "Reizen sinds 2011"
+  },
+  "passport": {
+    "imageLabel": "Foto: een geopend Rider Passport op een tanktas, met reissticker en handgeschreven notities",
+    "kicker": "Rider Passport",
+    "title": "Elke reis in uw paspoort",
+    "paragraph1": "Tijdens uw eerste reis ontvangt u een Rider Passport. Op de laatste avond van elke reis plakt uw reisleider de sticker van die reis in het paspoort en zet er een handtekening overheen. U schrijft vijf korte notities: het mooiste moment, de zwaarste dag, een persoon die u zich zult herinneren, een weg die u opnieuw wilt rijden en één regel voor de volgende keer.",
+    "paragraph2": "Elke reis heeft een eigen sticker voor het jaar waarin u de reis hebt gemaakt. U ontvangt ook een tweede sticker voor uw motor. Elke sticker telt mee voor de mijlpalen bij drie, vijf en tien reizen. Geplande reizen en reizen op maat tellen even zwaar mee.",
+    "milestoneNote": "[Beloningen voor het bereiken van mijlpalen moeten nog worden bevestigd door Discover Himalayas.]",
+    "cta": "Vind uw volgende reis"
+  }
+},
+"PastCard": {
+  "media": {
+    "groupPhoto": "Groepsfoto",
+    "video": "Video",
+    "road": "Weg",
+    "camp": "Kamp",
+    "pass": "Bergpas"
+  },
+  "accessibility": {
+    "openPhotos": "Foto's openen: {name}, {date}",
+    "playVideo": "Video afspelen: {name}, {date}",
+    "openAllPhotos": "Alle {count} foto's openen",
+    "openPhoto": "Foto {number} openen",
+    "photoAlt": "{name}, foto {number}",
+    "videoDialog": "Video van {name}",
+    "closeVideo": "Video sluiten"
+  },
+  "links": {
+    "watchYouTube": "Bekijken op YouTube",
+    "viewJourney": "Bekijk deze reis"
+  }
+},
+"PastLightbox": {
+  "dialog": "Foto's van {title}",
+  "close": "Foto's sluiten",
+  "previous": "Vorige foto",
+  "next": "Volgende foto",
+  "photoAlt": "{title}, foto {number}",
+  "showPhoto": "Foto {number} bekijken"
+},
+
+"Journal": {
+  "metadata": {
+    "title": "Journaal",
+    "description": "Routekennis uit drie decennia op deze wegen, geschreven door de mensen die onze motorreizen begeleiden."
+  },
+  "title": "Journaal",
+  "intro": "Routekennis uit drie decennia op deze wegen. Geschreven door de mensen die onze motorreizen begeleiden, voor degenen die er een plannen."
+},
+"JournalDetail": {
+  "readingTime": "{count, plural, one {# minuut leestijd} other {# minuten leestijd}}",
+  "journey": {
+    "kicker": "De reis",
+    "nextDeparture": "volgende vertrekdatum {date}",
+    "cta": "Bekijk de reis"
+  },
+  "related": {
+    "title": "Meer uit het journaal",
+    "allEntries": "Alle artikelen"
+  }
+},
+"PostCard": {
+  "photo": "Foto",
+  "comingSoon": "Binnenkort"
+},
+
+"Privacy": {
+  "metadata": {
+    "title": "Privacy"
+  },
+  "title": "Privacy",
+  "placeholder": "[De privacyverklaring moet nog door Discover Himalayas worden verstrekt.]"
+},
+"Terms": {
+  "metadata": {
+    "title": "Boekings- en annuleringsvoorwaarden",
+    "description": "Informatie over boekingen, annuleringen, motorborg en betalingen voor alle reizen en reizen op maat."
+  },
+  "title": "Boeking en annulering",
+  "intro": "Voor alle reizen en reizen op maat. Dezelfde tekst wordt bij elk boekingsformulier en elke offerte meegestuurd.",
+  "booking": {
+    "title": "Boeking",
+    "description": "Wij bevestigen uw plaats zodra uw aanbetaling van EUR 500 per persoon (of het equivalent in uw valuta) op onze bankrekening is ontvangen. Het resterende bedrag moet uiterlijk drie maanden vóór aanvang van de reis worden betaald. De opgegeven prijs is de prijs die u betaalt: wat wel en niet is inbegrepen, staat vermeld in het reisprogramma. Zodra de reis is begonnen, worden er geen extra kosten toegevoegd."
+  },
+  "cancellation": {
+    "title": "Annulering",
+    "when": "Wanneer u annuleert",
+    "retained": "Wat wij inhouden",
+    "row1": {
+      "period": "Meer dan drie maanden vóór aanvang van de reis",
+      "amount": "De aanbetaling van EUR 500"
+    },
+    "row2": {
+      "period": "Tussen drie en twee maanden vóór aanvang van de reis",
+      "amount": "50 procent van de reissom"
+    },
+    "row3": {
+      "period": "Eén maand of minder vóór aanvang van de reis",
+      "amount": "De volledige reissom"
+    },
+    "description": "Wij zullen altijd eerst proberen uw boeking naar een andere vertrekdatum te verplaatsen. Wij raden u aan vóór de reis in uw eigen land een reisverzekering af te sluiten die annulering, medische zorg en motorrijden op hoogtes boven 4.000 m dekt."
+  },
+  "motorcycleDeposit": {
+    "title": "Motorborg",
+    "description": "Elke motorrijder ondertekent vóór de eerste rijdag een overeenkomst betreffende de motorborg. Bij zelf veroorzaakte schade aan de motor draagt de motorrijder een eigen risico van maximaal EUR 500 per motor (Bullet 500, Himalayan 411 en Himalayan 450), dat vóór het einde van de reis moet worden betaald. De staat van de motor wordt bij de overdracht vastgelegd."
+  },
+  "payment": {
+    "title": "Betaling",
+    "accountHolder": "Rekeninghouder",
+    "bank": "Bank",
+    "accountNumber": "Rekeningnummer",
+    "swift": "SWIFT",
+    "ifsc": "IFSC",
+    "instructions": "Vermeld uw naam en de naam van de reis bij de omschrijving van de bankoverschrijving en stuur ons de bevestiging per e-mail of WhatsApp."
+  },
+  "registeredOffice": {
+    "title": "Geregistreerde vestigingsplaats",
+    "description": "Discover Himalayas, Ragini Cottages, V.P.O. Naggar, Tehsil Kullu, Kullu 175130, Himachal Pradesh, India. Directeur en eigenaar: Vinod Kaistha. Registratienummer 2-53/2008-MNL-TD-2756, Departement van Toerisme, regering van Himachal Pradesh. GST 02AEXPK2164C1ZP."
+  }
+},
+"NotFound": {
+  "title": "Deze weg bestaat niet",
+  "description": "De pagina die u zocht, is verplaatst of heeft nooit bestaan.",
+  "journeys": "Bekijk de reizen",
+  "home": "Terug naar het begin"
+},
+
+"SEO": {
+  "tagline": "Begeleide motorreizen door India",
+  "description": "Begeleide motorreizen in kleine groepen: Ladakh, Spiti, Nepal, Bhutan, Rajasthan, Goa en meer. Een reisleider, monteur en volgvoertuigen op elke reis."
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}

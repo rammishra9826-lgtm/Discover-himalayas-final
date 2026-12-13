@@ -1,0 +1,53 @@
+
+{
+  "neil": {
+    "country": "Duitsland",
+    "trip": "Ladakh-reis",
+    "review": [
+      "De motorreis door Ladakh met mijn vader en mijn Duitse vrienden was een ervaring om nooit te vergeten! Unieke kloosters, spectaculaire uitzichten, vriendelijke mensen … en wat een rit! Vinod en zijn team hebben ons een heel bijzondere reis bezorgd. Alles was uitstekend georganiseerd en voorbereid. Dankzij Vinods ervaring en zijn bijzonder open en vriendelijke karakter kwamen we overal waar we gingen snel in contact met het land en zijn inwoners. We zullen deze ervaring zeker nog jarenlang als een kostbare herinnering koesteren."
+    ]
+  },
+  "alex-katty": {
+    "country": "Bourgondië, Frankrijk",
+    "trip": "Goa en Zuid-India",
+    "review": [
+      "Wat een motorreis door Goa en het zuiden van India! Hier kan iedere motorrijder alleen maar van dromen. Vinod en Nadia brachten ons naar ongelooflijke plekken die ons enthousiast maakten, zelfs als ervaren India-reizigers die eerder al een tiental individuele reizen hadden gemaakt.",
+      "De ongelooflijk mooie en fantastische motorreis die ik zes maanden eerder met hen door de Spiti-vallei in de Himalaya had gemaakt, zorgde ervoor dat ik geen seconde twijfelde om mee te gaan naar Zuid-India. Het zijn twee onvergetelijke reizen geworden … voor herhaling vatbaar!"
+    ]
+  },
+  "didier": {
+    "country": "België",
+    "trip": "Klein-Tibet, 2018",
+    "review": [
+      "Hallo, ik heb in 2018 deelgenomen aan de Klein-Tibet-reis. Wat een geweldige ervaring, met adembenemende landschappen en allerlei soorten wegen. Perfecte organisatie, een geweldige gastheer en een zeer ervaren gids. Een bijzonder aanbevolen motorreis op betrouwbare Enfield-motoren."
+    ]
+  },
+  "bob": {
+    "country": "België",
+    "trip": "Klein-Tibet",
+    "review": [
+      "De Klein-Tibet-reis is een indrukwekkende tocht waarbij elke bocht adembenemende uitzichten biedt op immense gletsjers, schilderachtige bergen, diepe kloven en turquoise wateren. Een fantastische ervaring … met een ontzettend leuk team … absoluut een aanrader!"
+    ]
+  },
+  "thierry": {
+    "country": "België",
+    "trip": "Klein-Tibet",
+    "review": [
+      "Het is nauwelijks voor te stellen wat Vinod en zijn team tijdens deze fantastische Klein-Tibet-reis voor ons hebben gedaan. Na jarenlang door India te hebben gereisd, dacht ik dat het moeilijk zou zijn om nog indruk op mij te maken. Ik had het mis. Geweldige motoren, uitstekende begeleiding, onovertroffen eten en accommodatie en fantastisch contact met de lokale bevolking. Ik wil meer …"
+    ]
+  },
+  "anders": {
+    "country": "Zweden",
+    "review": [
+      "Het was een geweldige en interessante ervaring om met je te rijden, Vinod! Dankzij zijn goede begeleiding en kennis van het land, de mensen en de cultuur hebben we veel interessante plaatsen bezocht."
+    ]
+  },
+  "bernie": {
+    "country": "België",
+    "trip": "Spiti, Klein-Tibet",
+    "review": [
+      "Mijn ervaring was zo ongelooflijk, fantastisch en geweldig … ik heb geen woorden om het te beschrijven. Ik houd van avontuur en ga graag uitdagingen aan. Ik kreeg de kans om met Vinod naar Spiti, Klein-Tibet, te rijden. Het was tegelijkertijd magisch en spiritueel. Voortdurend zo dicht bij Moeder Aarde, met elke nacht een comfortabel verblijf midden in de prachtige natuur. Op de terugweg reden we over een van de gevaarlijkste routes ter wereld, de Rohtang-pas. Doorweekt tot op het bot trotseerden we de modderige, mistige Rohtang-weg. Wat een plezier! Ja, dit moet je absoluut minstens één keer in je leven meemaken!",
+      "Bij een volgende reis ben ik er weer bij, beloofd!"
+    ]
+  }
+}

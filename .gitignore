@@ -4,3 +4,10 @@ out
 .env*.local
 .vercel
 .DS_Store
+# Environment variables
+.env
+.env.*
+
+# Allow environment variable templates
+!.env.example
+!.env.local.example

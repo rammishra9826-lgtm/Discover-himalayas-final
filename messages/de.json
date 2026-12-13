@@ -1,0 +1,614 @@
+{
+  "Navbar": {
+    "pastJourneys": "Vergangene Reisen",
+    "journeys": "Reisen",
+    "customTours": "Individuelle Touren",
+    "about": "Über uns",
+    "crew": "Team",
+    "fleet": "Motorräder",
+    "journal": "Reiseblog",
+    "faq": "FAQ",
+    "contact": "Kontakt"
+  },
+  "Footer": {
+    "description": "Geführte Reisen durch Indien.",
+    "since": "Seit 1994 im Himalaya.",
+    "developer": "Website-Entwickler:",
+    "newsletter": "Reisetermine und Neuigkeiten, mehrmals im Jahr",
+    "emailPlaceholder": "Ihre E-Mail-Adresse",
+    "signUp": "Anmelden",
+    "thankYou": "Vielen Dank",
+    "terms": "AGB",
+    "privacy": "Datenschutz"
+  },
+  "Home": {
+  "hero": {
+    "label": "Drohnenvideo: Motorradfahrer auf dem Khardung La · lautlose Endlosschleife",
+    "title": "Geführte Motorradreisen durch Indien",
+    "lead": "Kleine Gruppen, die passenden Motorräder für jede Strecke und ein Team, das alle Routen bereits selbst gefahren ist.",
+    "button": "Reisen entdecken"
+  },
+  "intro": "Vom Himalaya bis zur südlichsten Spitze Indiens und alles dazwischen. Ein Tourguide, ein Mechaniker und Begleitfahrzeuge auf jeder Reise. Wir kümmern uns um Genehmigungen, Hotels und Ersatzteile. Sie genießen die Fahrt.",
+  "gallery": {
+    "image1": "Ufer des Pangong Tso mit Fahrer und Motorrad",
+    "image2": "Gruppe auf dem Khardung La",
+    "image3": "Porträt eines Motorradfahrers am Chang La",
+    "image4": "Wasserdurchfahrt auf der Shyok-Straße",
+    "image5": "Motorräder am Camp am Tso Moriri"
+  },
+  "people": {
+    "imageLabel": "Foto: Vinod bei der Gruppenbesprechung im Morgengrauen",
+    "title": "Die Menschen hinter der Reise",
+    "paragraph1": "Wir lieben das Motorradfahren und verbringen seit vielen Jahren unser Leben damit, diese Straßen gemeinsam mit unseren Gästen zu erkunden: Ladakh, Spiti, Goa und alles dazwischen.",
+    "paragraph2": "Die Idee ist dieselbe geblieben: eine kleine Gruppe, ein Tourguide, der jedes Dorf entlang der Route kennt, ein Mechaniker mit Ersatzteilen und Begleitfahrzeuge, damit Mitfahrende eine Pause machen oder Fahrer einen anstrengenden Tag aussetzen können. Wir kümmern uns um die Details, damit Sie die Fahrt genießen können.",
+    "button": "Unser Team kennenlernen →",
+    "quote": "Dank Vinods Erfahrung und seiner offenen und freundlichen Art fanden wir überall, wo wir hinkamen, schnell Zugang zum Land und seinen Menschen.",
+    "quoteCite": "Neil, Deutschland — Ladakh-Reise"
+  },
+  "fleet": {
+    "title": "Unsere Motorräder",
+    "description": "Motorräder, die passend zur jeweiligen Strecke ausgewählt und von unserem eigenen Mechaniker gewartet werden. Haftpflichtversicherung, Kraftstoff, Öl und Ersatzteile sind inklusive. Begleitfahrzeuge transportieren täglich das Gepäck und bieten einen Sitzplatz für alle, die einen Streckenabschnitt lieber auslassen möchten.",
+    "button": "Unsere Motorräder entdecken →",
+    "slideLabel": "Unsere Motorräder unterwegs, Foto {number} von {total}"
+  },
+  "testimonials": {
+    "title": "Erfahrungen von Fahrern, die wiedergekommen sind"
+  },
+  "customTours": {
+    "kicker": "Individuelle Touren",
+    "title": "Ihre Gruppe. Ihre Termine. Ihre individuelle Route.",
+    "description": "Motorradclubs, Familien, Freundesgruppen oder ein Firmenevent auf zwei Rädern. Sagen Sie uns, wer mitfährt und wie viel Zeit Sie haben. Wir planen die Route, organisieren die Logistik und begleiten Sie auf der Reise.",
+    "learnMore": "So funktionieren individuelle Touren",
+    "startPlanning": "Jetzt planen",
+    "slideLabel": "Gruppenausfahrt einer individuellen Tour, Foto {number}"
+  },
+  "finalButton": "Reisen, Termine und Preise entdecken"
+},
+"Testimonials": {
+  "readFullReview": "Vollständige Bewertung lesen",
+  "readReviewFrom": "Vollständige Bewertung von {name} lesen",
+  "previousReviews": "Vorherige Bewertungen",
+  "nextReviews": "Nächste Bewertungen",
+  "riderReviews": "Erfahrungsberichte",
+  "closeReviews": "Bewertungen schließen",
+  "previousReview": "Vorherige Bewertung",
+  "nextReview": "Nächste Bewertung",
+      "stars": "{number} von 5 Sternen"
+  },
+  "Gallery": {
+    "openPhoto": "Foto öffnen",
+    "openPhotoLabel": "Foto öffnen: {label}",
+    "title": "Fotogalerie",
+    "close": "Galerie schließen",
+    "previous": "Vorheriges Foto",
+    "next": "Nächstes Foto",
+    "showPhoto": "Foto {number} anzeigen"
+  },
+  "FleetSlider": {
+  "carousel": "Karussell",
+  "title": "Fotos unserer Motorräder",
+  "slide": "Folie",
+  "position": "{number} von {total}",
+  "choosePhoto": "Foto auswählen"
+},
+"RotatingMedia": {
+  "slideshow": "Foto-Diashow"
+},
+
+"About": {
+  "metadata": {
+    "title": "Über uns",
+    "description": "Aus Naggar, seit 1994: die Familie Kaistha und die Geschichte von Discover Himalayas."
+  },
+  "hero": {
+    "label": "Archivfoto: Naggar, das Gästehaus und das Tal in den 1990er-Jahren",
+    "kicker": "Über uns",
+    "title": "Aus Naggar, seit 1994"
+  },
+  "story": {
+    "kicker": "Unsere Geschichte",
+    "title": "Eine Familie aus dem Tal, die jeden Weg nutzte, den die Berge ihr eröffneten",
+    "paragraph1": "Naggar liegt oberhalb des Flusses Beas im Kullu-Tal. Als Vinod aufwuchs, waren der Tourismus und der Apfelanbau die einzigen Einnahmequellen der Region. Sein Vater eröffnete das erste Gästehaus in Naggar, und die Familie nutzte jede Gelegenheit, die sich ihr in den Bergen bot. Vinod arbeitet seit 1994 mit Ragini Tours im Tourismus; Nadia kam 1999 dazu.",
+    "paragraph2": "Eine dieser Möglichkeiten war das Motorradfahren. 1996 unternahm Vinod seine ersten Motorradreisen nach Goa und Ladakh, inspiriert von Reisenden, die mit ihren Motorrädern durch das Tal fuhren, und ab 2004 von Peter, einem deutschen Freund und Gründer von Classic Bike Adventure. Discover Himalayas wurde 2008 für Trekking-, Kultur-, spirituelle und Wellnessreisen gegründet und veranstaltete 2011 seine erste Motorradreise.",
+    "paragraph3": "Die Leidenschaft ist unverändert geblieben. Vinod fährt noch immer selbst Motorrad, und das Team, das jede Gruppe betreut, ist um ihn herum gewachsen, anstatt ihn zu ersetzen. Unser Reisegebiet wächst stetig: zunächst Ladakh und Spiti, dann Rajasthan, Goa, die palmengesäumte Konkan-Küste, das tropische Südindien, Bhutan und Nepal und als Nächstes Nordostindien und Madhya Pradesh."
+  },
+  "quote": {
+    "text": "Abgesehen vom Apfelanbau war der Tourismus damals die einzige Einnahmequelle der Region. Mein Vater eröffnete das erste Gästehaus in Naggar, wodurch sich uns viele Möglichkeiten boten. Wir nutzten sie einfach, egal in welche Richtung sie führten. Eine dieser Möglichkeiten waren Motorradreisen nach Goa und Ladakh.",
+    "cite": "Vinod, Gründer"
+  },
+  "unchanged": {
+    "kicker": "Was sich nicht verändert hat",
+    "personalCare": {
+      "title": "Persönliche Betreuung",
+      "text": "Dasselbe kleine Team betreut jeden Gast, von der ersten Anfrage bis zur letzten Chai-Pause."
+    },
+    "localPeople": {
+      "title": "Nah an den Menschen",
+      "text": "Fundierte Kenntnisse der lokalen Kultur und Freunde in den Dörfern entlang jeder Route."
+    },
+    "ownRoutes": {
+      "title": "Unsere eigenen Routen",
+      "text": "Jede Reise wird von uns selbst geplant, und jede Straße fahren wir ab, bevor unsere Gäste sie befahren."
+    }
+  }
+},
+
+"Crew": {
+  "metadata": {
+    "title": "Team",
+    "description": "Ein Tourguide, ein Mechaniker und ein Fahrer des Begleitfahrzeugs begleiten jede Gruppe."
+  },
+  "hero": {
+    "label": "Foto: das Team mit den Begleitfahrzeugen auf einem Gebirgspass",
+    "kicker": "Team",
+    "title": "Die Menschen hinter der Reise"
+  },
+  "intro": "Unsere Motorradfahrer kennen die Teammitglieder beim Namen. Ein Tourguide, ein Mechaniker und ein Fahrer des Begleitfahrzeugs begleiten jede Gruppe. Die meisten von ihnen sind seit Jahren mit uns auf diesen Straßen unterwegs.",
+  "portrait": "Porträt: {name}",
+  "team": {
+    "title": "Mit Ihnen unterwegs",
+    "count": "{count, plural, one {# Person} other {# Personen}}"
+  },
+  "cta": {
+    "title": "Mit unserem Team unterwegs",
+    "description": "Wählen Sie eine Reise aus unserem Kalender oder erzählen Sie uns von Ihrer eigenen Gruppe, und wir planen die passende Route für Sie.",
+    "contact": "Kontakt aufnehmen"
+  }
+},
+
+"Fleet": {
+  "metadata": {
+    "title": "Motorräder",
+    "description": "Royal Enfield Himalayan 450, Himalayan 411 und Bullet 500, gewartet von unserem eigenen Mechaniker, mit Begleitfahrzeugen auf jeder Reise."
+  },
+  "hero": {
+    "label": "Foto: unsere Motorräder vor dem Gästehaus in Naggar",
+    "kicker": "Motorräder",
+    "title": "Unsere Motorräder"
+  },
+  "history": {
+    "imageLabel": "Archivfoto: Bullet 350 auf einer Straße im Himalaya in den 1990er-Jahren",
+    "title": "Warum diese Motorräder",
+    "paragraph1": "Die Bullet kam in den 1950er-Jahren mit der Armee nach Indien und war für die neuen Grenzstraßen ausgelegt. Jahrzehntelang war sie das einzige Motorrad, das ein Dorfmechaniker in Ladakh reparieren konnte. Eicher übernahm das Unternehmen 1994, und aus dieser Modellreihe entwickelten sich die Himalayan 411 und die flüssigkeitsgekühlte 450: einfach zu reparieren, kraftvoll bei niedrigen Drehzahlen, selbst in dünner Höhenluft, und auf Bergstraßen ganz in ihrem Element.",
+    "paragraph2": "Unsere Motorradflotte verändert sich, sobald bessere Modelle verfügbar sind. Was sich nicht ändert: Jedes Motorrad wird von unserem Mechaniker gewartet und vor Ihrer Reise auf der Route gefahren."
+  },
+  "support": {
+    "imageLabel": "Begleitfahrzeuge und Mechaniker am Tanglang La",
+    "title": "Begleitfahrzeuge",
+    "description": "Die Begleitfahrzeuge folgen der Gruppe jeden Tag mit dem Mechaniker, Ersatzteilen, Werkzeugen, Gepäck, Erste-Hilfe-Ausrüstung und Sauerstoff. Sie bieten Sitzplätze für Mitfahrende, die einen Gebirgspass lieber auslassen möchten, und für Motorradfahrer, die für diesen Tag genug gefahren sind. Niemand wird zurückgelassen oder muss sich erschöpft weiterkämpfen."
+  }
+},
+
+"CustomTours": {
+  "metadata": {
+    "title": "Individuelle Touren",
+    "description": "Eine individuelle Route für Ihre Gruppe: Motorradclubs, Familien, Freunde und Firmenevents mit sieben bis vierzehn Motorradfahrern."
+  },
+  "hero": {
+    "label": "Drohnenaufnahme: private Reisegruppe auf einer abgelegenen Straße",
+    "kicker": "Individuelle Touren",
+    "title": "Eine Route speziell für Ihre Gruppe"
+  },
+  "intro": "Die meisten unserer Motorradfahrer kommen heute als Gruppe mit einer Idee zu uns: ein Motorradclub, der zwei Wochen allein in den Bergen verbringen möchte, eine Familie, die einen Geburtstag feiert, oder ein Unternehmen, das sein Team lieber über den Khardung La führt als in einen Konferenzraum. Wir gestalten die Reise nach Ihren Wünschen — die Route, das Tempo, die Motorräder, die Hotels und die Termine — und begleiten Sie anschließend auf der Reise.",
+  "process": {
+    "title": "So funktioniert es",
+    "step1": {
+      "title": "Erzählen Sie uns von Ihren Wünschen",
+      "text": "Wer fährt mit, wie erfahren sind die Teilnehmer, wie viele Tage stehen zur Verfügung, in welchem Monat möchten Sie reisen und welche Art von Strecken bevorzugen Sie — hohe Gebirgspässe, Wüste, Küste, Dschungel oder eine Mischung daraus? Ein kurzes Gespräch klärt meist alles."
+    },
+    "step2": {
+      "title": "Wir planen die Route",
+      "text": "Innerhalb einer Woche erhalten Sie einen detaillierten Tagesreiseplan mit Entfernungen, Höhenlagen, Hotels und einem Preis. Gemeinsam passen wir ihn an, bis alles stimmt. Da wir die Straßen jede Saison selbst befahren, wissen wir, welche Strecken in welchem Monat geöffnet sind. Dieses Wissen fließt in die Planung ein."
+    },
+    "step3": {
+      "title": "Wir organisieren die Reise",
+      "text": "Motorräder, Genehmigungen, Begleitfahrzeuge, Mechaniker, Tourguide, alle Hotels und Mahlzeiten. Ihre Gruppe erhält dasselbe Team und dieselbe Betreuung wie bei unseren regulären Touren — ohne weitere Teilnehmer außerhalb Ihrer Gruppe."
+    }
+  },
+  "cases": {
+    "title": "Reisen, die wir für Gruppen organisiert haben",
+    "note": "Platzhalterbeispiele — durch drei echte individuelle Touren aus den letzten Jahren ersetzen, mit Zustimmung der Gruppe und einem Foto von der Reise.",
+    "case1": {
+      "title": "Ein israelischer Vater und seine 7 Söhne",
+      "line": "Frühlingstour im Himalaya"
+    },
+    "case2": {
+      "title": "Von Kullu nach Kanyakumari für Saving Lives, 2023",
+      "line": "[Ein Satz.]"
+    },
+    "case3": {
+      "title": "Von Goa nach Kanaziranga für WSMBA, 2026",
+      "line": "[Ein Satz.]"
+    }
+  },
+  "faq": {
+    "title": "Gut zu wissen"
+  },
+  "cta": {
+    "title": "Erzählen Sie uns von Ihrer Gruppe",
+    "description": "Ein paar Zeilen genügen für den Anfang. Wir antworten innerhalb von zwei Werktagen."
+  }
+},
+
+"CustomCases": {
+  "openPhotos": "Fotos öffnen: {title}",
+  "groupPhoto": "Foto: die Gruppe",
+  "photoCount": "{count, plural, one {# Foto} other {# Fotos}}",
+  "photoAlt": "{title}, Foto {number}",
+  "dragToExplore": "Ziehen zum Erkunden"
+},
+"FAQ": {
+  "metadata": {
+    "title": "FAQ",
+    "description": "Häufige Fragen von Motorradfahrern: Fahrerfahrung, Motorräder, Höhenlage, Mitfahrende, enthaltene Leistungen und der Rider Passport."
+  },
+  "title": "Häufige Fragen unserer Motorradfahrer"
+},
+
+"Contact": {
+  "metadata": {
+    "title": "Kontakt",
+    "description": "Fragen Sie eine Reise an. Wir antworten innerhalb von zwei Werktagen mit Informationen zur Verfügbarkeit und einem Buchungsformular."
+  },
+  "title": "Fragen Sie eine Reise an",
+  "description": "Teilen Sie uns mit, welche Reise und welche Termine Sie interessieren. Wir antworten innerhalb von zwei Werktagen mit Informationen zur Verfügbarkeit und einem Buchungsformular.",
+  "customTour": "Individuelle Tour"
+},
+
+"EnquiryForm": {
+  "fields": {
+    "name": "Name",
+    "email": "E-Mail",
+    "journey": "Reise",
+    "dates": "Bevorzugter Reisetermin",
+    "riders": "Motorradfahrer",
+    "pillions": "Mitfahrende",
+    "message": "Weitere Informationen"
+  },
+  "placeholders": {
+    "dates": "z. B. 25. Juli 2027",
+    "message": "Fahrerfahrung, Fragen oder eine individuelle Route, die Sie sich vorstellen"
+  },
+  "dropdown": {
+    "notSure": "Noch unentschieden"
+  },
+  "buttons": {
+    "submit": "Anfrage senden",
+    "sending": "Wird gesendet…"
+  },
+  "status": {
+    "idle": "Wir antworten innerhalb von zwei Werktagen.",
+    "sent": "Vielen Dank. Wir antworten innerhalb von zwei Werktagen.",
+    "error": "Etwas ist schiefgelaufen. Bitte senden Sie eine E-Mail direkt an {email}."
+  }
+},
+
+"Journeys": {
+  "metadata": {
+    "title": "Reisen",
+    "description": "Acht geführte Motorradreisen für 2027: Ladakh, Mustang, Bhutan, Zanskar, Spiti, Rajasthan, Goa und von der Konkan-Küste bis Kanyakumari."
+  },
+  "hero": {
+    "label": "Drohnenaufnahme: Motorradgruppe auf dem Weg zu einem Gebirgspass am frühen Morgen",
+    "kicker": "Reisen · 2027",
+    "title": "reisen"
+  },
+  "intro": "Die Landschaft verändert sich jeden Tag ein wenig: zunächst Kiefernwälder, dann die Sutlej-Schlucht und schließlich eine völlig baumlose Landschaft. Über den Kunzum-Pass und Chandratal schließt sich die Rundreise zurück nach Lahaul und hinunter nach Naggar."
+},
+
+"JourneyCommon": {
+  "labels": {
+    "terrain": "Gelände",
+    "rider": "Fahrer",
+    "riderExperience": "Fahrerfahrung",
+    "days": "Tage",
+    "day": "Tag",
+    "km": "km",
+    "max": "max.",
+    "lowland": "Tiefland",
+    "included": "Inklusive",
+    "tbc": "Noch offen",
+    "fromTo": "{start} bis {end}",
+    "duration": "{count, plural, one {# Tag} other {# Tage}}",
+    "departures": "{count, plural, one {# Reisetermin} other {# Reisetermine}} im Jahr {year}"
+  },
+  "status": {
+    "open": "Verfügbar",
+    "filling": "Plätze werden knapp",
+    "last": "Letzte Plätze",
+    "full": "Ausgebucht",
+    "request": "Auf Anfrage"
+  },
+  "pricing": {
+    "onRequest": "Auf Anfrage",
+    "priceOnRequest": "Preis auf Anfrage",
+    "perRider": "pro Fahrer",
+    "pillion": "Mitfahrende",
+    "perPerson": "pro Person",
+    "perGroup": "pro Gruppe",
+    "singleSupplement": "Einzelzimmerzuschlag",
+    "quoted": "Individuelles Angebot"
+  },
+  "buttons": {
+    "nextDeparture": "Nächster Reisetermin",
+    "ask": "Anfragen",
+    "enquire": "Anfragen",
+    "fullItinerary": "Vollständiger Reiseverlauf",
+    "bookJourney": "Diese Reise buchen",
+    "askJourney": "Fragen Sie uns zu dieser Reise",
+    "customTours": "Individuelle Touren",
+    "beforeRide": "Vor Ihrer Reise"
+  },
+  "media": {
+    "heroStill": "{region}: Hauptaufnahme",
+    "video": "Video",
+    "road": "Straße",
+    "stay": "Unterkunft"
+  },
+  "terrainGrades": {
+    "1": "Leicht",
+    "2": "Mittel",
+    "3": "Herausfordernd",
+    "4": "Anspruchsvoll",
+    "5": "Expedition"
+  },
+  "riderGrades": {
+    "1": "Jeder sichere Fahrer",
+    "2": "Etwas Tourenerfahrung",
+    "3": "Erfahren",
+    "4": "Sehr erfahren",
+    "5": "Experte"
+  },
+  "terrainNotes": {
+    "1": "Gute Asphaltstraßen, kurze Fahrtage und viele Pausen",
+    "2": "Überwiegend Asphalt mit einigen beschädigten Straßenabschnitten und Bergstraßen",
+    "3": "Lange Fahrtage, unebene Strecken, Schotterabschnitte und Gebirgspässe",
+    "4": "Hohe Pässe über 5.000 m, Wasserdurchfahrten und lange Schotterstrecken",
+    "5": "Abgelegene Schotterstraßen, steile Anstiege, enge Abschnitte und Fahrtage fernab von Hilfe"
+  },
+  "riderNotes": {
+    "1": "Sicherer Umgang mit dem Motorrad im Verkehr und auf freien Straßen",
+    "2": "Erfahrung mit einigen mehrtägigen Motorradreisen",
+    "3": "Sicher auf losem Untergrund und an langen Fahrtagen",
+    "4": "Mehrere mehrtägige Touren, sicher auf Schotter und in großen Höhen",
+    "5": "Sicher im Gelände, an große Höhen und anspruchsvolle Fahrtage gewöhnt"
+  },
+  "stageWords": {
+    "1": "Eine",
+    "2": "Zwei",
+    "3": "Drei",
+    "4": "Vier",
+    "5": "Fünf",
+    "6": "Sechs",
+    "7": "Sieben",
+    "8": "Acht"
+  }
+},
+
+"JourneyDetail": {
+  "hero": {
+    "label": "Drohnenaufnahme oder kurzer Videoclip: Hauptmotiv aus {region}, Motorradfahrer von hinten",
+    "book": "Diese Reise buchen",
+    "ask": "Fragen Sie uns zu dieser Reise"
+  },
+  "glance": {
+    "duration": "Reisedauer",
+    "ridingRest": "Fahrtage / Ruhetage",
+    "startEnd": "Start / Ziel",
+    "distance": "Entfernung",
+    "highestAltitude": "Höchster Punkt",
+    "motorcycle": "Motorrad",
+    "supportVehicle": "Begleitfahrzeug",
+    "terrain": "Gelände",
+    "riderExperience": "Fahrerfahrung",
+    "groupSize": "Gruppengröße",
+    "groupSizeValue": "7 bis 14 Motorradfahrer"
+  },
+  "why": {
+    "kicker": "Die Reise",
+    "title": "Warum eine Motorradtour durch {region}?"
+  },
+  "route": {
+    "kicker": "Die Route",
+    "mapLabel": "Routenkarte: Etappenmarkierungen 1–{count}, Routenlinie in Seeblau, Gebirgspässe mit Höhenangaben",
+    "mapAlt": "Routenkarte, {name}",
+    "title": "Von {start} nach {end}"
+  },
+  "stages": {
+    "kicker": "Unterwegs auf der Reise",
+    "title": "{number} Etappen",
+    "stage": "Etappe {number}",
+    "imageLabel": "Etappe {number}: {description}"
+  },
+  "vinod": {
+    "kicker": "Vinods Perspektive",
+    "placeholder": "[Vinods persönliche Eindrücke von dieser Reise: ein oder zwei Sätze in seinen eigenen Worten. Eine Sprachnachricht genügt; wir transkribieren sie.]",
+    "author": "— Vinod, Gründer und leitender Tourguide"
+  },
+  "fit": {
+    "kicker": "Ist diese Reise das Richtige für Sie?",
+    "beforeRide": "Vor Ihrer Reise"
+  },
+  "departures": {
+    "kicker": "Bevorstehende Reisetermine",
+    "title": "Reisen Sie mit uns",
+    "description": "Preis pro Motorradfahrer bei Doppelbelegung. Mitfahrende zahlen einen niedrigeren Preis; Einzelzimmer +595 EUR. Inklusive Motorrad, Kraftstoff, Begleitfahrzeuge, Mechaniker, Unterkunft und Genehmigungen. Verfügbarkeit: Verfügbar · Plätze werden knapp · Letzte Plätze · Ausgebucht. Bei ausgebuchten Reisen fragen Sie nach dem nächsten Reisetermin.",
+    "privateTitle": "Private Gruppenreise",
+    "privateDescription": "Ihre Termine, Ihre Gruppe, 7 bis 14 Motorradfahrer"
+  },
+  "itinerary": {
+    "title": "Tag für Tag",
+    "day": "Tag"
+  },
+  "included": {
+    "title": "Was ist im Preis enthalten?",
+    "passport": "Ihr <passport>Rider Passport</passport>, in den der Tourguide am letzten Abend den Aufkleber dieser Reise einklebt und unterschreibt, sowie ein zweiter Aufkleber für Ihr Motorrad",
+    "notIncluded": "Nicht enthalten: internationale Flüge, Visa, Alkohol, Trinkgelder und Mahlzeiten an freien Tagen. Informationen zu Versicherungs- und Führerscheinanforderungen finden Sie in unseren <faq>FAQ</faq>."
+  },
+  "others": {
+    "title": "Weitere Reisen"
+  }
+},
+"VideoThumb": {
+  "label": "Video",
+  "play": "Video abspielen",
+  "title": "Reisevideo",
+  "close": "Video schließen"
+},
+
+"PastJourneys": {
+  "metadata": {
+    "title": "Vergangene Reisen",
+    "description": "Reisen seit 2011: Gruppen, Straßen und der Rider Passport."
+  },
+  "hero": {
+    "label": "Drohnenvideo: die schönsten Momente unserer Reisen in 60 Sekunden",
+    "kicker": "Vergangene Reisen",
+    "title": "Reisen seit 2011"
+  },
+  "passport": {
+    "imageLabel": "Foto: ein aufgeschlagener Rider Passport auf einem Tankrucksack mit Reiseaufkleber und handschriftlichen Notizen",
+    "kicker": "Rider Passport",
+    "title": "Jede Reise in Ihrem Reisepass",
+    "paragraph1": "Auf Ihrer ersten Reise erhalten Sie einen Rider Passport. Am letzten Abend jeder Reise klebt Ihr Tourguide den Aufkleber der jeweiligen Reise hinein und unterschreibt darüber. Sie halten fünf kurze Notizen fest: den schönsten Moment, den schwierigsten Tag, eine Person, an die Sie sich erinnern werden, eine Straße, die Sie erneut fahren möchten, und eine Zeile für das nächste Mal.",
+    "paragraph2": "Jede Reise hat ihren eigenen Aufkleber für das Jahr, in dem Sie sie unternommen haben. Einen zweiten Aufkleber erhalten Sie für Ihr Motorrad. Jeder Aufkleber zählt für die Meilensteine bei drei, fünf und zehn Reisen. Reguläre Reisen und individuelle Touren zählen gleichermaßen.",
+    "milestoneNote": "[Die Belohnungen für erreichte Meilensteine müssen noch von Discover Himalayas bestätigt werden.]",
+    "cta": "Finden Sie Ihre nächste Reise"
+  }
+},
+"PastCard": {
+  "media": {
+    "groupPhoto": "Gruppenfoto",
+    "video": "Video",
+    "road": "Straße",
+    "camp": "Camp",
+    "pass": "Gebirgspass"
+  },
+  "accessibility": {
+    "openPhotos": "Fotos öffnen: {name}, {date}",
+    "playVideo": "Video abspielen: {name}, {date}",
+    "openAllPhotos": "Alle {count} Fotos öffnen",
+    "openPhoto": "Foto {number} öffnen",
+    "photoAlt": "{name}, Foto {number}",
+    "videoDialog": "Video zu {name}",
+    "closeVideo": "Video schließen"
+  },
+  "links": {
+    "watchYouTube": "Auf YouTube ansehen",
+    "viewJourney": "Diese Reise ansehen"
+  }
+},
+"PastLightbox": {
+  "dialog": "Fotos von {title}",
+  "close": "Fotos schließen",
+  "previous": "Vorheriges Foto",
+  "next": "Nächstes Foto",
+  "photoAlt": "{title}, Foto {number}",
+  "showPhoto": "Foto {number} anzeigen"
+},
+
+"Journal": {
+  "metadata": {
+    "title": "Journal",
+    "description": "Routenwissen aus drei Jahrzehnten auf diesen Straßen, verfasst von den Menschen, die unsere Motorradreisen leiten."
+  },
+  "title": "Journal",
+  "intro": "Routenwissen aus drei Jahrzehnten auf diesen Straßen. Geschrieben von den Menschen, die unsere Motorradreisen leiten, für diejenigen, die eine solche Reise planen."
+},
+"JournalDetail": {
+  "readingTime": "{count, plural, one {# Minute Lesezeit} other {# Minuten Lesezeit}}",
+  "journey": {
+    "kicker": "Die Reise",
+    "nextDeparture": "nächster Reisetermin {date}",
+    "cta": "Reise ansehen"
+  },
+  "related": {
+    "title": "Mehr aus dem Journal",
+    "allEntries": "Alle Beiträge"
+  }
+},
+"PostCard": {
+  "photo": "Foto",
+  "comingSoon": "Demnächst"
+},
+
+"Privacy": {
+  "metadata": {
+    "title": "Datenschutz"
+  },
+  "title": "Datenschutz",
+  "placeholder": "[Die Datenschutzerklärung muss noch von Discover Himalayas bereitgestellt werden.]"
+},
+"Terms": {
+  "metadata": {
+    "title": "Buchungs- und Stornierungsbedingungen",
+    "description": "Informationen zu Buchung, Stornierung, Motorradkaution und Zahlung für alle Reisen und individuellen Touren."
+  },
+  "title": "Buchung und Stornierung",
+  "intro": "Für alle Reisen und individuellen Touren. Derselbe Text wird mit jedem Buchungsformular und Angebot versandt.",
+  "booking": {
+    "title": "Buchung",
+    "description": "Wir bestätigen Ihren Platz, sobald Ihre Anzahlung von EUR 500 pro Person (oder der entsprechende Betrag in Ihrer Währung) auf unserem Bankkonto eingegangen ist. Der Restbetrag ist spätestens drei Monate vor Reisebeginn fällig. Der angebotene Preis ist der zu zahlende Preis: Welche Leistungen enthalten sind und welche nicht, ist im Reiseverlauf angegeben. Nach Beginn der Reise werden keine weiteren Kosten hinzugefügt."
+  },
+  "cancellation": {
+    "title": "Stornierung",
+    "when": "Zeitpunkt Ihrer Stornierung",
+    "retained": "Von uns einbehaltener Betrag",
+    "row1": {
+      "period": "Mehr als drei Monate vor Reisebeginn",
+      "amount": "Die Anzahlung von EUR 500"
+    },
+    "row2": {
+      "period": "Zwischen drei und zwei Monaten vor Reisebeginn",
+      "amount": "50 Prozent des Reisepreises"
+    },
+    "row3": {
+      "period": "Einen Monat oder weniger vor Reisebeginn",
+      "amount": "Der vollständige Reisepreis"
+    },
+    "description": "Wir werden stets zunächst versuchen, Sie auf einen anderen Reisetermin umzubuchen. Wir empfehlen Ihnen, vor der Reise in Ihrem Heimatland eine Reiseversicherung abzuschließen, die Stornierung, medizinische Versorgung und Motorradfahren in Höhen über 4.000 m abdeckt."
+  },
+  "motorcycleDeposit": {
+    "title": "Motorradkaution",
+    "description": "Jeder Motorradfahrer unterzeichnet vor dem ersten Fahrtag eine Vereinbarung über die Motorradkaution. Bei selbst verursachten Schäden am Motorrad trägt der Fahrer eine Selbstbeteiligung von bis zu EUR 500 pro Motorrad (Bullet 500, Himalayan 411 und Himalayan 450), die vor Reiseende zu zahlen ist. Der Zustand des Motorrads wird bei der Übergabe dokumentiert."
+  },
+  "payment": {
+    "title": "Zahlung",
+    "accountHolder": "Kontoinhaber",
+    "bank": "Bank",
+    "accountNumber": "Kontonummer",
+    "swift": "SWIFT",
+    "ifsc": "IFSC",
+    "instructions": "Geben Sie Ihren Namen und den Namen der Reise im Verwendungszweck der Überweisung an und senden Sie uns die Bestätigung per E-Mail oder WhatsApp."
+  },
+  "registeredOffice": {
+    "title": "Eingetragener Firmensitz",
+    "description": "Discover Himalayas, Ragini Cottages, V.P.O. Naggar, Tehsil Kullu, Kullu 175130, Himachal Pradesh, Indien. Geschäftsführer und Inhaber: Vinod Kaistha. Registrierungsnummer 2-53/2008-MNL-TD-2756, Tourismusbehörde der Regierung von Himachal Pradesh. GST 02AEXPK2164C1ZP."
+  }
+},
+"NotFound": {
+  "title": "Diese Straße gibt es nicht",
+  "description": "Die Seite, nach der Sie gesucht haben, wurde verschoben oder hat nie existiert.",
+  "journeys": "Reisen ansehen",
+  "home": "Zurück zum Start"
+},
+
+"SEO": {
+  "tagline": "Geführte Motorradreisen durch Indien",
+  "description": "Geführte Motorradreisen in kleinen Gruppen: Ladakh, Spiti, Nepal, Bhutan, Rajasthan, Goa und mehr. Tourleiter, Mechaniker und Begleitfahrzeuge auf jeder Reise."
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}

@@ -19,15 +19,15 @@ export const SITE = {
 
 // Main menu (order = order on screen). "match" decides which routes keep the link highlighted.
 export const NAV = [
-  { href: "/past-journeys", label: "Past journeys" },
-  { href: "/journeys", label: "Journeys" },
-  { href: "/custom-tours", label: "Custom tours" },
-  { href: "/about", label: "About" },
-  { href: "/crew", label: "Crew" },
-  { href: "/fleet", label: "Fleet" },
-  { href: "/journal", label: "Journal" },
-  { href: "/faq", label: "FAQ" },
-  { href: "/contact", label: "Contact" },
+  { href: "/past-journeys", label: "Past journeys", key: "pastJourneys" },
+  { href: "/journeys", label: "Journeys", key: "journeys" },
+  { href: "/custom-tours", label: "Custom tours", key: "customTours" },
+  { href: "/about", label: "About", key: "about" },
+  { href: "/crew", label: "Crew", key: "crew" },
+  { href: "/fleet", label: "Fleet", key: "fleet" },
+  { href: "/journal", label: "Journal", key: "journal" },
+  { href: "/faq", label: "FAQ", key: "faq" },
+  { href: "/contact", label: "Contact", key: "contact" },
 ];
 
 export const FOOTER_LINKS = [

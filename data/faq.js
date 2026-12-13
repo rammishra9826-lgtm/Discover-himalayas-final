@@ -1,6 +1,19 @@
-import Link from "next/link";
 
-// Questions on /faq. "a" can be plain text or JSX (for links).
+import { Link } from "@/i18n/navigation";
+
+import {
+  FAQ as FAQ_DE,
+  CUSTOM_FAQ as CUSTOM_FAQ_DE,
+} from "./faq/de";
+
+import {
+  FAQ as FAQ_NL,
+  CUSTOM_FAQ as CUSTOM_FAQ_NL,
+} from "./faq/nl";
+
+// Questions on /faq.
+// "a" can be plain text or JSX (for links).
+
 export const FAQ = [
   {
     q: "How experienced do I need to be?",
@@ -10,8 +23,12 @@ export const FAQ = [
     q: "What bike will I ride?",
     a: (
       <>
-        Each journey page names the bike for that route, and the <Link href="/fleet">fleet page</Link> has the details. Comprehensive
-        insurance, fuel, oil and all replacement parts are included. If you'd prefer a different bike from the fleet, ask when you book.
+        Each journey page names the bike for that route,
+        and the <Link href="/fleet">fleet page</Link> has
+        the details. Comprehensive insurance, fuel, oil
+        and all replacement parts are included. If you'd
+        prefer a different bike from the fleet, ask when
+        you book.
       </>
     ),
   },
@@ -35,9 +52,16 @@ export const FAQ = [
     q: "What is the Rider Passport?",
     a: (
       <>
-        A small book you get on your first journey with us. Your road captain places that ride's sticker in it at the end of every
-        journey and signs across it, and you write five ride notes on the facing page. Every sticker counts towards milestones at
-        three, five and ten journeys. Bring it back on your next ride. <Link href="/past-journeys#passport">More on Past journeys</Link>.
+        A small book you get on your first journey with us.
+        Your road captain places that ride's sticker in it
+        at the end of every journey and signs across it,
+        and you write five ride notes on the facing page.
+        Every sticker counts towards milestones at three,
+        five and ten journeys. Bring it back on your next
+        ride.{" "}
+        <Link href="/past-journeys#passport">
+          More on Past journeys
+        </Link>.
       </>
     ),
   },
@@ -52,6 +76,7 @@ export const FAQ = [
 ];
 
 // "Good to know" on /custom-tours
+
 export const CUSTOM_FAQ = [
   {
     q: "How big a group?",
@@ -70,8 +95,36 @@ export const CUSTOM_FAQ = [
     a: "Per rider it's in the same range as the scheduled tours; the exact figure depends on route, length, group size and hotel standard. The itinerary we send you comes with a firm price.",
   },
   {
-    // PLACEHOLDER from the client prototype: confirm the answer with the owner
+    // PLACEHOLDER: confirm the answer with the owner
     q: "Can we bring our own bikes?",
     a: "[Confirm with the owner — some operators allow riders on their own motorcycles with reduced pricing; others don't for insurance reasons.]",
   },
 ];
+
+// General FAQ translations
+
+const FAQ_TRANSLATIONS = {
+  en: FAQ,
+  de: FAQ_DE,
+  nl: FAQ_NL,
+};
+
+// Custom Tours FAQ translations
+
+const CUSTOM_FAQ_TRANSLATIONS = {
+  en: CUSTOM_FAQ,
+  de: CUSTOM_FAQ_DE,
+  nl: CUSTOM_FAQ_NL,
+};
+
+// Return general FAQ for the selected language
+
+export function getFAQ(locale = "en") {
+  return FAQ_TRANSLATIONS[locale] || FAQ;
+}
+
+// Return Custom Tours FAQ for the selected language
+
+export function getCustomFAQ(locale = "en") {
+  return CUSTOM_FAQ_TRANSLATIONS[locale] || CUSTOM_FAQ;
+}

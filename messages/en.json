@@ -1,0 +1,613 @@
+
+{
+  "Navbar": {
+    "pastJourneys": "Past journeys",
+    "journeys": "Journeys",
+    "customTours": "Custom tours",
+    "about": "About",
+    "crew": "Crew",
+    "fleet": "Fleet",
+    "journal": "Journal",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "Footer": {
+    "description": "Guided journeys across India.",
+    "since": "In the Himalaya since 1994.",
+    "developer": "Website developer:",
+    "newsletter": "Journey dates and news, a few times a year",
+    "emailPlaceholder": "Your email",
+    "signUp": "Sign up",
+    "thankYou": "Thank you",
+    "terms": "Terms",
+    "privacy": "Privacy"
+  },
+  "Home": {
+    "hero": {
+      "label": "Drone video: rider cresting Khardung La · loops silently",
+      "title": "Guided motorcycle journeys across India",
+      "lead": "Small groups, the right bikes for the road, every road ridden by the crew before you.",
+      "button": "See the journeys"
+    },
+    "intro": "From the Himalayas to India’s southernmost tip and everything in between. A road captain, a mechanic and support vehicles on every journey. We handle the permits, the hotels and the spares. You ride.",
+    "gallery": {
+      "image1": "Pangong Tso shoreline, rider and bike",
+      "image2": "Group at the Khardung La top",
+      "image3": "Rider portrait, Chang La",
+      "image4": "Shyok road water crossing",
+      "image5": "Bikes at the Tso Moriri camp"
+    },
+    "people": {
+      "imageLabel": "Photo: Vinod briefing the group at dawn",
+      "title": "The people on the ride",
+      "paragraph1": "We love riding, and we have spent our lives riding these roads with guests: Ladakh, Spiti, Goa and everything in between.",
+      "paragraph2": "The idea hasn't changed: a small group, a road captain who knows every village on the route, a mechanic with the spares, and support vehicles so a pillion can rest or a rider can sit out a hard day. We take care of the detail so you can ride.",
+      "button": "Meet the crew →",
+      "quote": "Due to Vinod's experience and his open and friendly nature, we got connected to the land and its people in no time wherever we went.",
+      "quoteCite": "Neil, Germany — Ladakh journey"
+    },
+    "fleet": {
+      "title": "The fleet",
+      "description": "Bikes chosen for the road we're riding, serviced by our own mechanic, with third party insurance, fuel, oil and spares included. Support vehicles follow every day with the luggage, and with a seat for anyone who'd rather not ride a stretch.",
+      "button": "See the fleet →",
+      "slideLabel": "The fleet on the road, photo {number} of {total}"
+    },
+    "testimonials": {
+      "title": "From riders who came back"
+    },
+    "customTours": {
+      "kicker": "Custom tours",
+      "title": "Your group. Your dates. A route drawn for you.",
+      "description": "Riding clubs, families, a group of friends, a company offsite on two wheels. Tell us who's riding and how long you have; we chart the route, run the logistics, and ride it with you.",
+      "learnMore": "How custom tours work",
+      "startPlanning": "Start planning",
+      "slideLabel": "Custom tour group ride, photo {number}"
+    },
+    "finalButton": "See the journeys, dates and prices"
+  },
+  "Testimonials": {
+    "readFullReview": "Read full review",
+    "readReviewFrom": "Read the full review from {name}",
+    "previousReviews": "Previous reviews",
+    "nextReviews": "Next reviews",
+    "riderReviews": "Rider reviews",
+    "closeReviews": "Close reviews",
+    "previousReview": "Previous review",
+    "nextReview": "Next review",
+    "stars": "{number} out of 5 stars"
+  },
+  "Gallery": {
+    "openPhoto": "Open photo",
+    "openPhotoLabel": "Open photo: {label}",
+    "title": "Photo gallery",
+    "close": "Close gallery",
+    "previous": "Previous photo",
+    "next": "Next photo",
+    "showPhoto": "Show photo {number}"
+  },
+  "FleetSlider": {
+  "carousel": "carousel",
+  "title": "Photos of the fleet",
+  "slide": "slide",
+  "position": "{number} of {total}",
+  "choosePhoto": "Choose a photo"
+},
+"RotatingMedia": {
+  "slideshow": "Photo slideshow"
+},
+
+"About": {
+  "metadata": {
+    "title": "About",
+    "description": "From Naggar, since 1994: the Kaistha family and the story of Discover Himalayas."
+  },
+  "hero": {
+    "label": "Archive photo: Naggar, the guesthouse and the valley, 1990s",
+    "kicker": "About",
+    "title": "From Naggar, since 1994"
+  },
+  "story": {
+    "kicker": "The story",
+    "title": "A valley family that took every road the mountains offered",
+    "paragraph1": "Naggar sits above the Beas in the Kullu valley. When Vinod was growing up, tourism and apples were the only income in the region. His father opened the first guest house in Naggar, and the family took every opportunity the mountains brought. Vinod has worked in tourism since 1994, with Ragini Tours; Nadia joined him in 1999.",
+    "paragraph2": "One of those opportunities was riding. In 1996 Vinod made his first rides to Goa and Ladakh, inspired by the travellers who came through the valley on motorcycles, and from 2004 by Peter, a German friend who had founded Classic Bike Adventure. Discover Himalayas was founded in 2008 for trekking, cultural, spiritual and wellness tours, and ran its first motorcycle journey in 2011.",
+    "paragraph3": "The passion has not changed. Vinod still rides, and the team that looks after each group has grown around him rather than replaced him. The map keeps growing: Ladakh and Spiti first, then Rajasthan, Goa, the palm-fringed Konkan coast, tropical South India, Bhutan and Nepal, and next the North East and Madhya Pradesh."
+  },
+  "quote": {
+    "text": "Tourism was the only income in the region, except for the apple business, at that time. My father started the first guest house in Naggar, which brought us opportunities, whichever way, we just took them. One opportunity was riding bikes to Goa and Ladakh.",
+    "cite": "Vinod, founder"
+  },
+  "unchanged": {
+    "kicker": "What has not changed",
+    "personalCare": {
+      "title": "Personal care",
+      "text": "The same small team looks after every guest, from the first enquiry to the last chai stop."
+    },
+    "localPeople": {
+      "title": "Close to the people",
+      "text": "Deep knowledge of local culture, and friends in the villages along every route."
+    },
+    "ownRoutes": {
+      "title": "Our own routes",
+      "text": "Every journey is one we designed, and every road is one we ride before any guest does."
+    }
+  }
+},
+
+"Crew": {
+  "metadata": {
+    "title": "Crew",
+    "description": "A road captain, a mechanic and a support driver travel with every group."
+  },
+  "hero": {
+    "label": "Photo: the crew with the support vehicles at a pass",
+    "kicker": "Crew",
+    "title": "The people on the ride"
+  },
+  "intro": "Riders remember the crew by name. A road captain, a mechanic and a support driver travel with every group, and most of them have ridden these roads with us for years.",
+  "portrait": "Portrait: {name}",
+  "team": {
+    "title": "Riding with you",
+    "count": "{count, plural, one {# person} other {# people}}"
+  },
+  "cta": {
+    "title": "Ride with the crew",
+    "description": "Pick a journey from the calendar, or tell us about your own group and we will draw the route.",
+    "contact": "Get in touch"
+  }
+},
+
+"Fleet": {
+  "metadata": {
+    "title": "Fleet",
+    "description": "Royal Enfield Himalayan 450, Himalayan 411 and Bullet 500, serviced by our own mechanic, with support vehicles on every journey."
+  },
+  "hero": {
+    "label": "Photo: the fleet lined up outside the guesthouse in Naggar",
+    "kicker": "Fleet",
+    "title": "The fleet"
+  },
+  "history": {
+    "imageLabel": "Archive photo: Bullet 350 on a Himalayan road, 1990s",
+    "title": "Why these bikes",
+    "paragraph1": "The Bullet came to India with the army in the 1950s, built for the new border roads. For decades it was the only motorcycle a village mechanic in Ladakh could fix. Eicher took over the company in 1994, and the line has grown into the Himalayan 411 and the liquid-cooled 450: simple to repair, strong low down where the air thins, at home on a mountain road.",
+    "paragraph2": "The fleet changes as better bikes arrive. What doesn't change: every bike is serviced by our mechanic and ridden on the route before you."
+  },
+  "support": {
+    "imageLabel": "Support vehicles and mechanic, Tanglang La",
+    "title": "Support vehicles",
+    "description": "Support vehicles ride behind the group every day with the mechanic, spares, tools, luggage, first aid and oxygen. They carry seats for pillions who'd rather sit out a pass, and for any rider who's had enough for the day. Nobody is left to limp."
+  }
+},
+
+"CustomTours": {
+  "metadata": {
+    "title": "Custom tours",
+    "description": "A route drawn for your group: riding clubs, families, friends and company offsites, seven to fourteen riders."
+  },
+  "hero": {
+    "label": "Drone still: private group, remote road",
+    "kicker": "Custom tours",
+    "title": "A route drawn for your group"
+  },
+  "intro": "Most of our riders now come to us as a group with an idea: a club that wants two weeks in the mountains on its own, a family marking a birthday, a company that would rather take its team over Khardung La than into a conference room. We build the ride around you — the route, the pace, the bikes, the hotels, the dates — and then we ride it with you.",
+  "process": {
+    "title": "How it works",
+    "step1": {
+      "title": "Tell us the shape of it",
+      "text": "Who's riding, how experienced, how many days, which month, and the kind of riding you want — high passes, desert, coast, jungle, or a mix. A short call usually settles it."
+    },
+    "step2": {
+      "title": "We chart the route",
+      "text": "Within a week you get a day-by-day itinerary with distances, altitudes, hotels and a price. We revise it with you until it's right. Knowing which roads are open in which month, from riding them every season, goes into this."
+    },
+    "step3": {
+      "title": "We run it",
+      "text": "Bikes, permits, support vehicles, mechanic, road captain, every hotel and meal. Your group gets the same crew and the same care as our scheduled tours — with nobody else on the road."
+    }
+  },
+  "cases": {
+    "title": "Rides we've built for groups",
+    "note": "Placeholder examples — replace with three real custom tours from recent years, with the group's permission and a photo from the trip.",
+    "case1": {
+      "title": "Israeli father and his 7 sons",
+      "line": "Spring ride in the Himalayas"
+    },
+    "case2": {
+      "title": "Kullu To Kanyakumari for Saving Lives, 2023",
+      "line": "[One line.]"
+    },
+    "case3": {
+      "title": "Goa To Kanaziranga for WSMBA, 2026",
+      "line": "[One line.]"
+    }
+  },
+  "faq": {
+    "title": "Good to know"
+  },
+  "cta": {
+    "title": "Tell us about your group",
+    "description": "A few lines is enough to start. We reply within two working days."
+  }
+},
+"CustomCases": {
+  "openPhotos": "Open photos: {title}",
+  "groupPhoto": "Photo: the group",
+  "photoCount": "{count, plural, one {# photo} other {# photos}}",
+  "photoAlt": "{title}, photo {number}",
+  "dragToExplore": "Drag to explore"
+},
+"FAQ": {
+  "metadata": {
+    "title": "FAQ",
+    "description": "Questions riders ask: experience, bikes, altitude, pillions, what's included and the Rider Passport."
+  },
+  "title": "Questions riders ask"
+},
+
+"Contact": {
+  "metadata": {
+    "title": "Contact",
+    "description": "Ask about a journey. We reply within two working days with availability and a booking form."
+  },
+  "title": "Ask about a journey",
+  "description": "Tell us which ride and which dates, and we'll reply within two working days with availability and a booking form.",
+  "customTour": "Custom tour"
+},
+"EnquiryForm": {
+  "fields": {
+    "name": "Name",
+    "email": "Email",
+    "journey": "Journey",
+    "dates": "Preferred departure",
+    "riders": "Riders",
+    "pillions": "Pillions",
+    "message": "Anything else"
+  },
+  "placeholders": {
+    "dates": "e.g. 25 July 2027",
+    "message": "Riding experience, questions, a custom route you have in mind"
+  },
+  "dropdown": {
+    "notSure": "Not sure yet"
+  },
+  "buttons": {
+    "submit": "Send enquiry",
+    "sending": "Sending…"
+  },
+  "status": {
+    "idle": "We reply within two working days.",
+    "sent": "Thank you. We'll reply within two working days.",
+    "error": "Something went wrong. Please email {email} directly."
+  }
+},
+
+"Journeys": {
+  "metadata": {
+    "title": "Journeys",
+    "description": "Eight guided motorcycle journeys for 2027: Ladakh, Mustang, Bhutan, Zanskar, Spiti, Rajasthan, Goa and Konkan to Kanyakumari."
+  },
+  "hero": {
+    "label": "Drone still: group riding toward a pass, early morning",
+    "kicker": "Journeys · 2027",
+    "title": "journeys"
+  },
+  "intro": "The landscape changes a little every day: pine forest, then the Sutlej gorge, then no trees at all. Kunzum Pass and Chandratal close the loop back into Lahaul and down to Naggar."
+},
+
+"JourneyCommon": {
+  "labels": {
+    "terrain": "Terrain",
+    "rider": "Rider",
+    "riderExperience": "Rider experience",
+    "days": "days",
+    "day": "day",
+    "km": "km",
+    "max": "max",
+    "lowland": "Lowland",
+    "included": "Included",
+    "tbc": "TBC",
+    "fromTo": "{start} to {end}",
+    "duration": "{count, plural, one {# day} other {# days}}",
+    "departures": "{count, plural, one {# departure} other {# departures}} in {year}"
+  },
+  "status": {
+    "open": "Open",
+    "filling": "Filling up",
+    "last": "Last seats",
+    "full": "Full",
+    "request": "On request"
+  },
+  "pricing": {
+    "onRequest": "On request",
+    "priceOnRequest": "Price on request",
+    "perRider": "per rider",
+    "pillion": "pillion",
+    "perPerson": "per person",
+    "perGroup": "per group",
+    "singleSupplement": "Single room supplement",
+    "quoted": "Quoted"
+  },
+  "buttons": {
+    "nextDeparture": "Next departure",
+    "ask": "Ask",
+    "enquire": "Enquire",
+    "fullItinerary": "Full itinerary",
+    "bookJourney": "Book this journey",
+    "askJourney": "Ask us about this journey",
+    "customTours": "Custom tours",
+    "beforeRide": "Before you ride"
+  },
+  "media": {
+    "heroStill": "{region}: hero still",
+    "video": "Video",
+    "road": "Road",
+    "stay": "Stay"
+  },
+  "terrainGrades": {
+    "1": "Easy",
+    "2": "Moderate",
+    "3": "Challenging",
+    "4": "Demanding",
+    "5": "Expedition"
+  },
+  "riderGrades": {
+    "1": "Any confident rider",
+    "2": "Some touring",
+    "3": "Experienced",
+    "4": "Very experienced",
+    "5": "Expert"
+  },
+  "terrainNotes": {
+    "1": "Good tarmac, short days, plenty of stops",
+    "2": "Mostly tarmac with some broken sections and hill roads",
+    "3": "Long days, rough and gravel sections, mountain passes",
+    "4": "High passes above 5,000 m, water crossings, long gravel stretches",
+    "5": "Remote gravel, steep climbs, narrow sections and days far from help"
+  },
+  "riderNotes": {
+    "1": "Comfortable on a motorcycle in traffic and on open roads",
+    "2": "A few multi-day rides behind you",
+    "3": "Comfortable on loose surfaces and long days in the saddle",
+    "4": "Several multi-day tours, at ease on gravel and at altitude",
+    "5": "Confident off-road, used to altitude and hard days"
+  },
+  "stageWords": {
+    "1": "One",
+    "2": "Two",
+    "3": "Three",
+    "4": "Four",
+    "5": "Five",
+    "6": "Six",
+    "7": "Seven",
+    "8": "Eight"
+  }
+},
+
+"JourneyDetail": {
+  "hero": {
+    "label": "Drone still or short clip: {region} hero, rider from behind",
+    "book": "Book this journey",
+    "ask": "Ask us about this journey"
+  },
+  "glance": {
+    "duration": "Duration",
+    "ridingRest": "Riding / rest days",
+    "startEnd": "Start / end",
+    "distance": "Distance",
+    "highestAltitude": "Highest altitude",
+    "motorcycle": "Motorcycle",
+    "supportVehicle": "Support vehicle",
+    "terrain": "Terrain",
+    "riderExperience": "Rider experience",
+    "groupSize": "Group size",
+    "groupSizeValue": "7 to 14 riders"
+  },
+  "why": {
+    "kicker": "The journey",
+    "title": "Why ride {region}?"
+  },
+  "route": {
+    "kicker": "The route",
+    "mapLabel": "Route map: stage markers 1–{count}, route line in Lake, passes labelled with altitude",
+    "mapAlt": "Route map, {name}",
+    "title": "{start} to {end}"
+  },
+  "stages": {
+    "kicker": "Along the journey",
+    "title": "{number} stages",
+    "stage": "Stage {number}",
+    "imageLabel": "Stage {number}: {description}"
+  },
+  "vinod": {
+    "kicker": "Vinod's view",
+    "placeholder": "[Vinod's view on this journey: one or two sentences in his own words. A voice note is enough; we'll transcribe it.]",
+    "author": "— Vinod, founder and senior road captain"
+  },
+  "fit": {
+    "kicker": "Is this journey for you?",
+    "beforeRide": "Before you ride"
+  },
+  "departures": {
+    "kicker": "Upcoming departures",
+    "title": "Ride with us",
+    "description": "Price per rider, sharing a room. Pillions ride at a lower rate; single room +EUR 595. Includes motorcycle, fuel, support vehicles, mechanic, accommodation and permits. Availability: Open · Filling up · Last seats · Full. Full: ask about the next departure.",
+    "privateTitle": "Private departure",
+    "privateDescription": "Your dates, your group, 7 to 14 riders"
+  },
+  "itinerary": {
+    "title": "Day by day",
+    "day": "day"
+  },
+  "included": {
+    "title": "What's included",
+    "passport": "Your <passport>Rider Passport</passport>, with this journey's sticker placed and signed by the road captain on the last evening, and a second sticker for your bike",
+    "notIncluded": "Not included: international flights, visas, alcohol, tips, and meals on free days. See the <faq>FAQ</faq> for insurance and licence requirements."
+  },
+  "others": {
+    "title": "Other journeys"
+  }
+},
+"VideoThumb": {
+  "label": "Video",
+  "play": "Play video",
+  "title": "Journey video",
+  "close": "Close video"
+},
+
+"PastJourneys": {
+  "metadata": {
+    "title": "Past journeys",
+    "description": "departure since 2011: groups, roads and the Rider Passport."
+  },
+  "hero": {
+    "label": "Drone video: best of our departures, 60-second cut",
+    "kicker": "Past journeys",
+    "title": "departure since 2011"
+  },
+  "passport": {
+    "imageLabel": "Photo: a Rider Passport open on a tank bag, journey sticker in place, with handwritten notes",
+    "kicker": "Rider Passport",
+    "title": "Every journey, in your passport",
+    "paragraph1": "On your first journey you get a Rider Passport. On the last evening of every journey, your road captain places that ride's sticker in it and signs across it, and you write five short notes: the best moment, the hardest day, a person you'll remember, the road you'd ride again, and one line for next time.",
+    "paragraph2": "Every ride has its own sticker for the year you rode it, and you get a second one for your bike. Every sticker counts towards milestones at three, five and ten journeys. Scheduled journeys and custom tours count the same.",
+    "milestoneNote": "[Milestone rewards to be confirmed by Discover Himalayas.]",
+    "cta": "Find your next journey"
+  }
+},
+"PastCard": {
+  "media": {
+    "groupPhoto": "Group photo",
+    "video": "Video",
+    "road": "Road",
+    "camp": "Camp",
+    "pass": "Pass"
+  },
+  "accessibility": {
+    "openPhotos": "Open photos: {name}, {date}",
+    "playVideo": "Play video: {name}, {date}",
+    "openAllPhotos": "Open all {count} photos",
+    "openPhoto": "Open photo {number}",
+    "photoAlt": "{name} photo {number}",
+    "videoDialog": "{name} video",
+    "closeVideo": "Close video"
+  },
+  "links": {
+    "watchYouTube": "Watch on YouTube",
+    "viewJourney": "View this journey"
+  }
+},
+"PastLightbox": {
+  "dialog": "{title} photos",
+  "close": "Close photos",
+  "previous": "Previous photo",
+  "next": "Next photo",
+  "photoAlt": "{title} photo {number}",
+  "showPhoto": "Show photo {number}"
+},
+
+"Journal": {
+  "metadata": {
+    "title": "Journal",
+    "description": "Route knowledge from three decades on these roads, written by the people who lead the rides."
+  },
+  "title": "Journal",
+  "intro": "Route knowledge from three decades on these roads. Written by the people who lead the rides, for the people planning one."
+},
+"JournalDetail": {
+  "readingTime": "{count, plural, one {# minute read} other {# minute read}}",
+  "journey": {
+    "kicker": "The journey",
+    "nextDeparture": "next departure {date}",
+    "cta": "See the journey"
+  },
+  "related": {
+    "title": "More from the journal",
+    "allEntries": "All entries"
+  }
+},
+"PostCard": {
+  "photo": "Photo",
+  "comingSoon": "Coming soon"
+},
+
+"Privacy": {
+  "metadata": {
+    "title": "Privacy"
+  },
+  "title": "Privacy",
+  "placeholder": "[Privacy to be supplied by Discover Himalayas.]"
+},
+"Terms": {
+  "metadata": {
+    "title": "Terms and cancellation",
+    "description": "Booking, cancellation, motorcycle deposit and payment details for all journeys and custom tours."
+  },
+  "title": "Booking and cancellation",
+  "intro": "For all journeys and custom tours. The same text is sent with every booking form and quote.",
+  "booking": {
+    "title": "Booking",
+    "description": "We confirm your seat as soon as your deposit of EUR 500 per person (or the equivalent in your currency) reaches our bank account. The balance is due at least three months before the tour starts. The price quoted is the price paid: what is included and what is not is written in the itinerary, and nothing is added once the ride has begun."
+  },
+  "cancellation": {
+    "title": "Cancellation",
+    "when": "When you cancel",
+    "retained": "What we retain",
+    "row1": {
+      "period": "More than three months before the start",
+      "amount": "The deposit, EUR 500"
+    },
+    "row2": {
+      "period": "Between three and two months before the start",
+      "amount": "50 percent of the tour price"
+    },
+    "row3": {
+      "period": "One month or less before the start",
+      "amount": "The full tour price"
+    },
+    "description": "We will always try to move you to another departure first. We recommend travel insurance bought in your home country before the tour that covers cancellation, medical care and motorcycling above 4,000 m."
+  },
+  "motorcycleDeposit": {
+    "title": "Motorcycle deposit",
+    "description": "Every rider signs a motorcycle deposit agreement before the first day of riding. For self-caused damage to the bike the rider bears a deductible of up to EUR 500 per motorcycle (Bullet 500, Himalayan 411 and Himalayan 450), paid before the end of the tour. The condition of the bike is recorded at handover."
+  },
+  "payment": {
+    "title": "Payment",
+    "accountHolder": "Account holder",
+    "bank": "Bank",
+    "accountNumber": "Account number",
+    "swift": "SWIFT",
+    "ifsc": "IFSC",
+    "instructions": "Put your name and the tour name in the transfer reference and send us the confirmation by email or WhatsApp."
+  },
+  "registeredOffice": {
+    "title": "Registered office",
+    "description": "Discover Himalayas, Ragini Cottages, V.P.O. Naggar, Tehsil Kullu, Kullu 175130, Himachal Pradesh, India. Managing Director and Proprietor: Vinod Kaistha. Registration no. 2-53/2008-MNL-TD-2756, Department of Tourism, Government of Himachal Pradesh. GST 02AEXPK2164C1ZP."
+  }
+},
+"NotFound": {
+  "title": "This road doesn't exist",
+  "description": "The page you were looking for has moved or never existed.",
+  "journeys": "See the journeys",
+  "home": "Back to the start"
+},
+
+"SEO": {
+  "tagline": "Guided motorcycle journeys across India",
+  "description": "Small-group guided motorcycle journeys across India: Ladakh, Spiti, Nepal, Bhutan, Rajasthan, Goa and more. Road captain, mechanic and support vehicles on every journey."
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}

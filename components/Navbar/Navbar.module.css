@@ -1,10 +1,18 @@
+
 .nav {
   --nav-h: 80px;
-  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 50;
-  background: var(--bg); border-bottom: 1px solid var(--line);
-  transition: box-shadow .3s ease, background-color .3s ease, border-color .3s ease;
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 50;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+  transition: box-shadow .3s ease,
+              background-color .3s ease,
+              border-color .3s ease;
 }
-/* once the page is scrolled: slimmer bar, frosted glass, soft shadow */
+
+/* ---------- scrolled navbar ---------- */
+
 .scrolled {
   --nav-h: 68px;
   background: color-mix(in srgb, var(--bg) 84%, transparent);
@@ -14,106 +22,389 @@
   box-shadow: 0 8px 30px rgba(38, 50, 58, .10);
 }
 
+/* ---------- navbar layout ---------- */
+
 .row {
-  display: flex; align-items: center; justify-content: space-between;
-  height: var(--nav-h); gap: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--nav-h);
+  gap: 24px;
   transition: height .35s cubic-bezier(.2, .7, .2, 1);
 }
-.brand { display: flex; align-items: center; padding: 12px 0; margin-right: 16px; transition: transform .3s ease; }
-.brand:hover { transform: translateY(-1px); }
-.logo { height: 40px; width: auto; display: block; transition: height .35s cubic-bezier(.2, .7, .2, 1); }
-.scrolled .logo { height: 34px; }
 
-/* ---------- desktop links ---------- */
-.list { list-style: none; margin: 0; padding: 0; display: flex; gap: 2px; align-items: center; }
+/* ---------- brand and logo ---------- */
+
+.brand {
+  display: flex;
+  align-items: center;
+  padding: 12px 0;
+  margin-right: 16px;
+  flex-shrink: 0;
+  transition: transform .3s ease;
+}
+
+.brand:hover {
+  transform: translateY(-1px);
+}
+
+.logo {
+  height: 40px;
+  width: auto;
+  display: block;
+  transition: height .35s cubic-bezier(.2, .7, .2, 1);
+}
+
+.scrolled .logo {
+  height: 34px;
+}
+
+/* ---------- desktop navigation links ---------- */
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 2px;
+  align-items: center;
+}
 
 .link {
-  position: relative; isolation: isolate; display: block;
-  font-family: var(--display); font-weight: 600; font-size: 16px; text-transform: uppercase;
-  letter-spacing: .04em; text-decoration: none; color: var(--text);
-  padding: 9px 12px; transition: color .2s ease;
+  position: relative;
+  isolation: isolate;
+  display: block;
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  text-decoration: none;
+  color: var(--text);
+  padding: 9px 12px;
+  white-space: nowrap;
+  transition: color .2s ease;
 }
-.link:hover { color: var(--ink); }
-.link:focus-visible { outline: 2px solid var(--ochre); outline-offset: 2px; border-radius: 4px; }
 
-/* soft pill that glides from link to link on hover */
-.hoverPill { position: absolute; inset: 0; z-index: -1; border-radius: 4px; background: rgba(38, 50, 58, .07); }
-.underline { position: absolute; left: 12px; right: 12px; bottom: 3px; height: 2px; border-radius: 2px; background: var(--ochre); }
+.link:hover {
+  color: var(--ink);
+}
 
-/* ---------- language pill ---------- */
+.link:focus-visible {
+  outline: 2px solid var(--ochre);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ---------- animated navigation effects ---------- */
+
+.hoverPill {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: 4px;
+  background: rgba(38, 50, 58, .07);
+}
+
+.underline {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 3px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--ochre);
+}
+
+/* ---------- multilingual language selector ---------- */
+
 .lang {
-  display: flex; gap: 2px; margin-left: 12px; padding: 3px;
-  border: 1px solid var(--line); border-radius: 999px;
-  font-family: var(--display); font-weight: 600; font-size: 13px; letter-spacing: .06em; color: var(--mute);
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 2px;
+  margin-left: 12px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: .06em;
+  color: var(--mute);
 }
-.lang span { padding: 5px 10px; border-radius: 999px; line-height: 1; }
-.langOn { background: var(--ink); color: #fff; }
-.lang span[aria-disabled] { opacity: .65; cursor: default; }
 
-/* ---------- hamburger (mobile only) ---------- */
+/* Language buttons: EN, DE, NL */
+
+.lang button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color .2s ease,
+              color .2s ease;
+}
+
+/* Inactive language button hover */
+
+.lang button:hover {
+  background: rgba(38, 50, 58, .07);
+  color: var(--ink);
+}
+
+/* Currently selected language */
+
+.lang button.langOn {
+  background: var(--ink);
+  color: #fff;
+}
+
+/* Preserve active language styling on hover */
+
+.lang button.langOn:hover {
+  background: var(--ink);
+  color: #fff;
+}
+
+/* Keyboard accessibility */
+
+.lang button:focus-visible {
+  outline: 2px solid var(--ochre);
+  outline-offset: 2px;
+}
+
+/* ---------- hamburger menu ---------- */
+
 .menuBtn {
-  display: none; position: relative; width: 46px; height: 46px; padding: 0;
-  background: none; border: 1.5px solid var(--text); border-radius: 50%; color: var(--text); cursor: pointer;
+  display: none;
+  position: relative;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  flex-shrink: 0;
+  background: none;
+  border: 1.5px solid var(--text);
+  border-radius: 50%;
+  color: var(--text);
+  cursor: pointer;
   transition: background .2s ease;
 }
-.menuBtn:hover { background: rgba(38, 50, 58, .06); }
-.bar {
-  position: absolute; left: 13px; right: 13px; height: 2px; border-radius: 2px; background: currentColor;
-  transition: transform .3s cubic-bezier(.2, .7, .2, 1), top .3s cubic-bezier(.2, .7, .2, 1), opacity .2s ease;
+
+.menuBtn:hover {
+  background: rgba(38, 50, 58, .06);
 }
-.bar:nth-child(1) { top: 16px; }
-.bar:nth-child(2) { top: 22px; }
-.bar:nth-child(3) { top: 28px; }
-.menuBtn[aria-expanded="true"] .bar:nth-child(1) { top: 22px; transform: rotate(45deg); }
-.menuBtn[aria-expanded="true"] .bar:nth-child(2) { opacity: 0; }
-.menuBtn[aria-expanded="true"] .bar:nth-child(3) { top: 22px; transform: rotate(-45deg); }
 
-.scrim { display: none; }
+.menuBtn:focus-visible {
+  outline: 2px solid var(--ochre);
+  outline-offset: 3px;
+}
 
-/* ---------- mobile / tablet ---------- */
+.bar {
+  position: absolute;
+  left: 13px;
+  right: 13px;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  transition: transform .3s cubic-bezier(.2, .7, .2, 1),
+              top .3s cubic-bezier(.2, .7, .2, 1),
+              opacity .2s ease;
+}
+
+.bar:nth-child(1) {
+  top: 16px;
+}
+
+.bar:nth-child(2) {
+  top: 22px;
+}
+
+.bar:nth-child(3) {
+  top: 28px;
+}
+
+.menuBtn[aria-expanded="true"] .bar:nth-child(1) {
+  top: 22px;
+  transform: rotate(45deg);
+}
+
+.menuBtn[aria-expanded="true"] .bar:nth-child(2) {
+  opacity: 0;
+}
+
+.menuBtn[aria-expanded="true"] .bar:nth-child(3) {
+  top: 22px;
+  transform: rotate(-45deg);
+}
+
+.scrim {
+  display: none;
+}
+
+
+
+/* ---------- mobile and tablet navigation ---------- */
+
 @media (max-width: 1180px) {
-  .menuBtn { display: block; }
+
+  .menuBtn {
+    display: block;
+  }
 
   .scrim {
-    display: block; position: absolute; left: 0; right: 0; top: 100%; height: 100vh; z-index: 0;
-    background: rgba(20, 28, 33, .45); -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px);
-    opacity: 0; visibility: hidden; transition: opacity .3s ease, visibility 0s linear .3s;
+    display: block;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    height: 100vh;
+    z-index: 0;
+    background: rgba(20, 28, 33, .45);
+    -webkit-backdrop-filter: blur(2px);
+    backdrop-filter: blur(2px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .3s ease,
+                visibility 0s linear .3s;
   }
-  .scrimOn { opacity: 1; visibility: visible; transition-delay: 0s; }
+
+  .scrimOn {
+    opacity: 1;
+    visibility: visible;
+    transition-delay: 0s;
+  }
 
   .list {
-    position: absolute; left: 0; right: 0; top: 100%; z-index: 1;
-    flex-direction: column; align-items: stretch; gap: 0; padding: 8px 24px 22px;
-    background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: 0 18px 40px rgba(38, 50, 58, .14);
-    max-height: calc(100vh - var(--nav-h) - 12px); max-height: calc(100dvh - var(--nav-h) - 12px); overflow-y: auto;
-    opacity: 0; visibility: hidden; transform: translateY(-10px);
-    transition: opacity .3s ease, transform .35s cubic-bezier(.2, .7, .2, 1), visibility 0s linear .35s;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    z-index: 1;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 8px 24px 22px;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 18px 40px rgba(38, 50, 58, .14);
+    max-height: calc(100vh - var(--nav-h) - 12px);
+    max-height: calc(100dvh - var(--nav-h) - 12px);
+    overflow-y: auto;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: opacity .3s ease,
+                transform .35s cubic-bezier(.2, .7, .2, 1),
+                visibility 0s linear .35s;
   }
+
   .open {
-    opacity: 1; visibility: visible; transform: none;
-    transition: opacity .3s ease, transform .35s cubic-bezier(.2, .7, .2, 1), visibility 0s;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    transition: opacity .3s ease,
+                transform .35s cubic-bezier(.2, .7, .2, 1),
+                visibility 0s;
   }
 
-  /* links drop in one after another */
-  .list li { opacity: 0; transform: translateY(8px); transition: opacity .35s ease, transform .35s ease; }
-  .open li { opacity: 1; transform: none; transition-delay: calc(var(--i) * 40ms + 80ms); }
+  /* Navigation links appear one after another */
 
-  .link { padding: 14px 4px; font-size: 18px; border-bottom: 1px solid var(--line); }
-  .hoverPill, .underline { display: none; }
-  .link[aria-current="page"] { color: var(--ink); border-bottom-color: var(--ochre); }
+  .list li {
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity .35s ease,
+                transform .35s ease;
+  }
 
-  .lang { margin: 18px 0 0; align-self: flex-start; }
+  .open li {
+    opacity: 1;
+    transform: none;
+    transition-delay: calc(var(--i) * 40ms + 80ms);
+  }
+
+  .link {
+    padding: 14px 4px;
+    font-size: 18px;
+    white-space: normal;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .hoverPill,
+  .underline {
+    display: none;
+  }
+
+  .link[aria-current="page"] {
+    color: var(--ink);
+    border-bottom-color: var(--ochre);
+  }
+
+  /* Mobile language selector */
+
+  .lang {
+    margin: 18px 0 0;
+    align-self: flex-start;
+  }
+
+  .lang button {
+    padding: 10px 16px;
+    font-size: 14px;
+  }
 }
+
+/* ---------- small mobile devices ---------- */
 
 @media (max-width: 640px) {
-  .nav { --nav-h: 64px; }
-  .nav.scrolled { --nav-h: 56px; }
-  .list { padding-inline: 16px; }
-  .brand { padding: 10px 0; }
-  .logo { height: 32px; }
-  .scrolled .logo { height: 28px; }
+
+  .nav {
+    --nav-h: 64px;
+  }
+
+  .nav.scrolled {
+    --nav-h: 56px;
+  }
+
+  .list {
+    padding-inline: 16px;
+  }
+
+  .brand {
+    padding: 10px 0;
+  }
+
+  .logo {
+    height: 32px;
+  }
+
+  .scrolled .logo {
+    height: 28px;
+  }
 }
 
+/* ---------- reduced motion accessibility ---------- */
+
 @media (prefers-reduced-motion: reduce) {
-  .nav, .row, .logo, .brand, .bar, .list, .list li, .scrim { transition: none; }
+
+  .nav,
+  .row,
+  .logo,
+  .brand,
+  .bar,
+  .list,
+  .list li,
+  .scrim,
+  .link,
+  .menuBtn,
+  .lang button {
+    transition: none;
+  }
 }

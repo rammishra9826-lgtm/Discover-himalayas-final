@@ -37,8 +37,8 @@ const tour = (stageCount, o = {}) => ({
 // ---- LADAKH: To the Highest Road on Earth  (JOURNEY PAGE) ----------------------------------
 const LADAKH_PHOTO = "/images/journeys/ladakh-heroo.png"; // card + main picture
 const LADAKH_VIDEO_THUMB = "/images/journeys/ladakh-heroo.png"; // VIDEO thumbnail
-const LADAKH_ROAD = "/images/journeys/ladakh-road.JPG"; // road thumbnail
-const LADAKH_CAMP = "/images/journeys/ladakh-camp.JPG"; // camp / stay thumbnail        // camp / stay thumbnail
+const LADAKH_ROAD = "/images/journeys/ladakh-road.jpg"; // road thumbnail
+const LADAKH_CAMP = "/images/journeys/ladakh-camp.jpg"; // camp / stay thumbnail        // camp / stay thumbnail
 const LADAKH_VIDEO = "https://youtu.be/4GNGrHnER7g"; // YouTube link, opens in a popup
 
 
@@ -46,8 +46,8 @@ const LADAKH_VIDEO = "https://youtu.be/4GNGrHnER7g"; // YouTube link, opens in a
 // -------- ROYAL RAJASTHAN (JOURNEY PAGE) ----------------------------------
 const RAJASTHAN_PHOTO = "/images/journeys/rajasthan-hero-photo.png"; // card + main picture
 const RAJASTHAN_VIDEO_THUMB = "/images/journeys/rajasthan-hero-photo.png"; // VIDEO thumbnail
-const RAJASTHAN_ROAD = "/images/journeys/rajasthan-road.png"; // road thumbnail
-const RAJASTHAN_CAMP = "/images/journeys/rajasthan-camp.png"; // stay thumbnail
+const RAJASTHAN_ROAD = null; // road thumbnail
+const RAJASTHAN_CAMP = null; // stay thumbnail
 const RAJASTHAN_VIDEO = "https://youtu.be/XXXXXXXXXXX"; // YouTube link, opens in a popup
 
 
@@ -55,8 +55,8 @@ const RAJASTHAN_VIDEO = "https://youtu.be/XXXXXXXXXXX"; // YouTube link, opens i
 // goa and authentic south india (JOURNEY PAGE) ----------------------------------
 const GOA_PHOTO = "/images/journeys/goa-hero-photo.jpg"; // card + main picture
 const GOA_VIDEO_THUMB = "/images/journeys/goa-hero-photo.jpg"; // VIDEO thumbnail
-const GOA_ROAD = "/images/journeys/goa-road.png"; // road thumbnail
-const GOA_CAMP = "/images/journeys/goa-camp.png"; // stay thumbnail
+const GOA_ROAD = null; // road thumbnail
+const GOA_CAMP =null; // stay thumbnail
 const GOA_VIDEO = "https://youtu.be/iM612H8DnrE?si=4012fKdt97RFaGB1"; // YouTube link, opens in a popup
 
 
@@ -76,7 +76,7 @@ const K2K_VIDEO = "https://youtu.be/iM612H8DnrE?si=4012fKdt97RFaGB1"; // YouTube
 const TIBET_PHOTO = "/images/journeys/little-tibet-hero-photo.JPG"; // card + main picture
 const TIBET_VIDEO_THUMB = "/images/journeys/little-tibet-hero-photo.JPG"; // VIDEO thumbnail
 const TIBET_ROAD = "/images/journeys/little-tibet-road.png"; // road thumbnail
-const TIBET_CAMP = "/images/journeys/little-tibet-camp.JPG"; // stay thumbnail
+const TIBET_CAMP = null; // stay thumbnail
 const TIBET_VIDEO = "https://youtu.be/eSzWG6mh5k4?si=rC7JO2Hkrgbm80DW"; // YouTube link, opens in a popup
 
 //-------------UPPER MUSTANG (JOURNEY PAGE) --------------------------------
@@ -98,8 +98,8 @@ const zanskar_VIDEO = "https://youtu.be/XXXXXXXXXXX"; // YouTube link, opens in 
 // Bhutan (JOURNEY PAGE) --------------------------------
 const bhutan_PHOTO = "/images/journeys/bhutan-hero-photo.png"; // card + main picture
 const bhutan_VIDEO_THUMB = "/images/journeys/bhutan-hero-photo.png"; // VIDEO thumbnail
-const bhutan_ROAD = "/images/journeys/bhutan-road.png";
-const bhutan_CAMP = "/images/journeys/bhutan-camp.png"; // stay thumbnail
+const bhutan_ROAD = null;
+const bhutan_CAMP = null; // stay thumbnail
 const bhutan_VIDEO = "https://youtu.be/XXXXXXXXXXX"; // YouTube link, opens in a popup
 
 
@@ -252,7 +252,7 @@ const ISRAELI_FATHER_PHOTOS = [
   `${IF_DIR}/photo1.jpeg`,
   `${IF_DIR}/photo2.jpeg`,
   `${IF_DIR}/photo3.jpeg`,
-  `${IF_DIR}/photo4.jpeg`,  
+  `${IF_DIR}/photo4.jpeg`,
   `${IF_DIR}/photo5.jpeg`,
   `${IF_DIR}/photo6.jpeg`,
 ];
@@ -382,7 +382,12 @@ custom: {
   // Each journey below has its own values. Fill the others the same way as Ladakh.
 
 
-  //  JOURNEYS KA PART YAHA HAI 
+
+
+
+
+
+  //  JOURNEYS KA PART YAHA HAI
   tours:
    {
      tibet: tour(5, {
@@ -394,7 +399,7 @@ custom: {
     }),
 
 
-    
+
     ladakh: tour(7, {
       card: LADAKH_PHOTO,
       heroVideo: "/videos/journeys/Ladakh-hero-video.mp4",
@@ -409,7 +414,7 @@ custom: {
       thumbs: [MUSTANG_VIDEO_THUMB, MUSTANG_ROAD, MUSTANG_CAMP], // video, road, stay
       stages: UPPER_MUSTANG_STAGES,
     }),
-    heaven: tour(6, {//ZANSKAR 
+    heaven: tour(6, {//ZANSKAR
       card: zanskar_PHOTO,
       heroVideo: "/videos/journeys/Ladakh-hero-video.mp4",
       video: zanskar_VIDEO,
@@ -417,7 +422,7 @@ custom: {
       stages: zanskar_STAGES,
     }),
 
-   
+
 
     bhutan: tour(5,{
       card: bhutan_PHOTO,

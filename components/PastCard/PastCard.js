@@ -2,14 +2,16 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
+import { useLocale, useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import MediaFrame from "@/components/MediaFrame/MediaFrame";
 import PastLightbox from "./PastLightbox";
-import { TOURS } from "@/data/tours";
+import { getLocalizedTour } from "@/data/tours/localized";
+import { getLocalizedPastItem } from "@/data/past/localized";
 import { IMAGES } from "@/data/images";
 import styles from "./PastCard.module.css";
 
-/** YouTube link se video ID nikalta hai. */
+/** Extract the video ID from a YouTube URL. */
 function getYouTubeId(url) {
   if (typeof url !== "string" || !url) return null;
 
@@ -21,13 +23,22 @@ function getYouTubeId(url) {
 }
 
 /** One past departure on /past-journeys. */
-export default function PastCard({ item, index }) {
-  const tour = TOURS?.[item.tour] ?? {};
+export default function PastCard({ item: originalItem, index }) {
+  const locale = useLocale();
+  const tr = useTranslations("PastCard");
+
+  const item =
+    getLocalizedPastItem(index, locale) ?? originalItem;
+
+  const tour =
+    getLocalizedTour(item.tour, locale) ?? {};
 
   const t = {
     ...tour,
     ...(item.title && { name: item.title }),
   };
+
+  const name = t.name ?? item.tour;
 
   const videoId = getYouTubeId(item.video);
 
@@ -40,7 +51,11 @@ export default function PastCard({ item, index }) {
 
   const photos = (
     Array.isArray(photoData) ? photoData : []
-  ).filter((photo) => typeof photo === "string" && photo.trim() !== "");
+  ).filter(
+    (photo) =>
+      typeof photo === "string" &&
+      photo.trim() !== ""
+  );
 
   const hasPhotos = photos.length > 0;
   const extra = Math.max(0, photos.length - 4);
@@ -92,13 +107,20 @@ export default function PastCard({ item, index }) {
     photos[0] ??
     (typeof groupData === "string" ? groupData : "");
 
+  const placeholderLabels = [
+    "",
+    tr("media.road"),
+    tr("media.camp"),
+    tr("media.pass"),
+  ];
+
   const mainFrame = (
     <MediaFrame
       aspect="16 / 10"
       tone={index % 2 ? "warm" : "default"}
-      label="Group photo"
+      label={tr("media.groupPhoto")}
       src={mainSrc}
-      alt={`${t.name ?? item.tour}, ${item.when}`}
+      alt={`${name}, ${item.when}`}
     />
   );
 
@@ -110,7 +132,10 @@ export default function PastCard({ item, index }) {
           type="button"
           className={styles.photoBtn}
           onClick={() => setLightbox(0)}
-          aria-label={`Open photos: ${t.name ?? item.tour}, ${item.when}`}
+          aria-label={tr("accessibility.openPhotos", {
+            name,
+            date: item.when,
+          })}
         >
           {mainFrame}
         </button>
@@ -122,15 +147,19 @@ export default function PastCard({ item, index }) {
 
       {/* Title and departure information */}
       <div className={styles.meta}>
-        <div className={styles.when}>{item.when}</div>
+        <div className={styles.when}>
+          {item.when}
+        </div>
 
         <h3>
           <Link href={`/journeys/${item.tour}`}>
-            {t.name ?? item.tour}
+            {name}
           </Link>
         </h3>
 
-        <div className={styles.who}>{item.riders}</div>
+        <div className={styles.who}>
+          {item.riders}
+        </div>
       </div>
 
       {/* Video and photo thumbnails */}
@@ -140,7 +169,10 @@ export default function PastCard({ item, index }) {
             type="button"
             className={styles.thumb}
             onClick={openPanel}
-            aria-label={`Play video: ${t.name ?? item.tour}, ${item.when}`}
+            aria-label={tr("accessibility.playVideo", {
+              name,
+              date: item.when,
+            })}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -150,10 +182,16 @@ export default function PastCard({ item, index }) {
               className={styles.thumbImg}
             />
 
-            <span className={styles.thumbLabel}>Video</span>
+            <span className={styles.thumbLabel}>
+              {tr("media.video")}
+            </span>
           </button>
         ) : (
-          <MediaFrame aspect="1 / 1" video label="Video" />
+          <MediaFrame
+            aspect="1 / 1"
+            video
+            label={tr("media.video")}
+          />
         )}
 
         {hasPhotos ? (
@@ -166,14 +204,21 @@ export default function PastCard({ item, index }) {
                 onClick={() => setLightbox(n)}
                 aria-label={
                   n === 3 && extra > 0
-                    ? `Open all ${photos.length} photos`
-                    : `Open photo ${n + 1}`
+                    ? tr("accessibility.openAllPhotos", {
+                        count: photos.length,
+                      })
+                    : tr("accessibility.openPhoto", {
+                        number: n + 1,
+                      })
                 }
               >
                 <MediaFrame
                   fill
                   src={photos[n]}
-                  alt={`${t.name ?? item.tour} photo ${n + 1}`}
+                  alt={tr("accessibility.photoAlt", {
+                    name,
+                    number: n + 1,
+                  })}
                   sizes="(max-width: 860px) 25vw, 12vw"
                 />
 
@@ -187,27 +232,40 @@ export default function PastCard({ item, index }) {
               <MediaFrame
                 key={n}
                 aspect="1 / 1"
-                label={["", "Road", "Camp", "Pass"][n]}
+                label={placeholderLabels[n]}
               />
             )
           )
         ) : (
           <>
-            <MediaFrame aspect="1 / 1" label="Road" />
-            <MediaFrame aspect="1 / 1" label="Camp" />
-            <MediaFrame aspect="1 / 1" label="Pass" />
+            <MediaFrame
+              aspect="1 / 1"
+              label={tr("media.road")}
+            />
+
+            <MediaFrame
+              aspect="1 / 1"
+              label={tr("media.camp")}
+            />
+
+            <MediaFrame
+              aspect="1 / 1"
+              label={tr("media.pass")}
+            />
           </>
         )}
       </div>
 
-      <p className={styles.note}>{item.note}</p>
+      <p className={styles.note}>
+        {item.note}
+      </p>
 
       {/* Photo lightbox */}
       {lightbox !== null && hasPhotos && (
         <PastLightbox
           photos={photos}
           startIndex={lightbox}
-          title={`${t.name ?? item.tour} · ${item.when}`}
+          title={`${name} · ${item.when}`}
           onClose={() => setLightbox(null)}
         />
       )}
@@ -226,7 +284,9 @@ export default function PastCard({ item, index }) {
             }`}
             role="dialog"
             aria-modal="true"
-            aria-label={`${t.name ?? item.tour} video`}
+            aria-label={tr("accessibility.videoDialog", {
+              name,
+            })}
             onClick={(e) => e.stopPropagation()}
             onAnimationEnd={onPanelAnimationEnd}
           >
@@ -234,7 +294,7 @@ export default function PastCard({ item, index }) {
               type="button"
               className={styles.close}
               onClick={closePanel}
-              aria-label="Close video"
+              aria-label={tr("accessibility.closeVideo")}
             >
               ✕
             </button>
@@ -242,22 +302,28 @@ export default function PastCard({ item, index }) {
             <div className={styles.player}>
               <iframe
                 src={`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`}
-                title={`${t.name ?? item.tour}, ${item.when}`}
+                title={`${name}, ${item.when}`}
                 allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
                 allowFullScreen
               />
             </div>
 
             <div className={styles.panelInfo}>
-              <div className={styles.when}>{item.when}</div>
+              <div className={styles.when}>
+                {item.when}
+              </div>
 
               <h3 className={styles.panelTitle}>
-                {t.name ?? item.tour}
+                {name}
               </h3>
 
-              <div className={styles.who}>{item.riders}</div>
+              <div className={styles.who}>
+                {item.riders}
+              </div>
 
-              <p className={styles.panelNote}>{item.note}</p>
+              <p className={styles.panelNote}>
+                {item.note}
+              </p>
 
               <a
                 className={styles.ytLink}
@@ -265,14 +331,14 @@ export default function PastCard({ item, index }) {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Watch on YouTube ↗
+                {tr("links.watchYouTube")} ↗
               </a>
 
               <Link
                 href={`/journeys/${item.tour}`}
                 className={styles.tourLink}
               >
-                View this journey →
+                {tr("links.viewJourney")} →
               </Link>
             </div>
           </aside>

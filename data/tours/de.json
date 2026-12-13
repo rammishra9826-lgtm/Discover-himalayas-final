@@ -1,0 +1,614 @@
+
+{
+
+"ladakh": {
+  "name": "Zur höchsten Straße der Welt",
+  "region": "Ladakh",
+  "country": "Indien",
+  "support": "Inklusive",
+  "blurb": "Eine 15-tägige Reise über Ladakhs höchste befahrbare Gebirgspässe, durch uralte Täler, zu buddhistischen Klöstern und drei Seen auf über 4.000 Metern Höhe.",
+  "why": [
+    "Alles auf dieser Reise findet oberhalb von 3.000 Metern statt. Leh selbst liegt auf 3.500 Metern, und von dort führt die Straße immer weiter hinauf: über Khardung La, Chang La, das Changthang-Plateau und schließlich zum Umling La auf 5.798 Metern, der höchsten tatsächlich mit dem Motorrad befahrbaren Straße.",
+    "Diese Reise bildet das Fundament von Discover Himalayas. Entscheidend ist das richtige Tempo: Akklimatisierungstage vor dem ersten großen Gebirgspass, Seen und Klöster entlang einer Route, die schrittweise an Höhe gewinnt, und die höchste Straße als Höhepunkt der zweiten Woche."
+  ],
+  "fith": "Für Motorradfahrer, denen Höhe wichtiger ist als Geschwindigkeit",
+  "vinod": "Als ich diese Strecke zum ersten Mal überquerte, gab es noch nicht einmal eine richtige Straße.",
+  "route": [
+    "Die Reise beginnt in Leh und führt allmählich durch Ladakhs Täler und über Gebirgspässe nach Nubra, Pangong, Hanle und auf das Changthang-Plateau. Die Route ist sorgfältig auf die Akklimatisierung abgestimmt und erreicht ihren Höhepunkt am Umling La, der höchsten tatsächlich mit dem Motorrad befahrbaren Straße. Anschließend führt sie über Tso Moriri und Tso Kar zurück nach Leh."
+  ],
+  "hl": [
+    "12 hoch gelegene Gebirgspässe",
+    "3 hoch gelegene Himalaya-Seen",
+    "Uralte buddhistische Klöster",
+    "Das Hochplateau der Changpa-Nomaden",
+    "Das Indus- und das Nubra-Tal"
+  ],
+  "fit": [
+    "Die Fahrtage sind lang und die Luft ist dünn. Hier fährt niemand schnell. Die Herausforderung besteht darin, sechs Stunden lang auf Schotter in 5.000 Metern Höhe konzentriert zu bleiben, während der Körper deutlich mehr leisten muss als gewöhnlich.",
+    "Sie sollten bereits mehrere mehrtägige Motorradreisen unternommen haben, sich auf losem Untergrund sicher fühlen und körperlich so fit sein, dass ein Start um fünf Uhr morgens in großer Höhe anstrengend, aber nicht gefährlich ist. Die Akklimatisierung ist eingeplant; Geduld müssen Sie selbst mitbringen."
+  ],
+  "stages": [
+    [
+      "Die hohen Gebirgspässe",
+      "Die Straße steigt stetig über die Baumgrenze hinaus, überquert einige der höchsten Gebirgspässe Ladakhs und führt anschließend hinunter in die dahinterliegenden Täler.",
+      "Passhöhe oberhalb der Baumgrenze mit Gebetsfahnen"
+    ],
+    [
+      "Das Indus-Tal",
+      "Entlang des Indus führt die Route vorbei an Hemis, Thiksey und Alchi, an Dörfern mit grünen Aprikosenbäumen vor kahlen Felslandschaften, bevor sie in Richtung der hoch gelegenen Täler abbiegt.",
+      "Kloster oberhalb des Indus, Motorräder im Vordergrund"
+    ],
+    [
+      "Das Nubra-Tal",
+      "Nach der Überquerung des Khardung La führt die Straße hinunter ins Nubra-Tal, wo hochalpine Landschaften einer unerwartet grünen Oase und den Sanddünen von Hunder weichen.",
+      "Sanddünen von Hunder, Abfahrt vom Khardung La"
+    ],
+    [
+      "Pangong",
+      "Die Route überquert den Chang La und erreicht anschließend den Pangong-See. Unterhalb der Berge folgt die Straße dem Ufer des Sees mit seinen wechselnden Farben.",
+      "Uferstraße, Drohnenaufnahme in der Totalen"
+    ],
+    [
+      "Hanle und Changthang",
+      "Hinter Pangong führt die Reise auf das abgelegene Changthang-Plateau, durch weite offene Landschaften und das Gebiet der nomadischen Changpa-Gemeinschaften.",
+      "Changpa-Lager auf dem offenen Hochplateau"
+    ],
+    [
+      "Die höchste Straße",
+      "Die entscheidende Etappe der Reise erreicht den Umling La auf 5.798 Metern und führt anschließend durch einige der abgelegensten Regionen Ladakhs in Richtung Tso Moriri und Rupshu-Plateau.",
+      "Umling-La-Schild, Gruppenfoto"
+    ],
+    [
+      "Die hoch gelegenen Seen",
+      "Die Route führt weiter über die Hochplateaus rund um Tso Moriri und Tso Kar, bevor sie die letzten Gebirgspässe überquert und wieder hinunter ins Indus-Tal und nach Leh führt.",
+      "Tso Moriri oder Tso Kar im Morgengrauen"
+    ]
+  ],
+  "dates": [
+    [
+      "25. Juli bis 8. August 2027",
+      "open"
+    ],
+    [
+      "8. bis 22. August 2027",
+      "open"
+    ]
+  ],
+  "inc": [
+    "Motorrad mit Vollkaskoversicherung, Kraftstoff, Öl und Ersatzteilen",
+    "Begleitfahrzeuge für das Gepäck mit Sitzplätzen für Mitfahrende",
+    "14 Übernachtungen in sorgfältig ausgewählten Hotels und Komfortcamps, Doppelbelegung, eigenes Badezimmer",
+    "Alle Mahlzeiten von Leh bis Leh einschließlich alkoholfreier Getränke (ausgenommen Mahlzeiten an freien Tagen in Leh)",
+    "Tourguide, Mechaniker, Genehmigungen und Eintrittsgebühren"
+  ]
+}
+,
+
+"mustang": {
+  "name": "Manang & Upper Mustang",
+  "region": "Upper Mustang",
+  "country": "Nepal",
+  "support": "Inklusive",
+  "blurb": "Eine 15-tägige Reise durch die Annapurna-Region und in das alte Königreich Upper Mustang, über einige der anspruchsvollsten Bergstraßen Nepals.",
+  "why": [
+    "Upper Mustang war bis 1992 für Außenstehende gesperrt und erfordert noch heute eine Sondergenehmigung für das restrictedierte Gebiet. Die Zufahrtsstraße folgt dem Kali Gandaki, der zwischen Annapurna und Dhaulagiri durch eine der tiefsten Schluchten der Erde fließt. Anschließend steigt sie in eine trockene, vom Wind geformte Landschaft hinauf, die eher an Tibet als an Nepal erinnert.",
+    "Zwei völlig unterschiedliche Seiten Nepals innerhalb von zwei Wochen: der grüne Annapurna-Rundweg hinauf nach Manang auf 3.500 Metern, anschließend die ummauerte Stadt Lo Manthang, die Höhlensiedlungen und die Grenze am Kora La auf 4.660 Metern."
+  ],
+  "fith": "Für Motorradfahrer, die sich freuen, wenn der Asphalt endet",
+  "vinod": "",
+  "route": [
+    "Die Reise beginnt in Kathmandu und führt zunächst in Richtung Gorkha, bevor sie auf den Annapurna-Rundweg trifft und allmählich nach Manang hinaufsteigt. Von dort führt sie durch die Kali-Gandaki-Schlucht hinunter, bevor sie erneut in Richtung Muktinath und Upper Mustang ansteigt.",
+    "Die Reise führt weiter nach Lo Manthang und zur tibetischen Grenze, bevor sie über Marpha nach Süden in Richtung Pokhara zurückführt. Unterwegs verändert sich die Landschaft von grünen Tälern und Wäldern zu trockenen Bergtälern und der Hochgebirgswüste von Mustang."
+  ],
+  "hl": [
+    "Der Annapurna-Rundweg",
+    "Manang auf 3.500 Metern",
+    "Die Kali-Gandaki-Schlucht",
+    "Der Muktinath-Tempel",
+    "Lo Manthang, die ummauerte Stadt",
+    "Kora La, das Tor nach Tibet",
+    "Uralte Höhlensiedlungen",
+    "Tibetische Nomadengemeinschaften"
+  ],
+  "fit": [
+    "Der größte Teil der Strecke hinter Muktinath besteht aus Schotter, Fels und trockenen Flussbetten, mit steilen Anstiegen und schmalen Straßenabschnitten, auf denen kein Platz für Fehler bleibt. Dies ist der anspruchsvollste Untergrund aller unserer Reisen.",
+    "Echte Geländeerfahrung ist eine Voraussetzung und keine bloße Empfehlung. Sie müssen auf losem Gestein die richtige Fahrlinie wählen, eine beladene Himalayan bei steilen Abfahrten sicher beherrschen und diese Konzentration über einen langen Fahrtag aufrechterhalten können."
+  ],
+  "stages": [
+    [
+      "Der Annapurna-Rundweg",
+      "Die Straße steigt durch grüne Täler und Bergdörfer hinauf nach Manang, während sich die Gebirgsmassive von Annapurna und Manaslu über der Route erheben.",
+      "Straße durch ein grünes Tal mit Annapurna im Hintergrund"
+    ],
+    [
+      "Die Kali-Gandaki-Schlucht",
+      "Die Route folgt dem Kali Gandaki durch eine der tiefsten Schluchten der Welt, während sich die Gebirgsmassive von Annapurna und Dhaulagiri auf beiden Seiten erheben.",
+      "Schluchtstraße mit dem Fluss darunter"
+    ],
+    [
+      "Hinein nach Upper Mustang",
+      "Hinter Muktinath verändert sich die Landschaft dramatisch. Grüne Täler weichen kargen Felswänden, trockenen Flussbetten und den weiten Landschaften von Mustang.",
+      "Trockenes Flussbett und durch Erosion geformte Felswände"
+    ],
+    [
+      "Lo Manthang",
+      "Die alte ummauerte Stadt liegt im Herzen von Upper Mustang und ist geprägt von engen Gassen, jahrhundertealten Klöstern und tibetisch-buddhistischer Architektur.",
+      "Ummauerte Stadt aus der Vogelperspektive"
+    ],
+    [
+      "Die Straße nach Tibet",
+      "Die Route führt weiter in Richtung der tibetischen Grenze und erreicht den Kora La auf 4.660 Metern. Unterwegs führt sie an uralten Höhlen und tibetischen Nomadensiedlungen vorbei.",
+      "Grenzmarkierung am Kora La"
+    ]
+  ],
+  "dates": [
+    [
+      "11. bis 25. April 2027",
+      "open"
+    ]
+  ],
+  "inc": [
+    "Motorrad mit Vollkaskoversicherung, Kraftstoff, Öl und Ersatzteilen",
+    "Begleitfahrzeuge mit Sitzplätzen für Mitfahrende",
+    "Hotels und Lodges bei Doppelbelegung",
+    "Alle Mahlzeiten während der Reise",
+    "Tourguide, Mechaniker und Sondergenehmigung für das Sperrgebiet Upper Mustang"
+  ]
+}
+,
+  "bhutan": {
+  "name": "Bhutan, das Land des Donners",
+  "region": "Bhutan",
+  "country": "Bhutan",
+  "support": "Inklusive",
+  "blurb": "Eine 11-tägige Reise über Bhutans kurvenreiche Bergstraßen, zu uralten Klöstern, durch abgelegene Täler und über einige der höchsten befahrbaren Gebirgspässe des Landes.",
+  "why": [
+    "Bhutan begrenzt die Besucherzahlen und erhebt eine tägliche Gebühr. Deshalb sind die Straßen wenig befahren, die Täler ruhig und die Dzongs lebendige Klöster statt Museen.",
+    "Sieben Gebirgspässe verbinden die Route: Dochu La mit seinen 108 Chortens, Pele La, Trumshing La im selten besuchten Osten und Chele La auf 3.990 Metern, der höchste befahrbare Pass des Landes, bevor die Straße hinunter nach Paro und zum Tigernest-Kloster führt."
+  ],
+  "fith": "Für Motorradfahrer, die gemütliches Fahren und weite Ausblicke lieben",
+  "vinod": "",
+  "route": [
+    "Die Reise beginnt in Indien und führt bei Phuentsholing über die Grenze nach Bhutan, bevor sie dem Wang Chu in Richtung Thimphu folgt. Von der Hauptstadt aus steigt die Route über Gebirgspässe und durch Täler nach Gangtey und Bumthang an.",
+    "Anschließend führt die Reise in den abgelegenen Osten, bevor sie über Punakha, das Haa-Tal und Paro wieder nach Westen verläuft. Sieben Gebirgspässe verbinden unterwegs Bhutans Wälder, Täler und hoch gelegene Himalaya-Landschaften."
+  ],
+  "hl": [
+    "Chele La, Bhutans höchster befahrbarer Gebirgspass",
+    "Trumshing La und der wilde Osten",
+    "Das Bumthang-Tal",
+    "Phobjikha, das Tal der Schwarzhalskraniche",
+    "Thimphu, Bhutans Hauptstadt",
+    "Punakha Dzong",
+    "Uralte Klöster und Tempel",
+    "Taktshang, das Tigernest"
+  ],
+  "fit": [
+    "Bhutans Straßen sind überwiegend asphaltiert, aber selten gerade. Beim Fahren geht es um den richtigen Rhythmus: Hunderte Kurven am Tag, stetige Anstiege und Abfahrten sowie die Disziplin, für schöne Ausblicke anzuhalten.",
+    "Sichere Motorradfahrer mit Erfahrung auf einigen längeren Touren kommen hier gut zurecht. Elf Tage mit fast täglich einem Gebirgspass sind eher körperlich anstrengend als technisch anspruchsvoll."
+  ],
+  "stages": [
+    [
+      "Hinein nach Bhutan",
+      "Nach dem Grenzübertritt von Indien folgt die Straße dem Wang Chu durch tiefe Schluchten und steigt stetig in Richtung Thimphu, Bhutans Hauptstadt, an.",
+      "Straße durch die Wang-Chu-Schlucht"
+    ],
+    [
+      "Die hoch gelegenen Täler",
+      "Die Straße führt über Dochu La und Pele La hinauf nach Gangtey und in das Tal der Schwarzhalskraniche.",
+      "Chortens am Dochu La im Nebel"
+    ],
+    [
+      "Bumthang und der wilde Osten",
+      "Hinter Bumthang führt die Route in eine der abgelegeneren Regionen Bhutans und überquert Trumshing La und Ura La durch abwechslungsreiche Wälder und Berglandschaften.",
+      "Waldstraße am Trumshing La"
+    ],
+    [
+      "Die Straße nach Westen",
+      "Nach der Abfahrt in Richtung der indischen Grenze steigt die Route über Punakha erneut in Richtung Westbhutan an und folgt kurvenreichen Bergstraßen zurück nach Paro.",
+      "Punakha Dzong auf der anderen Flussseite"
+    ],
+    [
+      "Chele La und Paro",
+      "Mit 3.990 Metern ist Chele La der höchste befahrbare Gebirgspass Bhutans. Von hier führt die Straße hinunter nach Paro und zum Kloster Taktshang, auch Tigernest genannt.",
+      "Das Tigernest vom Wanderweg aus"
+    ]
+  ],
+  "dates": [
+    [
+      "Termine werden noch bekannt gegeben",
+      "request"
+    ]
+  ],
+  "inc": [
+    "Motorrad mit Vollkaskoversicherung, Kraftstoff, Öl und Ersatzteilen",
+    "Begleitfahrzeuge mit Sitzplätzen für Mitfahrende",
+    "Hotels bei Doppelbelegung",
+    "Alle Mahlzeiten während der Reise",
+    "Tourguide, Mechaniker, Bhutan-Genehmigungen und örtlicher Reiseführer"
+  ]
+},
+"heaven": {
+  "name": "Himmelsstraße",
+  "region": "Zanskar",
+  "country": "Indien",
+  "support": "Inklusive",
+  "blurb": "Eine 14-tägige Reise vom Kullu-Tal durch Lahaul und Zanskar, über neu eröffnete hoch gelegene Gebirgspässe bis ins Indus-Tal und nach Ladakh.",
+  "why": [
+    "Bis zur Eröffnung der Route über Shingo La gab es nur eine Straße nach Zanskar hinein und wieder hinaus. Diese Reise nutzt die neue Verbindung: über Rohtang, hinauf durch das Lahaul-Tal und über Shingo La in ein Tal mit alten buddhistischen Klöstern, das die meisten Motorradfahrer noch nie gesehen haben.",
+    "Acht Gebirgspässe in vierzehn Tagen. Der höchste, Tanglang La auf 5.390 Metern, liegt am Manali-Leh-Highway nach Senge La und der Zanskar-Schlucht, wo die Straße oberhalb des Flusses in die Felswand geschlagen wurde."
+  ],
+  "fith": "Für Motorradfahrer, die Ladakh bereits kennen und eine größere Herausforderung suchen",
+  "vinod": "",
+  "route": [
+    "Die Reise beginnt in Naggar und überquert den Rohtang-Pass, bevor sie in die Täler von Chandra und Lahaul hinabführt. Von Jispa steigt die Straße über Shingo La an und erreicht das abgelegene Zanskar-Tal.",
+    "Die Reise führt weiter durch die Zanskar-Schlucht und über Sisir La und Senge La ins Indus-Tal bis nach Leh. Von dort folgt die Route dem Manali-Leh-Highway über die hohen Gebirgspässe Ladakhs, bevor sie durch Lahaul nach Naggar zurückkehrt."
+  ],
+  "hl": [
+    "Rohtang-Pass und das Chandra-Tal",
+    "Shingo La, das Tor nach Zanskar",
+    "Die Klöster Bardan und Karsha",
+    "Der verlassene Palast von Zangla",
+    "Sisir La und Senge La",
+    "Das Indus-Tal und das Sham-Tal",
+    "Leh und der Manali-Leh-Highway",
+    "Acht hoch gelegene Gebirgspässe"
+  ],
+  "fit": [
+    "Schotter, steile Haarnadelkurven, Wasser auf der Straße und lange Strecken ohne Siedlungen zwischen den Tankstopps. Der Abschnitt durch Zanskar ist die abgelegenste Motorradstrecke, die wir in Indien anbieten.",
+    "Gute Fahrerfahrung und eine sichere Beherrschung des Motorrads sind unerlässlich. Wenn Sie bereits mit uns durch Ladakh oder Spiti gefahren sind und sich eine größere Herausforderung wünschen, ist dies die richtige Reise."
+  ],
+  "stages": [
+    [
+      "Über Rohtang",
+      "Von Naggar aus steigt die Straße über den Rohtang-Pass an, bevor sie in die trockenere Landschaft von Lahaul hinabführt und dem Chandra-Fluss in Richtung Keylong folgt.",
+      "Haarnadelkurven am Rohtang-Pass aus der Vogelperspektive"
+    ],
+    [
+      "Hinein nach Zanskar",
+      "Von Jispa aus verlässt die Route die Hauptstraßen und steigt über Shingo La an, bevor sie die abgelegenen Täler von Zanskar erreicht.",
+      "Schotterstraße am Shingo La"
+    ],
+    [
+      "Durch die Zanskar-Schlucht",
+      "Die Straße folgt dem Zanskar-Fluss durch eine immer enger werdende Schlucht und führt am Kloster Bardan, am Karsha-Tempel und am verlassenen Palast von Zangla vorbei.",
+      "Kloster Bardan auf seinem Felsen"
+    ],
+    [
+      "Über die hohen Gebirgspässe",
+      "Sisir La und Senge La führen die Route über raue Schotterstraßen, steile Anstiege und lange Abschnitte abgelegener Berglandschaften ins Indus-Tal.",
+      "Serpentinen am Senge La"
+    ],
+    [
+      "Hinein nach Ladakh",
+      "Vom Indus-Tal führt die Route durch das Sham-Tal und Leh, bevor sie auf den Manali-Leh-Highway trifft und einige der höchsten Gebirgspässe Ladakhs überquert.",
+      "Manali-Leh-Highway und die Morey-Ebene"
+    ],
+    [
+      "Zurück nach Naggar",
+      "Nach der Überquerung von Lachung La, Nakee La und Baralach La führt die Straße durch Lahaul hinunter in das grüne Kullu-Tal und zurück nach Naggar.",
+      "Schneewände am Baralacha La"
+    ]
+  ],
+  "dates": [
+    [
+      "18. bis 31. Juli 2027",
+      "open"
+    ]
+  ],
+  "inc": [
+    "Motorrad mit Vollkaskoversicherung, Kraftstoff, Öl und Ersatzteilen",
+    "Begleitfahrzeuge mit Sitzplätzen für Mitfahrende",
+    "Hotels, Gästehäuser und Camps bei Doppelbelegung",
+    "Alle Mahlzeiten während der Reise",
+    "Tourguide, Mechaniker und Genehmigungen"
+  ]
+},
+"tibet": {
+  "name": "Klein-Tibet",
+  "region": "Spiti & Kinnaur",
+  "country": "Indien",
+  "support": "Inklusive",
+  "blurb": "Eine 15-tägige Reise durch Kinnaur und Spiti entlang der historischen Hindustan-Tibet-Handelsroute, durch hoch gelegene Bergtäler, abgelegene Dörfer und über das tibetische Hochplateau.",
+  "why": [
+    "Die Hindustan-Tibet-Straße wurde in den 1850er-Jahren als Handelsroute gebaut. Diese Reise folgt ihr von den Apfelplantagen Kinnaurs bis in die Hochgebirgswüste von Spiti, wo die Dörfer auf über 4.000 Metern liegen und das Kloster von Tabo mehr als tausend Jahre alt ist.",
+    "Die Landschaft verändert sich jeden Tag ein wenig: zunächst Kiefernwälder, dann die Sutlej-Schlucht und schließlich eine völlig baumlose Landschaft. Über den Kunzum-Pass und Chandratal schließt sich die Rundreise zurück nach Lahaul und hinunter nach Naggar."
+  ],
+  "fith": "Für Motorradfahrer, die das gesamte Gebirge erleben möchten, nicht nur einen Pass",
+  "vinod": "",
+  "route": [
+    "Die Reise beginnt in Naggar und führt durch die Täler von Kullu und Banjar, bevor sie Kinnaur erreicht. Von Sangla und Kalpa aus wird die Landschaft zunehmend trockener, während die Straße über Nako, Giu und Tabo nach Spiti führt.",
+    "Die Reise führt weiter durch Dhankar, Kaza und die abgelegenen Dörfer des Spiti-Tals, bevor sie den Kunzum-Pass nach Lahaul überquert und über Chandratal und das Chandra-Tal nach Naggar zurückkehrt."
+  ],
+  "hl": [
+    "Die Täler von Kullu und Banjar",
+    "Jalori-Pass und Sarahan",
+    "Das Sangla-Tal und Chitkul",
+    "Die uralten Klöster von Tabo und Dhankar",
+    "Kaza und das Pin-Tal",
+    "Langza, Komik und Demul",
+    "Chandratal, der Mondsee",
+    "Die Hochgebirgswüstenlandschaften von Spiti"
+  ],
+  "fit": [
+    "Eine Mischung aus guten Asphaltstraßen, beschädigten Straßen und unbefestigten Wegen. Die schwierigsten Abschnitte liegen auf den Felsstraßen Kinnaurs und rund um Kunzum. Die Fahrtage sind lang und die Höhe nimmt allmählich zu.",
+    "Sie sollten sich auf dem Motorrad sicher fühlen und gelassen bleiben, wenn sich der Straßenbelag von einer Kurve zur nächsten verändert. Erfahrung mit mehreren längeren Touren ist die richtige Voraussetzung."
+  ],
+  "stages": [
+    [
+      "Durch das Tal der Götter",
+      "Die Reise beginnt in Naggar und folgt dem Beas-Tal in Richtung Banjar und in das abgelegene Thirthan-Tal. Der erste Fahrtag führt auf den Motorrädern hinein in die Berglandschaft.",
+      "Waldstraße im Thirthan-Tal"
+    ],
+    [
+      "Durch Kinnaur",
+      "Von Sarahan und Kalpa folgt die Route dem Sutlej nach Sangla und Chitkul, dem letzten Dorf im Tal, bevor die Landschaft allmählich in die Hochgebirgswüste übergeht.",
+      "Dorf Chitkul mit Kinner Kailash im Hintergrund"
+    ],
+    [
+      "Hinein nach Spiti",
+      "Hinter Nako führt die Straße durch Giu und Tabo, wo sich einige der ältesten buddhistischen Klöster Spitis befinden, bevor sie die ehemalige Hauptstadt Dhankar erreicht.",
+      "Kloster Dhankar auf dem Bergrücken"
+    ],
+    [
+      "Die hoch gelegenen Täler",
+      "Von Kaza steigt die Route in Richtung Pin-Tal, Chicham, Langza, Komik und Demul an und führt durch einige der höchstgelegenen bewohnten Dörfer und abgelegenen Hochplateaus Spitis.",
+      "Buddha-Statue von Langza auf dem Hochplateau"
+    ],
+    [
+      "Über Kunzum",
+      "Die letzte Etappe überquert den Kunzum-Pass nach Lahaul und führt hinunter zum hoch gelegenen Mondsee Chandratal, bevor sie dem Chandra-Tal zurück nach Naggar folgt.",
+      "Chandratal im ersten Morgenlicht"
+    ]
+  ],
+  "dates": [
+    [
+      "4. bis 18. Juli 2027",
+      "open"
+    ],
+    [
+      "5. bis 19. September 2027",
+      "open"
+    ]
+  ],
+  "inc": [
+    "Motorrad mit Vollkaskoversicherung, Kraftstoff, Öl und Ersatzteilen",
+    "Begleitfahrzeuge mit Sitzplätzen für Mitfahrende",
+    "Hotels und Gästehäuser bei Doppelbelegung",
+    "Alle Mahlzeiten während der Reise",
+    "Tourguide, Mechaniker und Genehmigungen"
+  ]
+},
+"rajasthan": {
+  "name": "Königliche Rajasthan-Tour",
+  "region": "Rajasthan",
+  "country": "Indien",
+  "support": "Inklusive",
+  "alt": "Abfahrt vom STADTRAND von Delhi",
+  "blurb": "Eine 13-tägige Reise durch das Land der Könige, von Delhi durch Wildschutzgebiete, zu historischen Festungen, durch Wüstenlandschaften und zu den traditionsreichen Städten Rajasthans.",
+  "why": [
+    "Rajasthan im Winter bedeutet warme, trockene Tage und kalte Nächte. Die Reise beginnt in den Tigergebieten von Sariska und Ranthambhore, überquert das Aravalli-Gebirge nach Chittorgarh und Ranakpur und erreicht tief in der Thar-Wüste Jaisalmer, bevor sie über Bikaner und die bemalten Städte Shekhawatis zurückführt.",
+    "Übernachtet wird in historischen Hotels: Festungen und Havelis, die einst Familienwohnsitze waren, bevor sie Gäste aufnahmen. Dazwischen führt die Reise über ruhige Landstraßen."
+  ],
+  "fith": "Für Motorradfahrer, die lange Fahrtage und gute Hotels schätzen",
+  "vinod": "",
+  "route": [
+    "Die Reise beginnt außerhalb Delhis und führt nach Sariska und Ranthambhore, bevor sie über Bundi, Bijaipur, Chittorgarh und Ranakpur nach Westen verläuft. Vom Aravalli-Gebirge geht es weiter nach Jodhpur und tief in die Thar-Wüste bis nach Jaisalmer.",
+    "Die Rückreise führt durch die Wüste in Richtung Bikaner und in die historische Region Shekhawati. Über Mandawa geht es zurück an den Stadtrand von Delhi."
+  ],
+  "hl": [
+    "Die Tigerreservate Sariska und Ranthambhore",
+    "Die Festung Bhangarh und das ländliche Rajasthan",
+    "Bundi und seine historischen Paläste",
+    "Chittorgarh und Ranakpur",
+    "Jodhpur und die Festung Mehrangarh",
+    "Jaisalmer und die Thar-Wüste",
+    "Bikaner und die lebendige Wüste",
+    "Shekhawati und seine bemalten Havelis"
+  ],
+  "fit": [
+    "Flache, überwiegend gut asphaltierte Straßen mit viel Verkehr in der Nähe von Städten und kaum Verkehr in der Wüste. Die Herausforderung besteht in den Entfernungen und dem indischen Straßenverkehr, nicht im Straßenbelag.",
+    "Sichere Motorradfahrer mit guter Fahrzeugbeherrschung und Geduld im Stadtverkehr werden diese Reise genießen. Geländeerfahrung ist nicht erforderlich."
+  ],
+  "stages": [
+    [
+      "Hinein in die Wildnis",
+      "Die Reise beginnt außerhalb Delhis und führt nach Sariska und Ranthambhore. Landstraßen führen in Wälder, die einst königliche Jagdgebiete waren und heute als bedeutende Tigerreservate geschützt werden.",
+      "Waldweg in Ranthambhore"
+    ],
+    [
+      "Durch das ländliche Rajasthan",
+      "Von Ranthambhore führt die Route durch verstreute Dörfer und das ländliche Herz Rajasthans nach Bundi, bevor sie Bijaipur und dessen historische Burg erreicht.",
+      "Stufenbrunnen oder Palast in Bundi"
+    ],
+    [
+      "Festungen und Königreiche",
+      "Die Straße führt weiter durch Chittorgarh und Ranakpur zu monumentalen Festungen und Tempeln, welche die Geschichte der Rajput-Königreiche Rajasthans widerspiegeln.",
+      "Festungsmauern von Chittorgarh"
+    ],
+    [
+      "Hinein in die Thar-Wüste",
+      "Von Ranakpur erreicht die Reise Jodhpur mit seiner imposanten Festung Mehrangarh. Anschließend geht es tiefer in die Thar-Wüste nach Jaisalmer, wo sich die Landschaft in weite Flächen aus Sand und Himmel öffnet.",
+      "Mehrangarh oberhalb der blauen Stadt"
+    ],
+    [
+      "Durch die Wüste",
+      "Ein Tag rund um Jaisalmer bietet Gelegenheit, die umliegenden Sanddünen zu erkunden. Anschließend führt die Route nach Bikaner, während die Wüste allmählich den historischen Landschaften Shekhawatis weicht.",
+      "Motorräder auf den Sanddünen in der Abenddämmerung"
+    ],
+    [
+      "Die bemalten Städte",
+      "Die letzte Etappe führt durch Tal Chapper und Mandawa in die Region Shekhawati an der ehemaligen Seidenstraße, bekannt für ihre Festungen und kunstvoll bemalten Havelis, bevor die Reise nach Delhi zurückführt.",
+      "Bemalte Haveli-Fassade in Mandawa"
+    ]
+  ],
+  "dates": [
+    [
+      "9. bis 21. Januar 2027",
+      "full"
+    ]
+  ],
+  "inc": [
+    "Motorrad mit Vollkaskoversicherung, Kraftstoff, Öl und Ersatzteilen",
+    "Begleitfahrzeuge mit Sitzplätzen für Mitfahrende",
+    "Historische Hotels bei Doppelbelegung",
+    "Alle Mahlzeiten während der Reise",
+    "Tourguide und Mechaniker"
+  ]
+},
+"goa": {
+  "name": "Goa & das authentische Südindien",
+  "region": "Western Ghats",
+  "country": "Indien",
+  "support": "Inklusive",
+  "blurb": "Eine 14-tägige Reise durch die Westghats, über das Dekkan-Plateau und entlang der Konkan-Küste, die kurvenreiche Bergstraßen, Wildtiere, alte Königreiche und die Strände Goas miteinander verbindet.",
+  "why": [
+    "Goa ist nur der Start- und Endpunkt. Dazwischen führt die Reise aus den Kokospalmenregionen hinauf in die Westghats, über den Dekkan nach Bijapur und Hampi und anschließend durch die Wälder von Dandeli und entlang des Kali-Flusses hinunter zu den Stränden von Gokarna.",
+    "Dies ist unsere abwechslungsreichste zweiwöchige Reise: vom Meeresspiegel bis zum Hochplateau, von monsungrünen Wäldern bis zu trockenen Felslandschaften, mit den Ruinen des Vijayanagara-Reiches in Hampi als Höhepunkt in der Mitte der Reise."
+  ],
+  "fith": "Für Motorradfahrer, die grüne Landschaften und einen Strand am Ende der Reise lieben",
+  "vinod": "",
+  "route": [
+    "Die Reise beginnt in Goa und führt nach Süden und Osten durch das tropische Hinterland des Bundesstaates, bevor sie Maharashtra erreicht und in die Westghats hinaufsteigt. Von Radhanagari öffnet sich die Straße zum Dekkan-Plateau und führt weiter nach Bijapur und Hampi.",
+    "Anschließend wendet sich die Reise wieder den Westghats zu und führt durch Wälder, Wildschutzgebiete und entlang des Kali-Flusses nach Gokarna, bevor sie über Dandeli und Mollem nach Goa zurückkehrt."
+  ],
+  "hl": [
+    "Die Westghats und tropischen Wälder",
+    "Bijapur und das Dekkan-Plateau",
+    "Hampi, Hauptstadt des Vijayanagara-Reiches",
+    "Das Elefantencamp Sakrebyle",
+    "Jog-Wasserfälle und Sharavati",
+    "Gokarna und die Konkan-Küste",
+    "Dandeli-Nationalpark und der Kali-Fluss",
+    "Die Strände Südgoas"
+  ],
+  "fit": [
+    "Landstraßen und kurvenreiche Gebirgsabschnitte, überwiegend asphaltiert, mit Waldstrecken, die nach Regen uneben werden können. Das Wetter ist hier der entscheidende Faktor, nicht die Höhe.",
+    "Sie sollten sich auf dem Motorrad wohlfühlen und lange Fahrtage unter wechselnden Bedingungen mögen. Eine gute Wahl für Ihre erste Motorradreise in Indien."
+  ],
+  "stages": [
+    [
+      "Durch Goas Hinterland",
+      "Die Reise beginnt zwischen den Stränden und tropischen Landschaften Südgoas, bevor sie in die ruhigeren Hügel, Gewürzplantagen und bewaldeten Regionen des Bundesstaates führt.",
+      "Straße durch eine Gewürzplantage in Goa"
+    ],
+    [
+      "Hinein in die Westghats",
+      "Nach dem Grenzübertritt nach Maharashtra steigt die Straße durch immer dichtere Wälder an und folgt Flüssen und kurvenreichen Bergstraßen in Richtung des Radhanagari-Wildschutzgebiets.",
+      "Bergstraße im Grün der Monsunzeit"
+    ],
+    [
+      "Über den Dekkan",
+      "Hinter den Westghats öffnet sich die Landschaft zum weiten Dekkan-Plateau, bevor die Route Bijapur mit seiner historischen Festung, seinen Moscheen und königlichen Gräbern erreicht.",
+      "Gol Gumbaz in Bijapur"
+    ],
+    [
+      "Hinein nach Hampi",
+      "Ruhige Straßen führen nach Hampi, wo grüne Reisfelder und eine von riesigen Felsblöcken geprägte Landschaft die Ruinen des Vijayanagara-Reiches umgeben.",
+      "Felsblöcke und Fluss in Hampi"
+    ],
+    [
+      "Zurück durch die Wälder",
+      "Von Hampi führt die Route durch fruchtbare Plantagen und Wälder zurück in Richtung der Westghats, mit einem Zwischenstopp im Elefantencamp Sakrebyle, bevor sie die Jog-Wasserfälle erreicht.",
+      "Die Jog-Wasserfälle mit voller Wasserführung"
+    ],
+    [
+      "Entlang der Konkan-Küste",
+      "Die letzten Etappen führen über Yana, Gokarna, Dandeli und Mollem zurück zu den Stränden Goas. Unterwegs liegen der Kali-Fluss und die Dudhsagar-Wasserfälle.",
+      "Strand von Gokarna bei Sonnenuntergang"
+    ]
+  ],
+  "dates": [
+    [
+      "4. bis 17. Januar 2027",
+      "open"
+    ]
+  ],
+  "inc": [
+    "Motorrad mit Vollkaskoversicherung, Kraftstoff, Öl und Ersatzteilen",
+    "Begleitfahrzeuge mit Sitzplätzen für Mitfahrende",
+    "Hotels bei Doppelbelegung",
+    "Alle Mahlzeiten während der Reise",
+    "Tourguide und Mechaniker"
+  ]
+},
+"k2k": {
+  "name": "Von Goa nach Kanyakumari",
+  "region": "Konkan to Kanyakumari",
+  "country": "Indien",
+  "support": "Inklusive",
+  "start": "Südgoa",
+  "blurb": "Eine 15-tägige Reise von den Stränden Goas bis zur südlichsten Spitze Indiens, durch die Westghats, Wildschutzgebiete, Tee- und Gewürzplantagen, historische Städte und koloniale Bergorte.",
+  "why": [
+    "Von der Konkan-Küste bis zur Südspitze des Subkontinents, wo bei Kanyakumari drei Meere aufeinandertreffen. Unterwegs liegen die Hoysala-Tempel von Belur und Halebid, der Palast von Mysore, die Tigerreservate Bandipur und Mudumalai sowie die 36 Haarnadelkurven hinauf nach Ooty.",
+    "Tee-, Kaffee- und Kardamomregionen prägen die zweite Woche: Munnar, Kumily und Periyar, anschließend die Backwaters und die Küste."
+  ],
+  "fith": "Für Motorradfahrer, die eine Reise in Kilometern messen",
+  "vinod": "",
+  "route": [
+    "Die Reise beginnt in Südgoa und führt entlang der Konkan-Küste, bevor sie in die Wälder der Westghats hinaufsteigt. Vom Kali-Fluss und den Jog-Wasserfällen geht es weiter durch Kaffeeanbaugebiete und die historischen Städte Belur, Halebid und Mysore.",
+    "Anschließend erreicht die Reise Tamil Nadu und führt durch Bandipur, Mudumalai und Ooty, bevor sie nach Kerala hinabführt. Tee- und Gewürzplantagen begleiten die Route nach Periyar, Varkala und schließlich Kanyakumari an der südlichsten Spitze des indischen Festlandes."
+  ],
+  "hl": [
+    "Die Strände Goas und die Konkan-Küste",
+    "Die Tierwelt der Westghats",
+    "Kali, Bandipur, Mudumalai und Periyar",
+    "Die Hoysala-Tempel von Belur und Halebid",
+    "Mysore und der Palast des Maharadschas",
+    "Ooty und die Nilgiri-Berge",
+    "Tee-, Kaffee- und Gewürzplantagen",
+    "Kanyakumari, wo drei Ozeane aufeinandertreffen"
+  ],
+  "fit": [
+    "Küstenstraßen, Waldabschnitte und Anstiege zu Bergorten, mit den Haarnadelkurven nach Ooty und der Abfahrt nach Kerala als fahrtechnischen Höhepunkten. Die größte Herausforderung ist die Zeit im Sattel: fünfzehn Fahrtage, von denen nur wenige kurz sind.",
+    "Gute Motorradbeherrschung und die Ausdauer für lange Fahrtage sind erforderlich. Große Höhen spielen hier keine Rolle."
+  ],
+  "stages": [
+    [
+      "Entlang der Konkan-Küste",
+      "Die Reise beginnt an den Stränden Südgoas und führt nach Süden entlang der tropischen Konkan-Küste. Allmählich bleibt die Küste zurück, während sich die Westghats vor der Route erheben.",
+      "Küstenstraße mit Palmen und Meer"
+    ],
+    [
+      "Hinein in die Westghats",
+      "Vom Kali-Fluss und seinen umliegenden Wäldern steigt die Straße durch kurvenreiche Berglandschaften in Richtung der Jog-Wasserfälle an, vorbei an ruhigen Straßen, Gewürzplantagen und der historischen Stadt Sirsi.",
+      "Überquerung des Kali-Flusses"
+    ],
+    [
+      "Durch die Kaffeeanbaugebiete",
+      "Die Route führt weiter durch die Wälder und Kaffeeplantagen Karnatakas nach Bhadra, bevor sie die historischen Hoysala-Tempel von Belur und Halebid erreicht.",
+      "Tempelschnitzereien in Halebid"
+    ],
+    [
+      "Mysore und die Nilgiri-Berge",
+      "Vom Dekkan-Hochland führt die Reise über Bylakuppe und Mysore nach Bandipur und Mudumalai. Anschließend steigt die Straße über 36 Haarnadelkurven nach Ooty und zum Gipfel des Doddabetta an.",
+      "Die 36 Haarnadelkurven nach Ooty"
+    ],
+    [
+      "Durch Tee- und Gewürzregionen",
+      "Bei der Abfahrt nach Kerala führt die Route durch Tee- und Kardamomplantagen rund um Munnar, bevor sie die Gewürzstadt Kumily und das Periyar-Wildschutzgebiet erreicht.",
+      "Teeterrassen von Munnar"
+    ],
+    [
+      "Zur südlichsten Spitze",
+      "Der letzte Abschnitt verlässt die Hügel und führt zu den Backwaters und zur Küste. Über Varkala erreicht die Reise Kanyakumari, wo drei Meere an der südlichsten Spitze des indischen Festlandes aufeinandertreffen.",
+      "Kanyakumari, drei Meere"
+    ]
+  ],
+  "dates": [
+    [
+      "23. Januar bis 6. Februar 2027",
+      "open"
+    ],
+    [
+      "6. bis 20. Februar 2027 · umgekehrte Route",
+      "open"
+    ]
+  ],
+  "inc": [
+    "Motorrad mit Vollkaskoversicherung, Kraftstoff, Öl und Ersatzteilen",
+    "Begleitfahrzeuge mit Sitzplätzen für Mitfahrende",
+    "Hotels bei Doppelbelegung",
+    "Alle Mahlzeiten während der Reise",
+    "Tourguide und Mechaniker"
+  ]
+}}

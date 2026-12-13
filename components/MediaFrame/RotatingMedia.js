@@ -1,6 +1,8 @@
+
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import { useTranslations } from "next-intl";
 import Image from "next/image";
 import styles from "./RotatingMedia.module.css";
 
@@ -9,6 +11,7 @@ import styles from "./RotatingMedia.module.css";
  * slides out to the left. Auto-advances, pauses on mouse hover.
  * slides: [{ src, label }]
  */
+
 export default function RotatingMedia({
   slides = [],
   interval = 8000,
@@ -17,18 +20,36 @@ export default function RotatingMedia({
   className = "",
   style,
 }) {
-  const [pos, setPos] = useState({ active: 0, prev: -1 });
+  // Translation hooks
+  const t = useTranslations("RotatingMedia");
+  const tGallery = useTranslations("Gallery");
+
+  const [pos, setPos] = useState({
+    active: 0,
+    prev: -1,
+  });
+
   const [paused, setPaused] = useState(false);
   const count = slides.length;
 
   const goTo = useCallback((next) => {
-    setPos((p) => (p.active === next ? p : { active: next, prev: p.active }));
+    setPos((p) =>
+      p.active === next
+        ? p
+        : { active: next, prev: p.active }
+    );
   }, []);
 
-  // the timer restarts whenever the active slide changes (also after a dot click)
+  // The timer restarts whenever the active slide changes
+  // (also after a dot click)
   useEffect(() => {
     if (count < 2 || paused) return;
-    const id = setTimeout(() => goTo((pos.active + 1) % count), interval);
+
+    const id = setTimeout(
+      () => goTo((pos.active + 1) % count),
+      interval
+    );
+
     return () => clearTimeout(id);
   }, [pos.active, paused, count, interval, goTo]);
 
@@ -36,13 +57,27 @@ export default function RotatingMedia({
 
   return (
     <div
-      className={[styles.wrap, flat && styles.flat, className].filter(Boolean).join(" ")}
+      className={[
+        styles.wrap,
+        flat && styles.flat,
+        className,
+      ]
+        .filter(Boolean)
+        .join(" ")}
       style={style}
-      onPointerEnter={(e) => e.pointerType === "mouse" && setPaused(true)}
+      onPointerEnter={(e) =>
+        e.pointerType === "mouse" && setPaused(true)
+      }
       onPointerLeave={() => setPaused(false)}
     >
       {slides.map((s, i) => {
-        const state = i === pos.active ? styles.current : i === pos.prev ? styles.leaving : "";
+        const state =
+          i === pos.active
+            ? styles.current
+            : i === pos.prev
+              ? styles.leaving
+              : "";
+
         return (
           <div
             key={s.src}
@@ -62,15 +97,23 @@ export default function RotatingMedia({
       })}
 
       {count > 1 && (
-        <div className={styles.dots} role="tablist" aria-label="Photo slideshow">
+        <div
+          className={styles.dots}
+          role="tablist"
+          aria-label={t("slideshow")}
+        >
           {slides.map((s, i) => (
             <button
               key={s.src}
               type="button"
               role="tab"
               aria-selected={i === pos.active}
-              aria-label={`Show photo ${i + 1}`}
-              className={`${styles.dot} ${i === pos.active ? styles.dotOn : ""}`}
+              aria-label={tGallery("showPhoto", {
+                number: i + 1,
+              })}
+              className={`${styles.dot} ${
+                i === pos.active ? styles.dotOn : ""
+              }`}
               onClick={() => goTo(i)}
             />
           ))}
