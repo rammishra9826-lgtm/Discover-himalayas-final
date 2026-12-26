@@ -1,3 +1,14 @@
+/* ---------- intro paragraph ---------- */
+.intro {
+  font-size: 21px;
+  line-height: 1.55;
+  font-weight: 600;
+  color: var(--ink);
+  max-width: 62ch;
+  margin: 0;
+}
+@media (max-width: 640px) { .intro { font-size: 18px; } }
+
 /* ---------- featured member ---------- */
 .featured {
   display: grid;

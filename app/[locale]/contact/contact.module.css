@@ -1,15 +1,18 @@
 .two {
-  --blue: #1f5fbf;
+  --blue: #222528;
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 40px;
-  align-items: start; /* sticky ke liye zaroori */
+  /* form takes the space, card column is exactly as wide as the card */
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 56px;
+  align-items: start; /* needed for the sticky card */
+  max-width: 1100px;
+  margin-inline: auto; /* centres the page content */
 }
 
-/* Dark mode me blue halka. Agar tumhara dark mode alag selector use karta hai to yaha match kar lena */
+/* Lighter blue in dark mode. Match this selector to your dark mode if it differs. */
 :global([data-theme="dark"]) .two { --blue: #6ea8ff; }
 
-/* Heading blue + thoda chhota (zoom-out feel) */
+/* Heading */
 .two h1.accent {
   color: var(--blue);
   font-size: clamp(2.2rem, 4vw, 3.4rem);
@@ -26,7 +29,7 @@
 .accent { color: var(--blue); }
 .strong { color: var(--blue); font-weight: 600; }
 
-/* Sticky card */
+/* Sticky card (unchanged) */
 .card {
   background: var(--card, var(--surface, #fff));
   border: 1px solid rgba(0, 0, 0, 0.08);
@@ -37,7 +40,6 @@
   top: 110px;
   box-shadow: 0 8px 28px rgba(15, 30, 60, 0.06);
 
-  /* card ab content jitna hi chauda hoga, right side ka extra space nahi */
   width: fit-content;
   max-width: 100%;
   justify-self: start;
@@ -69,6 +71,6 @@
 }
 
 @media (max-width: 860px) {
-  .two { grid-template-columns: 1fr; }
+  .two { grid-template-columns: 1fr; gap: 32px; }
   .card { position: static; }
 }

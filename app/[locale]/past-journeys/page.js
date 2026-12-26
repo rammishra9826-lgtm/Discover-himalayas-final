@@ -11,6 +11,14 @@ import { IMAGES } from "@/data/images";
 
 import styles from "./past.module.css";
 
+// Intro text shown under the hero (English until translations are supplied)
+const INTRO = {
+  en: {
+    title: "Every Journey Has a Story",
+    text: "A collection of adventures, unforgettable moments, and memories from the roads we've travelled since 2011.",
+  },
+};
+
 export async function generateMetadata({ params }) {
   const { locale } = await params;
 
@@ -35,8 +43,11 @@ export async function generateMetadata({ params }) {
   };
 }
 
-export default async function PastJourneysPage() {
+export default async function PastJourneysPage({ params }) {
+  const { locale } = await params;
   const t = await getTranslations("PastJourneys");
+
+  const intro = INTRO[locale] ?? INTRO.en;
 
   return (
     <>
@@ -48,10 +59,13 @@ export default async function PastJourneysPage() {
         title={t("hero.title")}
       />
 
-      <section>
+      <section className={styles.first}>
         <div className="wrap">
-          {/* Original client prototype placeholder */}
-          <div className="note"></div>
+          {/* Heading and subheading */}
+          <div className={styles.intro}>
+            <h2>{intro.title}</h2>
+            <p className="lead mute">{intro.text}</p>
+          </div>
 
           <div className={styles.grid}>
             {PAST.map((p, i) => (

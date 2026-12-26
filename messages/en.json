@@ -458,12 +458,12 @@
 "PastJourneys": {
   "metadata": {
     "title": "Past journeys",
-    "description": "departure since 2011: groups, roads and the Rider Passport."
+    "description": "departures since 2011: groups, roads and the Rider Passport."
   },
   "hero": {
     "label": "Drone video: best of our departures, 60-second cut",
     "kicker": "Past journeys",
-    "title": "departure since 2011"
+    "title": "departures since 2011"
   },
   "passport": {
     "imageLabel": "Photo: a Rider Passport open on a tank bag, journey sticker in place, with handwritten notes",

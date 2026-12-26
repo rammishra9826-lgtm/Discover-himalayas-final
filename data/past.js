@@ -22,14 +22,6 @@ export const PAST = [
     "video": "https://youtu.be/eSzWG6mh5k4"
   },
   {
-    "when": "Apr 2026",
-    "tour": "k2k",
-    "title": "Goa To Kannziranga for WSMBA",
-    "riders": "18 riders from India and Germany",
-    "note": "A charity ride down the west coast for WSMBA. Sunny mornings, a warm welcome at every stop.",
-    "video": ""
-  },
-  {
     "when": "Feb 2026",
     "tour": "k2k",
     "riders": "17 Riders from Germany, UK, Switzerland and Portugal.",
@@ -56,13 +48,5 @@ export const PAST = [
     "riders": "11 Riders from Germany.",
     "note": "Adventure inside the hidden valleys of the Great Himalayan Range and beyond the Indus Valley",
     "video": ""
-  },
-  {
-    "when": "Nov 2023",
-    "tour": "k2k",
-    "title": "kullu to Kanyakumari for Saving Lives",
-    "riders": "12 riders from India",
-    "note": "Konkan to Kanyakumari, ridden to raise funds for Saving Lives. Long days, big hearts.",
-    "video": "https://youtu.be/y37oaKmsCR8?si=gRG-YWyBqpgG9Jmu"
   }
 ];

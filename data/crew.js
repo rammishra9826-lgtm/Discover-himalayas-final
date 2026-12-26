@@ -13,36 +13,36 @@ export const CREW = [
   {
     name: "Uwe Balser",
     role: "Sales and Marketing Representative for Europe",
-    line: "[One line, in his own words.]",
+   // line: "[One line, in his own words.]",
   },
   {
     name: "Sahil Kaistha",
     role: "Road Captain and Manager",
-    line: "[One line, in his own words.]",
+   // line: "[One line, in his own words.]",
   },
   {
     name: "Jaydeep Mishra",
     role: "Road Captain and Filmmaker",
-    line: "[One line, in his own words.]",
+    //line: "[One line, in his own words.]",
   },
   {
     name: "Tony",
     role: "Road Captain",
-    line: "[One line, in his own words.]",
+   // line: "[One line, in his own words.]",
   },
   {
     name: "Surya Kaistha",
     role: "Junior Road Captain and Journey Manager",
-    line: "[One line, in his own words.]",
+   // line: "[One line, in his own words.]",
   },
   {
     name: "Aloo",
     role: "Mechanic", // <-- apna sahi role yahan likhein
-    line: "[One line, in his own words.]",
+   // line: "[One line, in his own words.]",
   },
   {
     name: "Ramesh",
     role: "Support Driver", // <-- apna sahi role yahan likhein
-    line: "[One line, in his own words.]",
+    //line: "[One line, in his own words.]",
   },
 ];

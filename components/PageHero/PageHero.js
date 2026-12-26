@@ -16,8 +16,8 @@ export default function PageHero({
   lead,
   meta,
   height = "min(60vh, 520px)",
-  aspect,            // NEW: e.g. "3 / 2" -> hero takes the photo's real shape (no crop)
-  position,          // NEW: e.g. "center 60%" -> which part stays visible if some crop happens
+  aspect,            // e.g. "3 / 2" -> hero takes the photo's real shape (no crop)
+  position,          // e.g. "center 60%" -> which part stays visible if some crop happens
   children,
 }) {
   const reduce = useReducedMotion();
@@ -55,7 +55,9 @@ export default function PageHero({
       <motion.div className={styles.copy} style={reduce ? undefined : { y: copyY, opacity: copyOpacity }}>
         <motion.div className="wrap" {...anim}>
           {kicker && <div className={styles.kicker}>{kicker}</div>}
-          <h1 className={styles.title} style={{ maxWidth: titleMax, fontSize: titleSize }}>{title}</h1>
+          <h1 className={styles.title} style={{ "--tm": titleMax, "--ts": titleSize }}>
+            {title}
+          </h1>
           {lead && <p className={styles.lead}>{lead}</p>}
           {meta && <div className={styles.meta}>{meta}</div>}
           {children && <div className={styles.cta}>{children}</div>}

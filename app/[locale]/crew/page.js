@@ -81,7 +81,7 @@ export default async function CrewPage() {
         <div className="wrap">
           {/* Introduction */}
           <Reveal>
-            <p className="lead" style={{ maxWidth: "62ch" }}>
+            <p className={styles.intro}>
               {t("intro")}
             </p>
           </Reveal>

@@ -33,6 +33,11 @@ const tour = (stageCount, o = {}) => ({
   stages: o.stages ?? Array(stageCount).fill(null),
 });
 
+// ---- JOURNAL: temporary photo used for every post ----
+// ---- JOURNAL: temporary photo used for every post ----
+// Check this path against the real file name in public/images/journal/
+const JOURNAL_PHOTO = "/images/journal/khardungla-heroo.jpg";
+
 
 // ---- LADAKH: To the Highest Road on Earth  (JOURNEY PAGE) ----------------------------------
 const LADAKH_PHOTO = "/images/journeys/ladakh-heroo.png"; // card + main picture
@@ -46,7 +51,7 @@ const LADAKH_VIDEO = "https://youtu.be/4GNGrHnER7g"; // YouTube link, opens in a
 // -------- ROYAL RAJASTHAN (JOURNEY PAGE) ----------------------------------
 const RAJASTHAN_PHOTO = "/images/journeys/rajasthan-hero-photo.png"; // card + main picture
 const RAJASTHAN_VIDEO_THUMB = "/images/journeys/rajasthan-hero-photo.png"; // VIDEO thumbnail
-const RAJASTHAN_ROAD = null; // road thumbnail
+const RAJASTHAN_ROAD = "/images/journeys/rajasthan-road.png"; // road thumbnail
 const RAJASTHAN_CAMP = null; // stay thumbnail
 const RAJASTHAN_VIDEO = "https://youtu.be/XXXXXXXXXXX"; // YouTube link, opens in a popup
 
@@ -55,7 +60,7 @@ const RAJASTHAN_VIDEO = "https://youtu.be/XXXXXXXXXXX"; // YouTube link, opens i
 // goa and authentic south india (JOURNEY PAGE) ----------------------------------
 const GOA_PHOTO = "/images/journeys/goa-hero-photo.jpg"; // card + main picture
 const GOA_VIDEO_THUMB = "/images/journeys/goa-hero-photo.jpg"; // VIDEO thumbnail
-const GOA_ROAD = null; // road thumbnail
+const GOA_ROAD = "/images/journeys/goa-road.png"; // road thumbnail
 const GOA_CAMP =null; // stay thumbnail
 const GOA_VIDEO = "https://youtu.be/iM612H8DnrE?si=4012fKdt97RFaGB1"; // YouTube link, opens in a popup
 
@@ -98,7 +103,7 @@ const zanskar_VIDEO = "https://youtu.be/XXXXXXXXXXX"; // YouTube link, opens in 
 // Bhutan (JOURNEY PAGE) --------------------------------
 const bhutan_PHOTO = "/images/journeys/bhutan-hero-photo.png"; // card + main picture
 const bhutan_VIDEO_THUMB = "/images/journeys/bhutan-hero-photo.png"; // VIDEO thumbnail
-const bhutan_ROAD = null;
+const bhutan_ROAD = "/images/journeys/bhutan-road.png"; // road thumbnail
 const bhutan_CAMP = null; // stay thumbnail
 const bhutan_VIDEO = "https://youtu.be/XXXXXXXXXXX"; // YouTube link, opens in a popup
 
@@ -320,19 +325,17 @@ export const IMAGES = {
 
   past: {
     heroVideo: "/videos/Past-journeys/pastjourney-hero.mp4", // 16:9 drone video (.mp4)
-    passport:"/images/past%20journeys/Rider-Passport.png", // passport image for past journeys
-    // one entry per departure in data/past.js, same order (8 now)
-    groups: [null, null, null, null, null, null, null, null],
+    passport:"/images/past_rider_passport.png", // passport image for past journeys
+    // one entry per departure in data/past.js, same order (6 now)
+    groups: [null, null, null, null, null, null],
     // photos of each departure (open in the lightbox), same order as data/past.js
     photos: [
       HIGHEST_ROAD_PHOTOS, // 1 Aug 2026 Ladakh
-      [], // 2 Jul 2026 Little Tibet
-      [], // 3 Apr 2026 K to K for WSMBA
-      WILDLIFE_AND_SPICE_TRAIL_PHOTOS, // 4 Feb 2026 K2K
-      [], // 5 Jan 2026 Rajasthan
-      GHATS_AND_GOA_PHOTOS, // 6 Jan 2026 Goa
-      HIGHEST_ROAD_PHOTOS_2025, // 7 Aug 2025 Ladakh
-      WILDLIFE_AND_SPICE_TRAIL_PHOTOS, // 8 Nov 2023 K to K for Saving Lives
+      [], // 2 Jul 2024 Little Tibet
+      WILDLIFE_AND_SPICE_TRAIL_PHOTOS, // 3 Feb 2026 K2K
+      [], // 4 Jan 2026 Rajasthan
+      GHATS_AND_GOA_PHOTOS, // 5 Feb 2026 Goa
+      HIGHEST_ROAD_PHOTOS_2025, // 6 Aug 2023 Highway through Heaven
     ],
   },
 custom: {
@@ -358,7 +361,9 @@ custom: {
 
 
 
-  about: { hero: null },
+  about: { hero: "/images/about/about-hero.png" },
+
+  
   crew: {
     hero: "/images/crew/crew_with_vehicle.png", // top of the /crew page
     // same order as CREW in data/crew.js
@@ -375,9 +380,21 @@ custom: {
     ],
   },
   // journal: key = post "id" in data/posts.js (hero) ; the card picture uses card
-  journal: {
-    "khardung-la": { hero: null, card: null },
+  
+ 
+    journal: {
+    "khardung-la":                    { hero: JOURNAL_PHOTO, card: JOURNAL_PHOTO },
+    "altitude-acclimatisation":       { hero: "/images/journal/acclimatise.png", card: "/images/journal/acclimatise.png" },
+    "bike-in-ladakh":                 { hero:"/images/journal/the-bike.png", card: "/images/journal/the-bike.png" },
+    "shyok-road-nubra-pangong":       { hero: "/images/journal/Shyok-road.png", card: "/images/journal/Shyok-road.png" },
+    "licence-idp-permits-insurance":  { hero: JOURNAL_PHOTO, card: JOURNAL_PHOTO },
+    "ladakh-or-spiti":                { hero: "/images/journal/laddakh-or-spiti.png", card: "/images/journal/laddakh-or-spiti.png" },
+    "ladakh-august-2026-ride-report": { hero: "/images/journal/ladakh-2026.png", card: "/images/journal/ladakh-2026.png" },
+    "rajasthan-january-back-roads":   { hero: "/images/journal/royalrajisthan.avif", card: "/images/journal/royalrajisthan.avif" },
+    "pack-for-ladakh-july":           { hero: "/images/journal/preperation.png", card: "/images/journal/preperation.png" },
   },
+
+
 
   // Each journey below has its own values. Fill the others the same way as Ladakh.
 
@@ -407,6 +424,7 @@ custom: {
       thumbs: [LADAKH_VIDEO_THUMB, LADAKH_ROAD, LADAKH_CAMP], // video, road, stay
       stages: LADAKH_STAGES,
     }),
+
     mustang: tour(5, {
       card: MUSTANG_PHOTO,
       heroVideo: "/videos/journeys/Ladakh-hero-video.mp4",
@@ -414,6 +432,8 @@ custom: {
       thumbs: [MUSTANG_VIDEO_THUMB, MUSTANG_ROAD, MUSTANG_CAMP], // video, road, stay
       stages: UPPER_MUSTANG_STAGES,
     }),
+
+
     heaven: tour(6, {//ZANSKAR
       card: zanskar_PHOTO,
       heroVideo: "/videos/journeys/Ladakh-hero-video.mp4",
@@ -428,14 +448,12 @@ custom: {
       card: bhutan_PHOTO,
       heroVideo: "/videos/journeys/Ladakh-hero-video.mp4",
       video: null,
-      thumbs: [null, null, null], // video, road, stay
+      thumbs: [null, bhutan_ROAD, null], // video, road, stay
       stages: bhutan_STAGES,
 
-
-
-
-
     }),
+
+
     rajasthan: tour(6,{
       card: RAJASTHAN_PHOTO,
       heroVideo: "/videos/journeys/Ladakh-hero-video.mp4",
